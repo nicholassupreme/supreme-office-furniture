@@ -1,6 +1,6 @@
 // Projects from the old supreme.com.my portfolio pages. Photos are served from our Cloudflare R2 bucket (supreme-products).
 const f = (id: string) =>
-  `https://pub-0394e669f99a47be83c5487b3c89e601.r2.dev/s/1022051/f/${id}`;
+  `/media/f/${id}`;
 
 /** Industry groups, in the order they appear on the portfolio page. */
 export const industries = [

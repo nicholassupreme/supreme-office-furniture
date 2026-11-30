@@ -43,7 +43,7 @@ export type PodContent = {
 };
 
 const A = (k: string) => `/ace/${k}.webp`;
-const R = (id: string) => `https://pub-0394e669f99a47be83c5487b3c89e601.r2.dev/s/1022051/i/${id}.webp`;
+const R = (id: string) => `/media/i/${id}.webp`;
 
 /* ── Spec sheet builder: values shared by every Ace pod live here ── */
 const SHARED = {

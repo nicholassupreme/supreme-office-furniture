@@ -19,6 +19,7 @@ import { projects } from "@/data/portfolio";
 import { ProjectTile } from "@/components/project-card";
 import { ClientLogos } from "@/components/client-logos";
 import { HeroHeadline } from "@/components/hero-headline";
+import { HeroPhotos } from "@/components/hero-photos";
 
 /** Homepage workstation picker: one chip per seater range, hero photo from the same G-leg fabric-partition line so the images match. */
 const WORKSTATION_GROUPS = [
@@ -31,7 +32,6 @@ const WORKSTATION_GROUPS = [
 export default function Home() {
   const products = allProducts();
 
-  const HERO_IMG = "https://pub-0394e669f99a47be83c5487b3c89e601.r2.dev/s/1022051/f/17534165.png";
   const TEAM_IMG = "https://pub-0394e669f99a47be83c5487b3c89e601.r2.dev/s/1022051/f/17545491.png";
 
   return (
@@ -41,13 +41,7 @@ export default function Home() {
         <div className="relative overflow-hidden rounded-[28px] bg-white ring-1 ring-line/70 md:rounded-[36px]">
           {/* Photo: fills the right side on desktop, sits on top on mobile */}
           <div className="relative aspect-[4/3] overflow-hidden md:absolute md:inset-y-0 md:right-0 md:aspect-auto md:w-[62%]">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={HERO_IMG}
-              alt="Office with Supreme workstations and ergonomic chairs"
-              fetchPriority="high"
-              className="hero-photo h-full w-full object-cover object-[70%_50%]"
-            />
+            <HeroPhotos />
             <div aria-hidden className="hero-sweep pointer-events-none absolute inset-0" />
             <div className="absolute inset-0 bg-gradient-to-t from-white via-white/0 to-white/0 md:bg-gradient-to-r md:from-white md:via-white/10 md:to-transparent" />
           </div>

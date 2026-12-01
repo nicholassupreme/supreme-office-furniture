@@ -45,6 +45,11 @@ export default function Home() {
             <div aria-hidden className="hero-sweep pointer-events-none absolute inset-0" />
             <div className="absolute inset-0 bg-gradient-to-t from-white via-white/0 to-white/0 md:bg-gradient-to-r md:from-white md:via-white/10 md:to-transparent" />
           </div>
+          {/* Covers the hairline where the animated photo panel's edge lands on a half-pixel on phones */}
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-y-0 hidden w-1 bg-white md:block md:right-[calc(62%-2px)]"
+          />
 
           <div className="relative px-6 pb-9 pt-2 md:max-w-[52%] md:px-12 md:py-20 lg:px-16 lg:py-24">
             <p className="inline-flex items-center gap-2 rounded-full bg-paper px-3 py-1 text-xs font-medium text-ink-2">

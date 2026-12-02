@@ -8,6 +8,7 @@ export type CardData = {
   price: number | null;
   priceMax: number | null;
   image: string | null;
+  image2?: string | null; // second photo, shown on hover
 };
 
 /** Strip store-specific noise like "(kindly contact us before ordering)" from card titles. */
@@ -34,6 +35,18 @@ export function ProductCard({ p, priority = false }: { p: CardData; priority?: b
           />
         ) : (
           <div className="grid h-full place-items-center text-sm text-muted">No image</div>
+        )}
+        {p.image && p.image2 && p.image2 !== p.image && (
+          // Hover-capable devices only (display:none keeps phones from downloading it).
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={p.image2}
+            alt=""
+            aria-hidden
+            loading="lazy"
+            decoding="async"
+            className={`pointer-events-none absolute inset-0 hidden h-full w-full bg-white object-contain opacity-0 transition duration-500 group-hover:opacity-100 [@media(hover:hover)]:block ${p.slug.startsWith("ace-") ? "scale-[1.08]" : "p-5"}`}
+          />
         )}
         {isMadeInMalaysia(p.slug) && <MadeInMalaysia className="absolute bottom-2.5 right-2.5 h-11 w-11" />}
       </div>

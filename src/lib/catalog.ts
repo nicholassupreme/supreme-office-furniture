@@ -20,7 +20,7 @@ export type Product = {
   featured: boolean;
 };
 /** What listing pages send to the browser */
-export type Card = Pick<Product, "slug" | "name" | "dept" | "subs" | "price" | "priceMax"> & { image: string | null };
+export type Card = Pick<Product, "slug" | "name" | "dept" | "subs" | "price" | "priceMax"> & { image: string | null; image2?: string | null };
 
 const catalog = catalogJson as Product[];
 const bySlug = new Map(catalog.map((p) => [p.slug, p]));
@@ -42,7 +42,7 @@ const safeDecode = (s: string) => {
 };
 export const getProduct = (slug: string) => bySlug.get(slug) ?? bySlug.get(safeDecode(slug)) ?? bySlug.get(safeDecode(slug).normalize("NFC"));
 export const toCard = (p: Product): Card => ({
-  slug: p.slug, name: p.name, dept: p.dept, subs: p.subs, price: p.price, priceMax: p.priceMax, image: p.images[0] ?? null,
+  slug: p.slug, name: p.name, dept: p.dept, subs: p.subs, price: p.price, priceMax: p.priceMax, image: p.images[0] ?? null, image2: p.images[1] ?? null,
 });
 export const deptCount = (slug: string) => counts.dept[slug] ?? 0;
 export const subCount = (slug: string) => counts.sub[slug] ?? 0;

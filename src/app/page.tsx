@@ -403,7 +403,7 @@ const services: Service[] = [
     title: "Layout planning",
     desc: "Site visit, floor plan and 2D layout for your project.",
     anchor: "planning",
-    img: "/services/planning.webp",
+    img: "/media/site/services/planning.webp",
     points: [
       "Site visit and measurement",
       "2D floor plan with furniture placement",
@@ -415,7 +415,7 @@ const services: Service[] = [
     desc: "Free in Klang Valley above RM1,500 (T&C apply). Chairs arrive assembled.",
     anchor: "delivery",
     href: "/pages/delivery-terms",
-    img: "/services/installation.webp",
+    img: "/media/site/services/installation.webp",
     points: [
       "Free delivery in Klang Valley above RM1,500 (T&C apply; safes, pods and bulky items excluded)",
       "Chairs arrive fully assembled",
@@ -426,7 +426,7 @@ const services: Service[] = [
     title: "One-stop renovation",
     desc: "Partitions, ceilings, flooring, electrical and furniture in one package.",
     anchor: "renovation",
-    img: "/services/renovation.webp",
+    img: "/media/site/services/renovation.webp",
     points: [
       "Design and space planning",
       "Partitions, ceilings and flooring",
@@ -437,7 +437,7 @@ const services: Service[] = [
     title: "Relocation & disposal",
     desc: "Dismantle, move and reinstall, or clear out old furniture responsibly.",
     anchor: "relocation",
-    img: "/services/relocation.webp",
+    img: "/media/site/services/relocation.webp",
     points: [
       "Dismantling and reinstallation",
       "Transport by our own team",
@@ -448,7 +448,7 @@ const services: Service[] = [
     title: "Safe box relocation",
     desc: "Heavy safes moved and installed with the right equipment.",
     anchor: "safes",
-    img: "/services/safe-relocation.webp",
+    img: "/media/site/services/safe-relocation.webp",
     points: [
       "Floor and access assessment",
       "Specialised moving equipment",
@@ -459,7 +459,7 @@ const services: Service[] = [
     title: "Rental & repair",
     desc: "Short-term furniture rental, and repairs for chairs and desks.",
     anchor: "rental",
-    img: "/services/repair.webp",
+    img: "/media/site/services/repair.webp",
     points: [
       "Daily or monthly furniture rental",
       "Chair mechanisms and gas lifts",

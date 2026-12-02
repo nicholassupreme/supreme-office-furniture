@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ProductCard, type CardData } from "./product-card";
 import { podSeats, SEAT_GROUPS } from "@/lib/ace-order";
 
@@ -53,6 +53,7 @@ export function CollectionBrowser({
   const [sort, setSort] = useState(sizeGroups ? "size" : aceFirst ? "featured" : "price-asc");
   const sorts = sizeGroups ? [{ id: "size", label: "Size: small to large" }, ...SORTS.filter((s) => s.id !== "featured")] : SORTS;
   const [shown, setShown] = useState(PAGE);
+  const sentinel = useRef<HTMLDivElement>(null);
 
   const facetCounts = useMemo(() => {
     const c: Record<string, number> = {};
@@ -105,6 +106,24 @@ export function CollectionBrowser({
     }
     return [...m.entries()].sort((a, b) => (a[0] ?? 1e9) - (b[0] ?? 1e9));
   }, [list, sizeGrouped]);
+
+  const flat = !grouped && !sizeGrouped;
+  const hasMore = flat && shown < list.length;
+
+  // Infinite scroll: load the next batch shortly before the bottom sentinel scrolls into view.
+  // Re-created after every batch so it fires again if the sentinel is still on screen.
+  useEffect(() => {
+    const el = sentinel.current;
+    if (!el || !hasMore) return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) setShown((n) => n + PAGE * 2);
+      },
+      { rootMargin: "800px 0px" },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [hasMore, shown]);
 
   const visibleFacets = facets.filter((f) => facetCounts[f.slug]);
   const reset = (fn: () => void) => {
@@ -209,17 +228,15 @@ export function CollectionBrowser({
         </div>
       )}
 
-      {!grouped && !sizeGrouped && shown < list.length && (
-        <div className="mt-12 flex flex-col items-center gap-3">
+      {hasMore && (
+        <div ref={sentinel} className="mt-12 flex flex-col items-center gap-3" aria-live="polite">
           <p className="tabular text-sm text-muted">
             Showing {shown} of {list.length}
           </p>
-          <button
-            onClick={() => setShown((n) => n + PAGE * 2)}
-            className="rounded-full border border-line bg-surface px-7 py-3 text-sm font-semibold hover:border-ink/30"
-          >
-            Load more
-          </button>
+          <span className="h-5 w-5 animate-spin rounded-full border-2 border-line border-t-brand" aria-hidden />
+          <noscript>
+            <p className="text-sm text-muted">Enable JavaScript to see more products.</p>
+          </noscript>
         </div>
       )}
     </div>

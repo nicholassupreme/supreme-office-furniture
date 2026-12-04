@@ -6,6 +6,7 @@ import { IconWhatsApp } from "./icons";
 import { rm, waLink } from "@/lib/site";
 import { cleanName } from "./product-card";
 import { MadeInMalaysia, isMadeInMalaysia } from "./made-in-malaysia";
+import { ImageLightbox } from "./image-lightbox";
 
 type Variant = { opts: Record<string, string>; price: number | null; image?: string | null };
 
@@ -41,6 +42,7 @@ export function ProductBuy({
   const [sel, setSel] = useState<Record<string, string>>(() => (variants[0] ? { ...variants[0].opts } : {}));
   const [qty, setQty] = useState(1);
   const [active, setActive] = useState(0);
+  const [lightbox, setLightbox] = useState(false);
 
   const match = variants.find((v) => options.every((o) => v.opts[o] === sel[o]));
   const price = variants.length ? (match?.price ?? null) : basePrice;
@@ -70,8 +72,15 @@ export function ProductBuy({
       <div className="min-w-0 lg:sticky lg:top-32 lg:self-start">
         <div className="group/g relative mx-auto aspect-square w-full max-w-[640px] overflow-hidden rounded-3xl bg-white ring-1 ring-line/70">
           {gallery[active] && (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={gallery[active]} alt={name} className="absolute inset-0 m-auto h-[82%] w-[82%] object-contain" fetchPriority="high" />
+            <button
+              type="button"
+              onClick={() => setLightbox(true)}
+              aria-label="Enlarge image"
+              className="absolute inset-0 cursor-zoom-in"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={gallery[active]} alt={name} className="absolute inset-0 m-auto h-[82%] w-[82%] object-contain" fetchPriority="high" />
+            </button>
           )}
           {isMadeInMalaysia(slug) && <MadeInMalaysia className="absolute bottom-12 right-4 h-14 w-14" />}
           {gallery.length > 1 && (
@@ -112,6 +121,9 @@ export function ProductBuy({
               </button>
             ))}
           </div>
+        )}
+        {lightbox && gallery.length > 0 && (
+          <ImageLightbox images={gallery} index={active} alt={cleanName(name)} onIndex={setActive} onClose={() => setLightbox(false)} />
         )}
       </div>
 

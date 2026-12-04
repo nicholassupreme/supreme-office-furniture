@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { MadeInMalaysia, isMadeInMalaysia } from "./made-in-malaysia";
+import { ImageLightbox } from "./image-lightbox";
 import { useQuote } from "./quote-store";
 import { IconWhatsApp } from "./icons";
 import { rm, waLink } from "@/lib/site";
@@ -36,6 +37,7 @@ export function PodPage({
   const { add } = useQuote();
   const gallery = c.gallery;
   const [active, setActive] = useState(0); // index into `gallery`
+  const [lightbox, setLightbox] = useState(false);
   const [qty, setQty] = useState(1);
   const [tab, setTab] = useState<Tab>("description");
   // Start on the colour whose photo is the first gallery image, so photo and selection agree
@@ -80,8 +82,10 @@ export function PodPage({
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-14">
         <div className="min-w-0">
           <div className="relative mx-auto aspect-square w-full max-w-[680px] overflow-hidden rounded-3xl bg-white ring-1 ring-line/70">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={gallery[active]} alt={name} className="absolute inset-0 m-auto h-[96%] w-[96%] object-contain" fetchPriority="high" />
+            <button type="button" onClick={() => setLightbox(true)} aria-label="Enlarge image" className="absolute inset-0 cursor-zoom-in">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={gallery[active]} alt={name} className="absolute inset-0 m-auto h-[96%] w-[96%] object-contain" fetchPriority="high" />
+            </button>
             {isMadeInMalaysia(slug) && <MadeInMalaysia className="absolute bottom-4 right-4 h-14 w-14" />}
             <button onClick={() => go(-1)} aria-label="Previous image" className="absolute left-3 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full bg-ink text-lg text-white shadow transition hover:bg-brand">‹</button>
             <button onClick={() => go(1)} aria-label="Next image" className="absolute right-3 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full bg-ink text-lg text-white shadow transition hover:bg-brand">›</button>
@@ -99,6 +103,7 @@ export function PodPage({
               </button>
             ))}
           </div>
+          {lightbox && <ImageLightbox images={gallery} index={active} alt={name} onIndex={setActive} onClose={() => setLightbox(false)} />}
           <div className="mx-auto mt-4 max-w-[680px] rounded-2xl bg-white px-4 py-3 ring-1 ring-line/60 sm:px-6">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img

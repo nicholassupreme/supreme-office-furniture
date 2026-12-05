@@ -70,7 +70,7 @@ export const projects: Project[] = [
   },
   {
     slug: "logistics-office-2026",
-    location: "Malaysia",
+    location: "Klang, Selangor",
     industry: "Logistics & Warehousing",
     type: "Logistics office",
     year: 2026,
@@ -85,7 +85,7 @@ export const projects: Project[] = [
   },
   {
     slug: "designer-meeting-table-2025",
-    location: "Malaysia",
+    location: "Shah Alam, Selangor",
     industry: "Media & Creative",
     type: "Designer meeting table",
     year: 2025,

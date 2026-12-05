@@ -55,6 +55,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "logistics-office-port-klang-2023",
+    location: "Port Klang, Selangor",
+    industry: "Logistics & Warehousing",
+    type: "Logistics company office",
+    year: 2023,
+    size: "20+ staff",
+    summary:
+      "An office for a logistics company in Port Klang, fitted out for 20+ staff: maple-top workstations on charcoal panel legs with three-drawer pedestals, mesh task chairs, a round meeting table, a reception counter with a raised shelf and cable grommets, and solid-top tables with white legs.",
+    supplied: ["Workstations (20+ seaters)", "Pedestals", "Meeting tables", "Chairs", "Reception counter"],
+    photos: Array.from(
+      { length: 4 },
+      (_, i) => `/portfolio/logistics-office-port-klang-2023/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "aerospace-office-sepang-2018",
     location: "Sepang, Selangor",
     industry: "Manufacturing & Industrial",

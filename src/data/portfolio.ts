@@ -55,6 +55,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "aerospace-office-sepang-2018",
+    location: "Sepang, Selangor",
+    industry: "Manufacturing & Industrial",
+    type: "Aerospace company office",
+    year: 2018,
+    size: "50+ staff",
+    summary:
+      "A large open-plan office for an aerospace company in Sepang, fitted out for 50+ staff: long runs of maple-top workstations on white steel legs with low screens and lockable storage cabinets, a manager's room with an L-shaped desk and credenza, and custom-made maple cabinetries, from wall-to-wall sliding-door units with open shelving to full-height lockable storage walls.",
+    supplied: ["Workstations (50+ seaters)", "Cabinets", "Custom-made cabinetries"],
+    photos: Array.from(
+      { length: 5 },
+      (_, i) => `/portfolio/aerospace-office-sepang-2018/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "property-office-shah-alam-2025",
     location: "Shah Alam, Selangor",
     industry: "Property & Construction",

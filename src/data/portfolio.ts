@@ -55,6 +55,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "government-training-pj-2023",
+    location: "Petaling Jaya, Selangor",
+    industry: "Government & GLCs",
+    type: "Training room",
+    year: 2023,
+    size: "100+ seats",
+    summary:
+      "Training rooms for a government-linked organisation in Petaling Jaya, fitted out for 100+ participants: flip-top training tables in dark wood-grain with perforated steel modesty panels and castors, stackable black chairs, and five wall-mounted 85-inch TVs installed in the front-of-room units.",
+    supplied: ["85\" TVs (5 units)", "Training tables (100+ seaters)", "Training chairs"],
+    photos: Array.from(
+      { length: 5 },
+      (_, i) => `/portfolio/government-training-pj-2023/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "manufacturing-training-shah-alam-2025",
     location: "Shah Alam, Selangor",
     industry: "Manufacturing & Industrial",

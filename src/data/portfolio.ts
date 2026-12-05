@@ -82,6 +82,7 @@ export const projects: Project[] = [
     industry: "Banking & Finance",
     type: "Office pod",
     year: 2025,
+    size: "1 seater",
     summary:
       "A single-person acoustic office pod for a banking and finance office in Kuala Lumpur: charcoal exterior, full-height glass door with matte black handle, orange acoustic felt lining, carpeted floor, wood-grain worktop, LED downlight, ventilation, and built-in power and USB-C charging for private calls and focused work.",
     supplied: ["Office pod"],
@@ -188,7 +189,7 @@ export const projects: Project[] = [
     size: "10+ staff",
     summary:
       "A bright open-plan office overlooking the factory floor for a manufacturing and industrial team of 10+. Lime-green fabric partitions, white desks with lockable mobile pedestals and power sockets built into each partition.",
-    supplied: ["Office workstations"],
+    supplied: ["Office workstations", "Office chairs", "Mobile pedestals"],
     photos: Array.from(
       { length: 12 },
       (_, i) => `/media/site/portfolio/industrial-office-2022/${String(i + 1).padStart(2, "0")}.jpg`,

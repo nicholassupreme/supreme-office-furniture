@@ -68,6 +68,21 @@ export const projects: Project[] = [
     ),
   },
   {
+    slug: "industrial-office-2022",
+    location: "Malaysia",
+    industry: "Manufacturing & Industrial",
+    type: "Industrial office",
+    year: 2022,
+    size: "10+ staff",
+    summary:
+      "A bright open-plan office overlooking the factory floor for a manufacturing and industrial team of 10+. Lime-green fabric partitions, white desks with lockable mobile pedestals and power sockets built into each partition.",
+    supplied: ["Office workstations"],
+    photos: Array.from(
+      { length: 12 },
+      (_, i) => `/portfolio/industrial-office-2022/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "ecommerce-office-2022",
     location: "Petaling Jaya, Selangor",
     industry: "Technology & E-commerce",

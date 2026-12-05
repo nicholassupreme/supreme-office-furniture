@@ -66,7 +66,7 @@ export const projects: Project[] = [
     supplied: ["Workstations (10+ seaters)", "Mobile pedestals"],
     photos: Array.from(
       { length: 8 },
-      (_, i) => `/portfolio/retail-office-damansara-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/retail-office-damansara-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -81,7 +81,7 @@ export const projects: Project[] = [
     supplied: ["Workstations (20+ seaters)", "Pedestals", "Meeting tables", "Chairs", "Reception counter"],
     photos: Array.from(
       { length: 4 },
-      (_, i) => `/portfolio/logistics-office-port-klang-2023/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/logistics-office-port-klang-2023/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -96,7 +96,7 @@ export const projects: Project[] = [
     supplied: ["Workstations (50+ seaters)", "Cabinets", "Custom-made cabinetries"],
     photos: Array.from(
       { length: 5 },
-      (_, i) => `/portfolio/aerospace-office-sepang-2018/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/aerospace-office-sepang-2018/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -110,7 +110,7 @@ export const projects: Project[] = [
     supplied: ["Workstations", "Pedestals", "Cabinets", "Director desks"],
     photos: Array.from(
       { length: 9 },
-      (_, i) => `/portfolio/property-office-shah-alam-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/property-office-shah-alam-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -125,7 +125,7 @@ export const projects: Project[] = [
     supplied: ["Workstations (10+ seaters)", "Pedestals", "Meeting table", "Meeting chairs", "Cabinets"],
     photos: Array.from(
       { length: 7 },
-      (_, i) => `/portfolio/property-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/property-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -140,7 +140,7 @@ export const projects: Project[] = [
     supplied: ["85\" TVs (5 units)", "Training tables (100+ seaters)", "Training chairs"],
     photos: Array.from(
       { length: 5 },
-      (_, i) => `/portfolio/government-training-pj-2023/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/government-training-pj-2023/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -154,7 +154,7 @@ export const projects: Project[] = [
     supplied: ["Training tables", "Training chairs"],
     photos: Array.from(
       { length: 5 },
-      (_, i) => `/portfolio/manufacturing-training-shah-alam-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/manufacturing-training-shah-alam-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -169,7 +169,7 @@ export const projects: Project[] = [
     supplied: ["Height-adjustable workstations (10+ seaters)", "Mobile pedestals"],
     photos: Array.from(
       { length: 4 },
-      (_, i) => `/portfolio/manufacturing-office-kl-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/manufacturing-office-kl-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -184,7 +184,7 @@ export const projects: Project[] = [
     supplied: ["Office workstations (8+ seaters)", "Office chairs", "Mobile pedestals"],
     photos: Array.from(
       { length: 4 },
-      (_, i) => `/portfolio/showroom-office-2024/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/showroom-office-2024/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -199,7 +199,7 @@ export const projects: Project[] = [
     supplied: ["Office workstations (2 seaters)", "Pedestals"],
     photos: Array.from(
       { length: 4 },
-      (_, i) => `/portfolio/education-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/education-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -214,7 +214,7 @@ export const projects: Project[] = [
     supplied: ["Office workstations (4 seaters)", "Mobile pedestals", "Steel cabinet"],
     photos: Array.from(
       { length: 5 },
-      (_, i) => `/portfolio/legal-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/legal-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -229,7 +229,7 @@ export const projects: Project[] = [
     supplied: ["Office workstations", "Training tables", "Dining chairs"],
     photos: Array.from(
       { length: 8 },
-      (_, i) => `/portfolio/manufacturing-office-damansara-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/manufacturing-office-damansara-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -244,7 +244,7 @@ export const projects: Project[] = [
     supplied: ["Office workstations", "Office chairs", "Meeting tables"],
     photos: Array.from(
       { length: 4 },
-      (_, i) => `/portfolio/finance-office-2024/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/finance-office-2024/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -258,8 +258,8 @@ export const projects: Project[] = [
       "Two single-person acoustic office pods for a logistics and shipping office in Bangsar: charcoal exterior, full-height glass door with matte black handle, soft grey acoustic felt lining, wood-grain worktop, LED downlight and ventilation, with a bar stool for private calls and focused work.",
     supplied: ["Office pods (2 units)"],
     photos: [
-      "/portfolio/logistics-office-pods-2025/01.jpg",
-      "/portfolio/logistics-office-pods-2025/02.jpg",
+      "/media/site/portfolio/logistics-office-pods-2025/01.jpg",
+      "/media/site/portfolio/logistics-office-pods-2025/02.jpg",
     ],
   },
   {
@@ -282,7 +282,7 @@ export const projects: Project[] = [
     ],
     photos: Array.from(
       { length: 9 },
-      (_, i) => `/portfolio/government-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/government-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -297,7 +297,7 @@ export const projects: Project[] = [
     supplied: ["Office pod"],
     photos: Array.from(
       { length: 5 },
-      (_, i) => `/portfolio/banking-office-pod-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/banking-office-pod-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -312,7 +312,7 @@ export const projects: Project[] = [
     supplied: ["Office workstations", "Director table", "Meeting table"],
     photos: Array.from(
       { length: 9 },
-      (_, i) => `/portfolio/manufacturing-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/manufacturing-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -327,7 +327,7 @@ export const projects: Project[] = [
     supplied: ["Office workstations", "Storage cabinets"],
     photos: Array.from(
       { length: 5 },
-      (_, i) => `/portfolio/industrial-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/industrial-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -342,7 +342,7 @@ export const projects: Project[] = [
     supplied: ["Office workstations"],
     photos: Array.from(
       { length: 7 },
-      (_, i) => `/portfolio/automotive-office-2026/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/automotive-office-2026/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -357,7 +357,7 @@ export const projects: Project[] = [
     supplied: ["Office workstations", "Managerial table", "Storage cabinets"],
     photos: Array.from(
       { length: 9 },
-      (_, i) => `/portfolio/logistics-office-2026/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/logistics-office-2026/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -371,7 +371,7 @@ export const projects: Project[] = [
     supplied: ["Designer meeting table"],
     photos: Array.from(
       { length: 6 },
-      (_, i) => `/portfolio/designer-meeting-table-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/designer-meeting-table-2025/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {

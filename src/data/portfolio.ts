@@ -54,6 +54,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "industrial-office-2025",
+    location: "Port Klang, Selangor",
+    industry: "Manufacturing & Industrial",
+    type: "Industrial office",
+    year: 2025,
+    size: "15+ staff",
+    summary:
+      "Bench-style workstations for a manufacturing and industrial team of 15+ in Port Klang. Maple-finish tops on white steel legs, tinted glass desk screens, cable ports at every seat and lockable mobile pedestals, with matching low storage cabinets along the wall.",
+    supplied: ["Office workstations", "Storage cabinets"],
+    photos: Array.from(
+      { length: 5 },
+      (_, i) => `/portfolio/industrial-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "automotive-office-2026",
     location: "Lembah Beringin, Selangor",
     industry: "Automotive Manufacturing",

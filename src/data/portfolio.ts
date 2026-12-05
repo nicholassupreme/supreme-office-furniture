@@ -55,6 +55,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "showroom-office-2024",
+    location: "Malaysia",
+    industry: "Retail, F&B & Showrooms",
+    type: "Showroom office",
+    year: 2024,
+    size: "8+ staff",
+    summary:
+      "An office refit for a car showroom team of 8+: white-top workstations on white steel frames with grey fabric screens at every seat, matched with mesh task chairs and lockable three-drawer mobile pedestals.",
+    supplied: ["Office workstations (8+ seaters)", "Office chairs", "Mobile pedestals"],
+    photos: Array.from(
+      { length: 4 },
+      (_, i) => `/portfolio/showroom-office-2024/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "education-office-2025",
     location: "Klang, Selangor",
     industry: "Education",

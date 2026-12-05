@@ -55,6 +55,20 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "manufacturing-training-shah-alam-2025",
+    location: "Shah Alam, Selangor",
+    industry: "Manufacturing & Industrial",
+    type: "Training room",
+    year: 2025,
+    summary:
+      "A training room for a manufacturing company in Shah Alam: flip-top training tables with maple-finish tops, modesty panels, white frames and castors, cable ports on the tabletops, and red mesh nesting chairs that clear the floor when the room is reconfigured.",
+    supplied: ["Training tables", "Training chairs"],
+    photos: Array.from(
+      { length: 5 },
+      (_, i) => `/portfolio/manufacturing-training-shah-alam-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "manufacturing-office-kl-2025",
     location: "Kuala Lumpur, Wilayah Persekutuan",
     industry: "Manufacturing & Industrial",

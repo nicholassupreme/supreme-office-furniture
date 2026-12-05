@@ -5,6 +5,7 @@ const f = (id: string) =>
 /** Industry groups, in the order they appear on the portfolio page. */
 export const industries = [
   "Banking & Finance",
+  "Legal & Professional Services",
   "Technology & E-commerce",
   "Healthcare",
   "Education",
@@ -53,6 +54,21 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "legal-office-2025",
+    location: "Klang, Selangor",
+    industry: "Legal & Professional Services",
+    type: "Law firm office",
+    year: 2025,
+    size: "4 seats",
+    summary:
+      "A four-seat workstation cluster for a law firm in Klang: wood-grain desktops on white steel frames with blue fabric screens, a lockable three-drawer mobile pedestal at each seat, and a full-height open-shelf steel cabinet for files.",
+    supplied: ["Office workstations (4 seaters)", "Mobile pedestals", "Steel cabinet"],
+    photos: Array.from(
+      { length: 5 },
+      (_, i) => `/portfolio/legal-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
   {
     slug: "manufacturing-office-damansara-2025",
     location: "Damansara, Selangor",

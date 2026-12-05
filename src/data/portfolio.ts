@@ -55,6 +55,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "retail-office-damansara-2025",
+    location: "Damansara, Selangor",
+    industry: "Retail, F&B & Showrooms",
+    type: "Retail company office",
+    year: 2025,
+    size: "10+ staff",
+    summary:
+      "An office for a retail company in Damansara, set up for 10+ staff: white bench-style workstations on slim steel frames with grey fabric screens, flip-up cable ports and perforated steel modesty panels, with white three-drawer mobile pedestals under each desk.",
+    supplied: ["Workstations (10+ seaters)", "Mobile pedestals"],
+    photos: Array.from(
+      { length: 8 },
+      (_, i) => `/portfolio/retail-office-damansara-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "logistics-office-port-klang-2023",
     location: "Port Klang, Selangor",
     industry: "Logistics & Warehousing",

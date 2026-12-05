@@ -54,6 +54,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "manufacturing-office-2025",
+    location: "Port Klang, Selangor",
+    industry: "Manufacturing & Industrial",
+    type: "Manufacturing office",
+    year: 2025,
+    size: "10+ staff",
+    summary:
+      "A complete, all-white office fit-out for a manufacturing team of 10+ in Port Klang: bench workstations with frosted screens, cable ports and lockable pedestals, a director's table in dark woodgrain, and a boardroom meeting table with pop-up power modules seating ten.",
+    supplied: ["Office workstations", "Director table", "Meeting table"],
+    photos: Array.from(
+      { length: 9 },
+      (_, i) => `/portfolio/manufacturing-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "industrial-office-2025",
     location: "Port Klang, Selangor",
     industry: "Manufacturing & Industrial",

@@ -55,6 +55,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "manufacturing-office-kl-2025",
+    location: "Kuala Lumpur, Wilayah Persekutuan",
+    industry: "Manufacturing & Industrial",
+    type: "Manufacturing office",
+    year: 2025,
+    size: "10+ staff",
+    summary:
+      "A sit-stand office for a manufacturing team of 10+ in Kuala Lumpur: electric height-adjustable workstations with maple-finish tops, white frames and memory-preset controllers, grey fabric screens, cable management at every seat, and lockable three-drawer mobile pedestals.",
+    supplied: ["Height-adjustable workstations (10+ seaters)", "Mobile pedestals"],
+    photos: Array.from(
+      { length: 4 },
+      (_, i) => `/portfolio/manufacturing-office-kl-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "showroom-office-2024",
     location: "Malaysia",
     industry: "Retail, F&B & Showrooms",

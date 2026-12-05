@@ -54,6 +54,29 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "government-office-2025",
+    location: "Putrajaya, Wilayah Persekutuan",
+    industry: "Government & GLCs",
+    type: "Government office",
+    year: 2025,
+    size: "80+ staff",
+    summary:
+      "A large government office fit-out in Putrajaya: workstations for 80+ staff, a custom-made main conference table and a smaller meeting table together seating over 50 people at once, a marble-finish custom reception desk with gold trim, managerial and director table sets with matching cabinets, and meeting tables for the other rooms.",
+    supplied: [
+      "Office workstations",
+      "Large and small meeting tables (50+ attendees)",
+      "Custom reception desk",
+      "Managerial tables",
+      "Director tables",
+      "Custom cabinets",
+      "Meeting tables for other rooms",
+    ],
+    photos: Array.from(
+      { length: 9 },
+      (_, i) => `/portfolio/government-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "banking-office-pod-2025",
     location: "Kuala Lumpur, Wilayah Persekutuan",
     industry: "Banking & Finance",

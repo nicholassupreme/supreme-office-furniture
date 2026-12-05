@@ -54,6 +54,20 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "banking-office-pod-2025",
+    location: "Kuala Lumpur, Wilayah Persekutuan",
+    industry: "Banking & Finance",
+    type: "Office pod",
+    year: 2025,
+    summary:
+      "A single-person acoustic office pod for a banking and finance office in Kuala Lumpur: charcoal exterior, full-height glass door with matte black handle, orange acoustic felt lining, carpeted floor, wood-grain worktop, LED downlight, ventilation, and built-in power and USB-C charging for private calls and focused work.",
+    supplied: ["Office pod"],
+    photos: Array.from(
+      { length: 5 },
+      (_, i) => `/portfolio/banking-office-pod-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "manufacturing-office-2025",
     location: "Port Klang, Selangor",
     industry: "Manufacturing & Industrial",

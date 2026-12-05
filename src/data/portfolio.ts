@@ -69,7 +69,7 @@ export const projects: Project[] = [
   },
   {
     slug: "industrial-office-2022",
-    location: "Malaysia",
+    location: "Klang, Selangor",
     industry: "Manufacturing & Industrial",
     type: "Industrial office",
     year: 2022,

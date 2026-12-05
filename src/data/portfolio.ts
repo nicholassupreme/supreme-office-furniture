@@ -53,6 +53,20 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "designer-meeting-table-2025",
+    location: "Malaysia",
+    industry: "Media & Creative",
+    type: "Designer meeting table",
+    year: 2025,
+    summary:
+      "A custom designer meeting table for a creative workspace: rounded-end oval top with black edging, a built-in power and cable module, and twin fluted pedestal bases.",
+    supplied: ["Designer meeting table"],
+    photos: Array.from(
+      { length: 6 },
+      (_, i) => `/portfolio/designer-meeting-table-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "oil-gas-office-2026",
     location: "Papar, Sabah",
     industry: "Oil, Gas & Energy",

@@ -54,6 +54,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "finance-office-2024",
+    location: "Kuala Lumpur, Wilayah Persekutuan",
+    industry: "Banking & Finance",
+    type: "Finance office",
+    year: 2024,
+    size: "20+ staff",
+    summary:
+      "An open-plan office for a finance team of 20+ in Kuala Lumpur: long bench-style workstations with white tops, grey panel legs and cable ports at every seat, matched with mesh task chairs, plus rectangular and round meeting tables for the meeting rooms.",
+    supplied: ["Office workstations", "Office chairs", "Meeting tables"],
+    photos: Array.from(
+      { length: 4 },
+      (_, i) => `/portfolio/finance-office-2024/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "logistics-office-pods-2025",
     location: "Bangsar, Kuala Lumpur",
     industry: "Logistics & Warehousing",

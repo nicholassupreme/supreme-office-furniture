@@ -19,7 +19,7 @@ env:
   R2_ACCOUNT_ID: 495e30f29ca4ca85a078f9cbac471054
   R2_BUCKET: supreme-products
   R2_PREFIX: s/1022051/site
-  ASSET_DIRS: desc-images clients ace products hero blog services badges configurator
+  ASSET_DIRS: desc-images clients ace products hero blog services badges configurator portfolio
   PUBLIC_BASE: https://pub-0394e669f99a47be83c5487b3c89e601.r2.dev
   AWS_DEFAULT_REGION: auto
   AWS_REQUEST_CHECKSUM_CALCULATION: when_required

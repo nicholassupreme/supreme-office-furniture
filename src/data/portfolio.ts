@@ -55,6 +55,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "property-office-2025",
+    location: "Malaysia",
+    industry: "Property & Construction",
+    type: "Property & construction office",
+    year: 2025,
+    size: "10+ staff",
+    summary:
+      "A full office fit-out for a property and construction company: open-plan workstations for 10+ staff with maple-finish tops, white loop legs, red fabric screens and three-drawer pedestals; a meeting room with a long walnut-finish table, cable trays and mesh meeting chairs; and white open-shelf cabinets with wood-finish tops for the filing room.",
+    supplied: ["Workstations (10+ seaters)", "Pedestals", "Meeting table", "Meeting chairs", "Cabinets"],
+    photos: Array.from(
+      { length: 7 },
+      (_, i) => `/portfolio/property-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "government-training-pj-2023",
     location: "Petaling Jaya, Selangor",
     industry: "Government & GLCs",

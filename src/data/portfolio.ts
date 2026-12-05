@@ -53,6 +53,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "logistics-office-2026",
+    location: "Malaysia",
+    industry: "Logistics & Warehousing",
+    type: "Logistics office",
+    year: 2026,
+    size: "10+ staff",
+    summary:
+      "Open-plan workstations for a logistics and shipping team of 10+, with maple-top desks, lockable mobile pedestals and mesh task chairs, plus a private managerial room with an L-shaped executive desk, headrest chair and tall storage cabinets.",
+    supplied: ["Office workstations", "Managerial table", "Storage cabinets"],
+    photos: Array.from(
+      { length: 9 },
+      (_, i) => `/portfolio/logistics-office-2026/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "designer-meeting-table-2025",
     location: "Malaysia",
     industry: "Media & Creative",

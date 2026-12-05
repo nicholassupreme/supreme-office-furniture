@@ -54,6 +54,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "logistics-office-pods-2025",
+    location: "Bangsar, Kuala Lumpur",
+    industry: "Logistics & Warehousing",
+    type: "Office pods",
+    year: 2025,
+    size: "2 units, 1 seater each",
+    summary:
+      "Two single-person acoustic office pods for a logistics and shipping office in Bangsar: charcoal exterior, full-height glass door with matte black handle, soft grey acoustic felt lining, wood-grain worktop, LED downlight and ventilation, with a bar stool for private calls and focused work.",
+    supplied: ["Office pods (2 units)"],
+    photos: [
+      "/portfolio/logistics-office-pods-2025/01.jpg",
+      "/portfolio/logistics-office-pods-2025/02.jpg",
+    ],
+  },
+  {
     slug: "government-office-2025",
     location: "Putrajaya, Wilayah Persekutuan",
     industry: "Government & GLCs",

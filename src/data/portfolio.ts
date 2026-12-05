@@ -55,6 +55,20 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "property-office-shah-alam-2025",
+    location: "Shah Alam, Selangor",
+    industry: "Property & Construction",
+    type: "Property & construction office",
+    year: 2025,
+    summary:
+      "An office for a property and construction company in Shah Alam: L-shaped corner workstations in maple finish with white steel legs, grey fabric screens with frosted upper panels and three-drawer pedestals; tall white cabinets with maple doors; and director desks with black loop legs, lockable credenzas and a built-in cable tray.",
+    supplied: ["Workstations", "Pedestals", "Cabinets", "Director desks"],
+    photos: Array.from(
+      { length: 9 },
+      (_, i) => `/portfolio/property-office-shah-alam-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "property-office-2025",
     location: "Malaysia",
     industry: "Property & Construction",

@@ -53,6 +53,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "oil-gas-office-2026",
+    location: "Papar, Sabah",
+    industry: "Oil, Gas & Energy",
+    type: "Oil & gas office",
+    year: 2026,
+    size: "40+ staff",
+    summary:
+      "Open-plan workstations for an oil, gas and energy team of 40+ in Papar, Sabah. Navy fabric partitions with glass upper panels, an overhead shelf and built-in power sockets at every desk.",
+    supplied: ["Office workstations"],
+    photos: Array.from(
+      { length: 11 },
+      (_, i) => `/portfolio/oil-gas-office-2026/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "ecommerce-office-2022",
     location: "Petaling Jaya, Selangor",
     industry: "Technology & E-commerce",

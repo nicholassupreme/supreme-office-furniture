@@ -10,6 +10,7 @@ export const industries = [
   "Education",
   "Government & GLCs",
   "Manufacturing & Industrial",
+  "Automotive Manufacturing",
   "Logistics & Warehousing",
   "Property & Construction",
   "Hospitality",
@@ -52,6 +53,21 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "automotive-office-2026",
+    location: "Lembah Beringin, Selangor",
+    industry: "Automotive Manufacturing",
+    type: "Automotive office",
+    year: 2026,
+    size: "100+ staff",
+    summary:
+      "A large open-plan office for an automotive manufacturing team of 100+ in Lembah Beringin. Long grey-top workstation runs with charcoal panel legs, built-in grommets for power and cabling, and black mesh task chairs.",
+    supplied: ["Office workstations"],
+    photos: Array.from(
+      { length: 7 },
+      (_, i) => `/portfolio/automotive-office-2026/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
   {
     slug: "logistics-office-2026",
     location: "Malaysia",

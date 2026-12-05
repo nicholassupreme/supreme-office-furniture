@@ -55,6 +55,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "education-office-2025",
+    location: "Klang, Selangor",
+    industry: "Education",
+    type: "Education office",
+    year: 2025,
+    size: "2 seats",
+    summary:
+      "Two L-shaped workstations for an education centre in Klang, set back to back: maple-finish desktops on white steel frames, grey fabric screens with frosted upper panels for privacy, and a lockable three-drawer pedestal at each desk.",
+    supplied: ["Office workstations (2 seaters)", "Pedestals"],
+    photos: Array.from(
+      { length: 4 },
+      (_, i) => `/portfolio/education-office-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "legal-office-2025",
     location: "Klang, Selangor",
     industry: "Legal & Professional Services",

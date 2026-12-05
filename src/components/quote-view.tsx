@@ -11,7 +11,8 @@ import { rm, site, waLink } from "@/lib/site";
 export function QuoteView() {
   const { items, ready, setQty, remove, clear } = useQuote();
   const [form, setForm] = useState({ name: "", company: "", phone: "", email: "", location: "", notes: "" });
-  const [contact, setContact] = useState(site.contacts[0].phone);
+  // Quotes go to Nicholas only.
+  const contact = site.contacts[0].phone;
   const { data: session, isPending } = authClient.useSession();
   const user = session?.user;
   const prefilled = useRef(false);
@@ -184,21 +185,6 @@ export function QuoteView() {
             {field("location", "Delivery location", "text", true)}
             {field("notes", "Notes", "text", true)}
           </div>
-
-          <label className="mt-5 block">
-            <span className="text-sm font-medium">Send to</span>
-            <select
-              value={contact}
-              onChange={(e) => setContact(e.target.value)}
-              className="mt-1.5 h-11 w-full rounded-xl border border-line bg-surface px-3 text-sm outline-none focus:border-brand"
-            >
-              {site.contacts.map((c) => (
-                <option key={c.phone} value={c.phone}>
-                  {c.name} · {c.display}
-                </option>
-              ))}
-            </select>
-          </label>
 
           <a
             href={waLink(message, contact)}

@@ -64,7 +64,7 @@ export const projects: Project[] = [
     supplied: ["Office workstations"],
     photos: Array.from(
       { length: 11 },
-      (_, i) => `/portfolio/oil-gas-office-2026/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/oil-gas-office-2026/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {
@@ -79,7 +79,7 @@ export const projects: Project[] = [
     supplied: ["Office workstations"],
     photos: Array.from(
       { length: 12 },
-      (_, i) => `/portfolio/industrial-office-2022/${String(i + 1).padStart(2, "0")}.jpg`,
+      (_, i) => `/media/site/portfolio/industrial-office-2022/${String(i + 1).padStart(2, "0")}.jpg`,
     ),
   },
   {

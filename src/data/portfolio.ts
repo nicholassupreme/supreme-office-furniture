@@ -54,6 +54,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "manufacturing-office-damansara-2025",
+    location: "Damansara, Selangor",
+    industry: "Manufacturing & Industrial",
+    type: "Manufacturing office",
+    year: 2025,
+    size: "20+ staff",
+    summary:
+      "An office fit-out for a manufacturer in Damansara with seating for 20+: bench-style workstations with white tops, dark frames and blue acoustic screens, some height-adjustable desks, and white mobile pedestals, plus a long oak-look training table with black legs and dining chairs for the training room.",
+    supplied: ["Office workstations", "Training tables", "Dining chairs"],
+    photos: Array.from(
+      { length: 8 },
+      (_, i) => `/portfolio/manufacturing-office-damansara-2025/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
+  },
+  {
     slug: "finance-office-2024",
     location: "Kuala Lumpur, Wilayah Persekutuan",
     industry: "Banking & Finance",

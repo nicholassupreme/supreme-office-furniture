@@ -7,6 +7,8 @@ import { ProductBuy } from "@/components/product-buy";
 import { PodPage } from "@/components/pod-page";
 import { getPodContent, layoutsOf, defaultLayout, type ModelId } from "@/data/pods";
 import { AceCompare } from "@/components/ace-compare";
+import { PodSupplyGallery } from "@/components/pod-supply-gallery";
+import { podSupply } from "@/data/pod-supply";
 import { ACE_COLUMNS } from "@/data/ace-compare";
 import { noFreeDeliveryDepts, podDept } from "@/lib/site";
 import { ProductCard, cleanName } from "@/components/product-card";
@@ -112,7 +114,8 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
         )}
       </div>
 
-      {pod && <AceCompare cols={compareCols} currentId={pod.modelId} />}
+
+      {podSupply[p.slug] && <PodSupplyGallery photos={podSupply[p.slug].photos} portrait={podSupply[p.slug].portrait} />}
 
       {!pod && p.html && (
         <section className="mt-16 grid gap-6 border-t border-line pt-12 lg:grid-cols-[1fr_2fr] lg:gap-14">
@@ -138,6 +141,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
           </div>
         </section>
       )}
+      {pod && <AceCompare cols={compareCols} currentId={pod.modelId} />}
     </div>
   );
 }

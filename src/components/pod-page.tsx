@@ -392,19 +392,22 @@ export function PodPage({
       )}
 
       {/* ── Feature blocks ─────────────────────────────────────── */}
-      <section className="mt-6 space-y-5">
-        {c.features.map((f, i) => (
-          <div key={f.title} className="grid gap-5 md:grid-cols-2">
-            <div className={`flex flex-col justify-center rounded-3xl bg-surface p-8 ring-1 ring-line/70 md:p-12 ${i % 2 ? "md:order-2" : ""}`}>
-              <h2 className="text-2xl font-semibold leading-tight tracking-[-0.02em] md:text-[30px]">{f.title}</h2>
-              <p className="mt-4 max-w-md text-[15px] leading-relaxed text-ink-2">{f.body}</p>
-            </div>
-            <div className="aspect-[4/3] overflow-hidden rounded-3xl bg-white ring-1 ring-line/70">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={f.image} alt={f.title} loading="lazy" className={`h-full w-full ${f.fit === "contain" ? "object-contain p-4" : "object-cover"}`} />
-            </div>
-          </div>
-        ))}
+      <section className="mt-6">
+        <h2 className="sr-only">Features</h2>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {c.features.map((f) => (
+            <article key={f.title} className="overflow-hidden rounded-3xl bg-surface ring-1 ring-line/70">
+              <div className="aspect-[4/3] overflow-hidden bg-white">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={f.image} alt={f.title} loading="lazy" className={`h-full w-full ${f.fit === "contain" ? "object-contain p-3" : "object-cover"}`} />
+              </div>
+              <div className="p-5">
+                <h3 className="text-[17px] font-semibold leading-snug tracking-[-0.01em]">{f.title}</h3>
+                <p className="mt-2 text-[13.5px] leading-relaxed text-ink-2">{f.body}</p>
+              </div>
+            </article>
+          ))}
+        </div>
       </section>
     </div>
   );

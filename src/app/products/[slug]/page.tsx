@@ -8,7 +8,7 @@ import { PodPage } from "@/components/pod-page";
 import { getPodContent, layoutsOf, defaultLayout, type ModelId } from "@/data/pods";
 import { AceCompare } from "@/components/ace-compare";
 import { PodSupplyGallery } from "@/components/pod-supply-gallery";
-import { projects } from "@/data/portfolio";
+import { podSupply } from "@/data/pod-supply";
 import { ACE_COLUMNS } from "@/data/ace-compare";
 import { noFreeDeliveryDepts, podDept } from "@/lib/site";
 import { ProductCard, cleanName } from "@/components/product-card";
@@ -116,22 +116,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
 
       {pod && <AceCompare cols={compareCols} currentId={pod.modelId} />}
 
-      {pod && (
-        <PodSupplyGallery
-          portrait={pod.modelId === "uno"}
-          photos={
-            pod.modelId === "uno"
-              ? Array.from({ length: 12 }, (_, i) => ({
-                  src: `/supply/ace-uno/${String(i + 1).padStart(2, "0")}.webp`,
-                  slug: "ace-uno",
-                  caption: "Ace Uno installed at a client office",
-                }))
-              : projects
-                  .filter((j) => /pod/i.test(j.type) || j.supplied?.some((x) => /pod/i.test(x)))
-                  .flatMap((j) => j.photos.map((src) => ({ src, slug: j.slug, caption: `${j.industry} · ${j.location.split(",")[0]}, ${j.year}` })))
-          }
-        />
-      )}
+      {podSupply[p.slug] && <PodSupplyGallery photos={podSupply[p.slug].photos} portrait={podSupply[p.slug].portrait} />}
 
       {!pod && p.html && (
         <section className="mt-16 grid gap-6 border-t border-line pt-12 lg:grid-cols-[1fr_2fr] lg:gap-14">

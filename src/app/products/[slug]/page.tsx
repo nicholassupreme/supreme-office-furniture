@@ -114,7 +114,6 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
         )}
       </div>
 
-      {pod && <AceCompare cols={compareCols} currentId={pod.modelId} />}
 
       {podSupply[p.slug] && <PodSupplyGallery photos={podSupply[p.slug].photos} portrait={podSupply[p.slug].portrait} />}
 
@@ -142,6 +141,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
           </div>
         </section>
       )}
+      {pod && <AceCompare cols={compareCols} currentId={pod.modelId} />}
     </div>
   );
 }

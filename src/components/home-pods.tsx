@@ -17,6 +17,7 @@ const FAMILY: Record<string, string> = {
 /** Homepage card photo overrides (local files in /public), used instead of the product's first gallery image. */
 const CARD_IMAGE: Record<string, string> = {
   meet: "/ace/meet-home-card.webp",
+  flex: "/ace/flex-home-card.webp",
 };
 
 const rowValue = (label: string, id: string) =>

@@ -7,6 +7,7 @@ import { rm, waLink } from "@/lib/site";
 import { cleanName } from "./product-card";
 import { MadeInMalaysia, isMadeInMalaysia } from "./made-in-malaysia";
 import { ImageLightbox } from "./image-lightbox";
+import { PodEnquiry } from "./pod-enquiry";
 
 type Variant = { opts: Record<string, string>; price: number | null; image?: string | null };
 
@@ -19,6 +20,7 @@ export function ProductBuy({
   basePrice,
   madeToOrder,
   noFreeDelivery = false,
+  isPod = false,
 }: {
   slug: string;
   name: string;
@@ -28,6 +30,7 @@ export function ProductBuy({
   basePrice: number | null;
   madeToOrder: boolean;
   noFreeDelivery?: boolean;
+  isPod?: boolean;
 }) {
   const { add } = useQuote();
 
@@ -168,6 +171,10 @@ export function ProductBuy({
           </fieldset>
         ))}
 
+        {isPod ? (
+          <PodEnquiry slug={slug} name={cleanName(name)} optText={optText} />
+        ) : (
+          <>
         <div className="mt-8 flex gap-3">
           <div className="flex h-12 items-center rounded-full border border-line bg-surface">
             <button className="h-full w-11 text-lg text-muted" onClick={() => setQty((q) => Math.max(1, q - 1))} aria-label="Decrease quantity">−</button>
@@ -203,6 +210,8 @@ export function ProductBuy({
         >
           <IconWhatsApp className="h-4 w-4 text-white" /> Ask on WhatsApp
         </a>
+          </>
+        )}
 
         <ul className="mt-8 divide-y divide-line rounded-2xl border border-line bg-surface text-sm">
           {[

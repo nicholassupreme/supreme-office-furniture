@@ -3,9 +3,8 @@
 import { useMemo, useState } from "react";
 import { MadeInMalaysia, isMadeInMalaysia } from "./made-in-malaysia";
 import { ImageLightbox } from "./image-lightbox";
-import { useQuote } from "./quote-store";
-import { IconWhatsApp } from "./icons";
-import { rm, waLink } from "@/lib/site";
+import { PodEnquiry } from "./pod-enquiry";
+import { rm } from "@/lib/site";
 import Link from "next/link";
 import type { PodContent } from "@/data/pods";
 
@@ -34,11 +33,9 @@ export function PodPage({
   content: PodContent;
   siblings: Sibling[];
 }) {
-  const { add } = useQuote();
   const gallery = c.gallery;
   const [active, setActive] = useState(0); // index into `gallery`
   const [lightbox, setLightbox] = useState(false);
-  const [qty, setQty] = useState(1);
   const [tab, setTab] = useState<Tab>("description");
   // Start on the colour whose photo is the first gallery image, so photo and selection agree
   const [sel, setSel] = useState<Record<string, string>>(() => {
@@ -218,28 +215,7 @@ export function PodPage({
             })}
           </div>
 
-          <div className="mt-6 flex gap-3">
-            <div className="flex h-12 items-center rounded-full border border-line bg-surface">
-              <button className="h-full w-11 text-lg text-muted" onClick={() => setQty((q) => Math.max(1, q - 1))} aria-label="Decrease quantity">−</button>
-              <input value={qty} onChange={(e) => setQty(Math.max(1, parseInt(e.target.value) || 1))} inputMode="numeric" className="tabular w-10 bg-transparent text-center text-sm font-semibold outline-none" aria-label="Quantity" />
-              <button className="h-full w-11 text-lg text-muted" onClick={() => setQty((q) => q + 1)} aria-label="Increase quantity">+</button>
-            </div>
-            <button
-              disabled={!match}
-              onClick={() => add({ slug, name, image: c.swatches[sel[colourOpt ?? ""]]?.image ?? gallery[0] ?? null, opts: sel, price, noFreeDelivery: true }, qty)}
-              className="h-12 flex-1 rounded-full bg-accent text-sm font-semibold text-white transition hover:bg-accent-ink disabled:opacity-40"
-            >
-              Add to quote
-            </button>
-          </div>
-          <a
-            href={waLink(`Hi Supreme, I'm interested in: ${name} (${optText}), qty ${qty}. https://www.supreme.com.my/products/${slug}`)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-3 flex h-12 items-center justify-center gap-2 rounded-full bg-wa text-sm font-semibold text-white transition hover:bg-wa-ink"
-          >
-            <IconWhatsApp className="h-4 w-4 text-white" /> Ask on WhatsApp
-          </a>
+          <PodEnquiry slug={slug} name={name} optText={optText} />
 
           <div className="mt-6 overflow-hidden rounded-2xl border border-line bg-surface text-sm">
             <div className="grid grid-cols-[auto_1fr] gap-x-6 gap-y-3 p-4">

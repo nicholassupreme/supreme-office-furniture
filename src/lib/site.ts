@@ -19,6 +19,10 @@ export const site = {
   ],
 };
 
+/** Ace Office Pods' own line. Every pod enquiry goes here, not to the Supreme sales numbers. */
+export const acePods = { phone: "601154352700", display: "+60 11-5435 2700" };
+export const podDept = "office-phone-booth-open-pods";
+
 /** Heavy / bulky departments: never part of the free-delivery offer (transport charge applies). */
 export const noFreeDeliveryDepts = ["security-safe-box", "office-phone-booth-open-pods"];
 

@@ -22,7 +22,7 @@ export function PodEnquiry({ slug, name, optText }: { slug: string; name: string
       <a
         href={`tel:+${acePods.phone}`}
         onClick={() => ev("call")}
-        className="mt-3 flex h-12 items-center justify-center rounded-full border border-line text-sm font-semibold transition hover:border-ink/30"
+        className="mt-3 flex h-12 items-center justify-center rounded-full bg-accent text-sm font-semibold text-white transition hover:bg-accent-ink"
       >
         Call Ace Pods · {acePods.display}
       </a>

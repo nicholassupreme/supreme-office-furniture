@@ -17,14 +17,14 @@ export function PodEnquiry({ slug, name, optText }: { slug: string; name: string
         rel="noopener noreferrer"
         className="flex h-12 items-center justify-center gap-2 rounded-full bg-wa text-sm font-semibold text-white transition hover:bg-wa-ink"
       >
-        <IconWhatsApp className="h-4 w-4 text-white" /> WhatsApp Ace Pods
+        <IconWhatsApp className="h-4 w-4 text-white" /> WhatsApp Us
       </a>
       <a
         href={`tel:+${acePods.phone}`}
         onClick={() => ev("call")}
         className="mt-3 flex h-12 items-center justify-center rounded-full bg-accent text-sm font-semibold text-white transition hover:bg-accent-ink"
       >
-        Call Ace Pods · {acePods.display}
+        Call Us
       </a>
       <p className="mt-3 text-center text-[13px] text-muted">Pod enquiries are handled directly by the Ace Pods team.</p>
     </div>

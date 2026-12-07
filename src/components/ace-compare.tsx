@@ -54,7 +54,7 @@ export function AceCompare({ cols, currentId }: { cols: CompareCol[]; currentId:
                     rel="noopener noreferrer"
                     className="mt-2 block text-xs font-semibold text-wa-ink hover:underline"
                   >
-                    WhatsApp Ace Pods
+                    WhatsApp Us
                   </a>
                 </div>
               );

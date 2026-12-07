@@ -21,4 +21,12 @@ export const podSupply: Record<string, { portrait?: boolean; photos: SupplyPhoto
       caption: "Ace Plus installed at a client office",
     })),
   },
+  "ace-meet-office-pod-office-phone-booth-for-2-4-seater-kindly-contact-us-before-order-": {
+    portrait: true,
+    photos: Array.from({ length: 16 }, (_, i) => ({
+      src: `/supply/ace-meet/${String(i + 1).padStart(2, "0")}.webp`,
+      slug: "ace-meet",
+      caption: "Ace Meet installed at a client office",
+    })),
+  },
 };

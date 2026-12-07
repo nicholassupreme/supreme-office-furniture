@@ -22,6 +22,7 @@ export function PodEnquiry({ slug, name, optText }: { slug: string; name: string
       <a
         href={`tel:+${acePods.phone}`}
         onClick={() => ev("call")}
+        target="_blank" rel="noopener noreferrer"
         className="mt-3 flex h-12 items-center justify-center rounded-full bg-accent text-sm font-semibold text-white transition hover:bg-accent-ink"
       >
         Call Us

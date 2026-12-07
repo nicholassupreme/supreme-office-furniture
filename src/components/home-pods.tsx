@@ -103,11 +103,12 @@ export function HomePods() {
       <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
         <a
           href={waLink("Hi Ace Pods, I'd like help choosing a pod size.", acePods.phone)}
+          target="_blank" rel="noopener noreferrer"
           className="rounded-full bg-[#25D366] px-5 py-3 text-sm font-semibold text-white hover:brightness-95"
         >
           WhatsApp Us
         </a>
-        <a href={`tel:+${acePods.phone}`} className="rounded-full bg-accent px-5 py-3 text-sm font-semibold text-white hover:bg-accent-ink">
+        <a href={`tel:+${acePods.phone}`} target="_blank" rel="noopener noreferrer" className="rounded-full bg-accent px-5 py-3 text-sm font-semibold text-white hover:bg-accent-ink">
           Call Us
         </a>
         <span className="text-sm text-muted">Not sure which size? Pod enquiries go straight to the Ace Pods team.</span>

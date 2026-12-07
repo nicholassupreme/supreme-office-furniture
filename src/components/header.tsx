@@ -70,7 +70,7 @@ export function Header({ stars, booths, boothCount }: { stars: Record<string, St
             Free delivery in Klang Valley above RM1,500 · T&amp;C apply
           </p>
           <div className="flex items-center gap-5">
-            <a href={`tel:+${site.whatsapp}`} className="tabular hover:text-white">{site.whatsappDisplay}</a>
+            <a href={`tel:+${site.whatsapp}`} target="_blank" rel="noopener noreferrer" className="tabular hover:text-white">{site.whatsappDisplay}</a>
             <Link href="/portfolio" className="hover:text-white">Portfolio</Link>
             <Link href="/contact" className="hover:text-white">Showroom in Klang →</Link>
           </div>

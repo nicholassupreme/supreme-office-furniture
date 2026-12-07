@@ -13,4 +13,12 @@ export const podSupply: Record<string, { portrait?: boolean; photos: SupplyPhoto
       caption: "Ace Uno installed at a client office",
     })),
   },
+  "ace-plus-office-pod-phone-booth-silent-acoustic-pod-for-1-seater-kindly-contact-us-before-ordering-": {
+    portrait: true,
+    photos: Array.from({ length: 8 }, (_, i) => ({
+      src: `/supply/ace-plus/${String(i + 1).padStart(2, "0")}.webp`,
+      slug: "ace-plus",
+      caption: "Ace Plus installed at a client office",
+    })),
+  },
 };

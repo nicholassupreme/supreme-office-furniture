@@ -20,6 +20,7 @@ import { ProjectTile } from "@/components/project-card";
 import { ClientLogos } from "@/components/client-logos";
 import { HeroHeadline } from "@/components/hero-headline";
 import { HeroPhotos } from "@/components/hero-photos";
+import { HomePods } from "@/components/home-pods";
 
 /** Homepage workstation picker: one chip per seater range, hero photo from the same G-leg fabric-partition line so the images match. */
 const WORKSTATION_GROUPS = [
@@ -230,6 +231,8 @@ export default function Home() {
           waHref={waLink("Hi Supreme, I'd like to customise a workstation.")}
         />
       </section>
+
+      <HomePods />
 
       {/* Portfolio preview */}
       <section className="mx-auto mt-20 max-w-[1320px] px-4 md:mt-28 md:px-6">

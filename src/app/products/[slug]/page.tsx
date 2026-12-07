@@ -118,9 +118,18 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
 
       {pod && (
         <PodSupplyGallery
-          photos={projects
-            .filter((j) => /pod/i.test(j.type) || j.supplied?.some((x) => /pod/i.test(x)))
-            .flatMap((j) => j.photos.map((src) => ({ src, slug: j.slug, caption: `${j.industry} · ${j.location.split(",")[0]}, ${j.year}` })))}
+          portrait={pod.modelId === "uno"}
+          photos={
+            pod.modelId === "uno"
+              ? Array.from({ length: 12 }, (_, i) => ({
+                  src: `/supply/ace-uno/${String(i + 1).padStart(2, "0")}.webp`,
+                  slug: "ace-uno",
+                  caption: "Ace Uno installed at a client office",
+                }))
+              : projects
+                  .filter((j) => /pod/i.test(j.type) || j.supplied?.some((x) => /pod/i.test(x)))
+                  .flatMap((j) => j.photos.map((src) => ({ src, slug: j.slug, caption: `${j.industry} · ${j.location.split(",")[0]}, ${j.year}` })))
+          }
         />
       )}
 

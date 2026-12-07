@@ -7,7 +7,7 @@ import { ImageLightbox } from "./image-lightbox";
 export type SupplyPhoto = { src: string; caption: string; slug: string };
 
 /** A small gallery of pods we've already supplied and installed for clients. Client names are never shown. */
-export function PodSupplyGallery({ photos }: { photos: SupplyPhoto[] }) {
+export function PodSupplyGallery({ photos, portrait = false }: { photos: SupplyPhoto[]; portrait?: boolean }) {
   const [open, setOpen] = useState<number | null>(null);
   if (photos.length === 0) return null;
   return (
@@ -22,7 +22,7 @@ export function PodSupplyGallery({ photos }: { photos: SupplyPhoto[] }) {
             type="button"
             onClick={() => setOpen(i)}
             aria-label={`Enlarge photo: ${p.caption}`}
-            className="group relative aspect-[4/3] cursor-zoom-in overflow-hidden rounded-2xl bg-line"
+            className={`group relative cursor-zoom-in overflow-hidden rounded-2xl bg-line ${portrait ? "aspect-[3/4]" : "aspect-[4/3]"}`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={p.src} alt={p.caption} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.04]" />

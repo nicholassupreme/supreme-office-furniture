@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { rm } from "@/lib/site";
+import { acePods, rm, waLink } from "@/lib/site";
+import { track } from "@/lib/analytics";
 import { ACE_ROWS } from "@/data/ace-compare";
 
 export type CompareCol = { id: string; slug: string; short: string; image: string | null; price: number | null; priceMax: number | null };
@@ -46,6 +47,15 @@ export function AceCompare({ cols, currentId }: { cols: CompareCol[]; currentId:
                       View details
                     </Link>
                   )}
+                  <a
+                    href={waLink(`Hi Ace Pods, I'm interested in: ${c.short}. https://www.supreme.com.my/products/${c.slug}`, acePods.phone)}
+                    onClick={() => track("pod_enquiry", { method: "whatsapp", product: c.slug, page_path: "compare" })}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 block text-xs font-semibold text-wa-ink hover:underline"
+                  >
+                    WhatsApp Ace Pods
+                  </a>
                 </div>
               );
             })}

@@ -3,6 +3,10 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { authClient } from "@/lib/auth-client";
 import { track } from "@/lib/analytics";
+import { podSeats } from "@/lib/ace-order";
+
+/** Pods are enquired directly with Ace Pods, so they never live in the quote basket. */
+const notPod = (i: QuoteItem) => podSeats(i.slug) == null;
 
 export type QuoteItem = {
   key: string; // slug + chosen options
@@ -55,7 +59,7 @@ export function QuoteProvider({ children }: { children: React.ReactNode }) {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       // eslint-disable-next-line react-hooks/set-state-in-effect -- hydrate from storage once on mount
-      if (raw) setItems(JSON.parse(raw));
+      if (raw) setItems((JSON.parse(raw) as QuoteItem[]).filter(notPod));
     } catch {}
     setReady(true);
   }, []);
@@ -80,7 +84,7 @@ export function QuoteProvider({ children }: { children: React.ReactNode }) {
       .then((r) => (r.ok ? r.json() : null))
       .then((data: { items: QuoteItem[] } | null) => {
         if (cancelled || !data) return;
-        setItems((local) => mergeBaskets(data.items, local));
+        setItems((local) => mergeBaskets(data.items, local).filter(notPod));
         syncedFor.current = userId;
       })
       .catch(() => {});
@@ -103,6 +107,7 @@ export function QuoteProvider({ children }: { children: React.ReactNode }) {
   }, [items, userId, ready]);
 
   const add: Ctx["add"] = useCallback((item, qty = 1) => {
+    if (podSeats(item.slug) != null) return;
     track("add_to_quote", { item_name: item.name, qty });
     const key = item.slug + "|" + Object.entries(item.opts).map(([k, v]) => `${k}=${v}`).join("|");
     setItems((prev) => {

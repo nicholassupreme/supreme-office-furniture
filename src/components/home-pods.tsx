@@ -14,6 +14,11 @@ const FAMILY: Record<string, string> = {
   hub: "ace-hub",
 };
 
+/** Homepage card photo overrides (local files in /public), used instead of the product's first gallery image. */
+const CARD_IMAGE: Record<string, string> = {
+  meet: "/ace/meet-home-card.webp",
+};
+
 const rowValue = (label: string, id: string) =>
   ACE_ROWS.find(([l]) => l === label)?.[1][id];
 
@@ -33,7 +38,7 @@ export function HomePods() {
       id: col.id,
       name: col.short,
       href: `/products/${col.slug}`,
-      image: main?.images[0] ?? null,
+      image: CARD_IMAGE[col.id] ?? main?.images[0] ?? null,
       seats: rowValue("Seats", col.id) ?? "",
       footprint: size ? `${size[0]} × ${size[1]} mm` : null,
       from: prices.length ? rm(Math.min(...prices)) : null,

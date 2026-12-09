@@ -317,29 +317,17 @@
   "price": 28000,
   "blurb": "Two sofa settees facing a fixed centre table, for up to four people.",
   "gallery": [
-   "/media/site/ace/meet-dk1-orange-squash.webp",
    "/media/site/ace/meet-dk1-grey-ash.webp",
-   "/media/site/ace/meet-dk1-mustard-yellow.webp",
    "/media/site/ace/meet-dk1-ocean-blue.webp",
-   "/media/site/ace/meet-dk1-charcoal-grey.webp",
-   "/media/site/ace/meet-dk1-green-moss.webp",
    "/media/site/ace/meet-dk1-menu.webp"
   ],
   "colourImages": {
-   "Orange Squash": "/media/site/ace/meet-dk1-orange-squash.webp",
-   "Mustard Yellow": "/media/site/ace/meet-dk1-mustard-yellow.webp",
-   "Green Moss": "/media/site/ace/meet-dk1-green-moss.webp",
    "Ocean Blue": "/media/site/ace/meet-dk1-ocean-blue.webp",
-   "Grey Ash": "/media/site/ace/meet-dk1-grey-ash.webp",
-   "Charcoal Grey": "/media/site/ace/meet-dk1-charcoal-grey.webp"
+   "Grey Ash": "/media/site/ace/meet-dk1-grey-ash.webp"
   },
   "colours": [
-   "Orange Squash",
-   "Mustard Yellow",
-   "Green Moss",
    "Ocean Blue",
-   "Grey Ash",
-   "Charcoal Grey"
+   "Grey Ash"
   ],
   "interior": [
    "Shimo Ash"

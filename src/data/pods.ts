@@ -353,7 +353,7 @@ const models: Record<ModelId, Model> = {
       illum: SHARED.strip2, power: SHARED.ledW2,
     }),
     features: [
-      { title: "A meeting room without the renovation", body: "Ace Meet gives a small team a private, enclosed space in the middle of an open-plan office. There is no construction, and it installs with minimal disruption.", image: A("meet-dk1-orange-squash"), fit: "contain" },
+      { title: "A meeting room without the renovation", body: "Ace Meet gives a small team a private, enclosed space in the middle of an open-plan office. There is no construction, and it installs with minimal disruption.", image: A("meet-dk1-grey-ash"), fit: "contain" },
       { title: "Pick your layout", body: "Choose an empty pod, a sofa settee with a fixed centre table, a height-adjustable table, a fixed-height table, or the sofa layout with a whiteboard. Each layout is its own product, with its own price.", image: A("meet-dk1-menu"), fit: "contain" },
       { title: "Quiet and fresh", body: "Verified at 27 dB(A) by TÜV SÜD. Two super silent fans plus an exhaust fan move 310 CFM, so the air stays fresh during longer meetings.", image: A("meet-dk2"), fit: "contain" },
       { title: "Six colours to match your office", body: SIX_BODY, image: A("six-colour-chart"), fit: "contain" },

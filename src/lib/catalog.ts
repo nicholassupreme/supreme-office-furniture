@@ -116,9 +116,14 @@ const MENU_BOOTHS: [string, string, string][] = [
 
 export type MenuBooth = { slug: string; name: string; tag: string; price: number | null; image: string | null };
 
+/** Menu photo overrides (e.g. show a furnished pod instead of the empty one). */
+const MENU_IMAGE: Record<string, string> = {
+  "ace-meet-office-pod-office-phone-booth-for-2-4-seater-kindly-contact-us-before-order-": "/ace/meet-menu.webp",
+};
+
 export function menuBooths(): MenuBooth[] {
   return MENU_BOOTHS.flatMap(([slug, name, tag]) => {
     const p = getProduct(slug);
-    return p ? [{ slug, name, tag, price: p.price, image: p.images[0] ?? null }] : [];
+    return p ? [{ slug, name, tag, price: p.price, image: MENU_IMAGE[slug] ?? p.images[0] ?? null }] : [];
   });
 }

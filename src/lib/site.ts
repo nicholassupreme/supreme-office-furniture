@@ -1,3 +1,6 @@
+/** Bump when the catalogue or page content changes. Used as <lastmod> in the sitemap (Google ignores dates that change on every deploy). */
+export const contentUpdated = "2026-12-09";
+
 export const site = {
   name: "Supreme Office Furniture",
   legal: "Supreme Office Furniture System Sdn Bhd",

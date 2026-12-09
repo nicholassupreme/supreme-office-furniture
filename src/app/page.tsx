@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { taxonomy } from "@/lib/taxonomy";
@@ -21,6 +22,35 @@ import { ClientLogos } from "@/components/client-logos";
 import { HeroHeadline } from "@/components/hero-headline";
 import { HeroPhotos } from "@/components/hero-photos";
 import { HomePods } from "@/components/home-pods";
+import { jsonLdString } from "@/lib/seo";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
+
+const businessLd = {
+  "@context": "https://schema.org",
+  "@type": ["FurnitureStore", "LocalBusiness"],
+  "@id": `${site.url}/#business`,
+  name: site.name,
+  legalName: site.legal,
+  url: site.url,
+  logo: `${site.url}/logo.png`,
+  image: `${site.url}/logo.png`,
+  telephone: "+60" + site.whatsapp.slice(2),
+  email: site.email,
+  foundingDate: String(site.founded),
+  priceRange: "RM",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: site.address[0],
+    addressLocality: "Klang",
+    addressRegion: "Selangor",
+    postalCode: "41400",
+    addressCountry: "MY",
+  },
+  areaServed: { "@type": "Country", name: "Malaysia" },
+  hasMap: site.maps,
+};
+const websiteLd = { "@context": "https://schema.org", "@type": "WebSite", name: site.name, url: site.url };
 
 /** Homepage workstation picker: one chip per seater range, hero photo from the same G-leg fabric-partition line so the images match. */
 const WORKSTATION_GROUPS = [
@@ -37,6 +67,7 @@ export default function Home() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString([businessLd, websiteLd]) }} />
       {/* Hero */}
       <section className="mx-auto max-w-[1320px] px-4 pt-5 md:px-6 md:pt-8">
         <div className="relative overflow-hidden rounded-[28px] bg-white ring-1 ring-line/70 md:rounded-[36px]">

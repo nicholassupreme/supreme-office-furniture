@@ -52,7 +52,9 @@ export function CollectionBrowser({
   const [price, setPrice] = useState("all");
   const [sort, setSort] = useState(sizeGroups ? "size" : aceFirst ? "featured" : "price-asc");
   const sorts = sizeGroups ? [{ id: "size", label: "Size: small to large" }, ...SORTS.filter((s) => s.id !== "featured")] : SORTS;
-  const [shown, setShown] = useState(PAGE);
+  // Small collections (safes, pods) render every product in the HTML so search engines see all of them;
+  // only big collections use infinite scroll.
+  const [shown, setShown] = useState(items.length <= 120 ? items.length : PAGE);
   const sentinel = useRef<HTMLDivElement>(null);
 
   const facetCounts = useMemo(() => {
@@ -128,7 +130,7 @@ export function CollectionBrowser({
   const visibleFacets = facets.filter((f) => facetCounts[f.slug]);
   const reset = (fn: () => void) => {
     fn();
-    setShown(PAGE);
+    setShown(items.length <= 120 ? items.length : PAGE);
   };
 
   return (

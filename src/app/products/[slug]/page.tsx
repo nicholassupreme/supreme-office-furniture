@@ -13,6 +13,7 @@ import { ACE_COLUMNS } from "@/data/ace-compare";
 import { noFreeDeliveryDepts, podDept } from "@/lib/site";
 import { ProductCard, cleanName } from "@/components/product-card";
 import { site } from "@/lib/site";
+import { brandOf, breadcrumbLd, jsonLdString, productDescription } from "@/lib/seo";
 
 
 /**
@@ -31,7 +32,7 @@ export async function generateMetadata({ params }: PageProps<"/products/[slug]">
   if (!p) return {};
   return {
     title: cleanName(p.name),
-    description: p.summary || `${cleanName(p.name)} from Supreme Office Furniture, Klang.`,
+    description: productDescription(p),
     alternates: { canonical: `/products/${slug}` },
     openGraph: { images: p.images.slice(0, 1) },
   };
@@ -61,8 +62,8 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
     "@type": "Product",
     name: cleanName(p.name),
     image: p.images.map((u) => (u.startsWith("http") ? u : site.url + u)),
-    description: p.summary,
-    brand: { "@type": "Brand", name: "Supreme Office" },
+    description: productDescription(p),
+    brand: { "@type": "Brand", name: brandOf(p) },
     url: `${site.url}/products/${p.slug}`,
     sku: p.slug,
     ...(defaultPrice(p) != null && {
@@ -78,9 +79,16 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
     }),
   };
 
+  const crumbs = [
+    { name: "Home", path: "/" },
+    { name: deptName(p.dept), path: `/collections/${p.dept}` },
+    ...(sub ? [{ name: subName(sub), path: `/collections/${sub}` }] : []),
+    { name: cleanName(p.name), path: `/products/${p.slug}` },
+  ];
+
   return (
     <div className="mx-auto max-w-[1320px] px-4 pt-6 md:px-6 md:pt-10">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString([jsonLd, breadcrumbLd(crumbs)]) }} />
 
       <nav aria-label="Breadcrumb" className="text-sm text-muted">
         <ol className="flex flex-wrap items-center gap-1.5">

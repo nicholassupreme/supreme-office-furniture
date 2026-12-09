@@ -5,6 +5,7 @@ import { services } from "@/data/services";
 
 export const metadata: Metadata = {
   title: "Office Furniture Services",
+  alternates: { canonical: "/services" },
   description:
     "Office layout planning, one-stop office renovation, furniture relocation and disposal, safe box relocation, rental and repair in Klang Valley.",
 };

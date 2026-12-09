@@ -4,6 +4,7 @@ import { IconPin, IconWhatsApp } from "@/components/icons";
 
 export const metadata: Metadata = {
   title: "Showroom & Contact",
+  alternates: { canonical: "/contact" },
   description: "Visit our office furniture showroom in Klang, Selangor, or WhatsApp our sales team for a quotation.",
 };
 

@@ -7,6 +7,7 @@ import { IconWhatsApp } from "@/components/icons";
 
 export const metadata: Metadata = {
   title: "Portfolio",
+  alternates: { canonical: "/portfolio" },
   description: `Office, college and hostel furniture projects completed by Supreme Office Furniture. ${site.projects} projects since ${site.founded}.`,
 };
 

@@ -4,9 +4,20 @@ import type { Metadata } from "next";
 import { collectionProducts, getCollection, toCard } from "@/lib/catalog";
 import { taxonomy } from "@/lib/taxonomy";
 import { CollectionBrowser } from "@/components/collection-browser";
-import { waLink } from "@/lib/site";
+import { site, waLink } from "@/lib/site";
 import { IconArrow, IconWhatsApp } from "@/components/icons";
+import { collectionSeo } from "@/data/collection-seo";
+import { breadcrumbLd, jsonLdString } from "@/lib/seo";
+import { cleanName } from "@/components/product-card";
 
+
+function seoFor(slug: string, c: NonNullable<ReturnType<typeof getCollection>>) {
+  const make = collectionSeo[slug];
+  if (!make) return null;
+  const prices = collectionProducts(c).map((p) => p.price).filter((n): n is number => n != null);
+  if (!prices.length) return null;
+  return make({ min: Math.min(...prices), max: Math.max(...prices), count: collectionProducts(c).length });
+}
 
 export function generateStaticParams() {
   const slugs = ["all", ...taxonomy.flatMap((d) => [d.slug, ...d.subs.map(([s]) => s)])];
@@ -17,9 +28,12 @@ export async function generateMetadata({ params }: PageProps<"/collections/[slug
   const { slug } = await params;
   const c = getCollection(slug);
   if (!c) return {};
+  const seo = seoFor(slug, c);
   return {
     title: c.kind === "all" ? "All Office Furniture" : `${c.name} Malaysia`,
-    description: `${c.name} from Supreme Office Furniture, Klang. ${c.blurb} Prices shown, delivery in Klang Valley.`,
+    description: seo
+      ? seo.meta
+      : `${c.name} from Supreme Office Furniture, Klang. ${c.blurb} Prices shown, delivery in Klang Valley.`,
     alternates: { canonical: `/collections/${slug}` },
   };
 }
@@ -40,10 +54,41 @@ export default async function CollectionPage({ params }: PageProps<"/collections
         ? c.dept.subs.map(([s, n]) => ({ slug: s, name: n }))
         : [];
 
+  const seo = seoFor(slug, c);
+  const crumbs = [
+    { name: "Home", path: "/" },
+    ...(c.kind === "sub" ? [{ name: c.dept.name, path: `/collections/${c.dept.slug}` }] : []),
+    { name: c.name, path: `/collections/${slug}` },
+  ];
+  const jsonLd: object[] = [
+    breadcrumbLd(crumbs),
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: c.name,
+      url: `${site.url}/collections/${slug}`,
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: products.length,
+        itemListElement: products.slice(0, 50).map((p, i) => ({
+          "@type": "ListItem", position: i + 1, url: `${site.url}/products/${p.slug}`, name: cleanName(p.name),
+        })),
+      },
+    },
+    ...(seo?.faqs.length
+      ? [{
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: seo.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+        }]
+      : []),
+  ];
+
   const isWorkstation = c.kind !== "all" && c.dept.slug === "office-workstations";
 
   return (
     <div className="mx-auto max-w-[1320px] px-4 pt-6 md:px-6 md:pt-10">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
       <nav aria-label="Breadcrumb" className="text-sm text-muted">
         <ol className="flex flex-wrap items-center gap-1.5">
           <li><Link href="/" className="hover:text-ink">Home</Link></li>
@@ -61,7 +106,15 @@ export default async function CollectionPage({ params }: PageProps<"/collections
       <div className="mt-5 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
         <div>
           <h1 className="text-[34px] font-semibold leading-tight tracking-[-0.03em] md:text-5xl">{c.name}</h1>
-          <p className="mt-3 max-w-2xl text-ink-2">{c.blurb}</p>
+          {seo ? (
+            <div className="mt-3 max-w-3xl space-y-3 text-ink-2">
+              {seo.intro.map((t) => (
+                <p key={t}>{t}</p>
+              ))}
+            </div>
+          ) : (
+            <p className="mt-3 max-w-2xl text-ink-2">{c.blurb}</p>
+          )}
         </div>
       </div>
 
@@ -132,6 +185,29 @@ export default async function CollectionPage({ params }: PageProps<"/collections
       <div className="mt-8">
         <CollectionBrowser items={items} facets={facets} facetKey={facetKey} aceFirst={c.kind !== "all" && items.some((i) => i.slug.startsWith("ace-"))} sizeGroups={c.kind !== "all" && c.dept.slug === "meeting-conference-table"} seatChips={c.kind === "dept" && c.dept.slug === "office-phone-booth-open-pods"} />
       </div>
+
+      {seo && (
+        <section className="mt-16 border-t border-line pt-12">
+          <h2 className="text-2xl font-semibold tracking-tight">{seo.guideTitle}</h2>
+          <div className="mt-6 grid gap-x-10 gap-y-6 md:grid-cols-2">
+            {seo.guide.map((g) => (
+              <div key={g.h}>
+                <h3 className="font-semibold">{g.h}</h3>
+                <p className="mt-1.5 text-ink-2">{g.p}</p>
+              </div>
+            ))}
+          </div>
+          <h2 className="mt-14 text-2xl font-semibold tracking-tight">Frequently asked questions</h2>
+          <div className="mt-6 max-w-3xl divide-y divide-line border-y border-line">
+            {seo.faqs.map((f) => (
+              <details key={f.q} className="group py-4">
+                <summary className="cursor-pointer list-none font-semibold">{f.q}</summary>
+                <p className="mt-2 text-ink-2">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

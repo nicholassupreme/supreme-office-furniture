@@ -4,6 +4,7 @@ import { IconWhatsApp } from "@/components/icons";
 
 export const metadata: Metadata = {
   title: "Partner Program",
+  alternates: { canonical: "/partners" },
   description: "Exclusive partner pricing and project support for interior designers, contractors and dealers.",
 };
 

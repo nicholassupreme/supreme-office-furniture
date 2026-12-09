@@ -96,7 +96,7 @@ export function PodPage({
                 className={`aspect-square w-[72px] shrink-0 overflow-hidden rounded-lg bg-white ring-2 transition sm:w-[84px] ${i === active ? "ring-brand" : "ring-line/60 hover:ring-brand/40"}`}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={n} alt="" loading="lazy" className="h-full w-full object-contain p-1" />
+                <img src={n} alt={`${name} – photo ${i + 1}`} loading="lazy" className="h-full w-full object-contain p-1" />
               </button>
             ))}
           </div>

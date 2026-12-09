@@ -20,6 +20,7 @@ export async function generateMetadata({
   return {
     title: `${p.type} – ${p.industry} (${p.year})`,
     description: p.summary,
+    alternates: { canonical: `/portfolio/${slug}` },
     openGraph: { images: [coverOf(p)] },
   };
 }

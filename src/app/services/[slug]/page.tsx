@@ -18,6 +18,7 @@ export async function generateMetadata({
   return {
     title: `${s.title} | Office Furniture Services`,
     description: s.body,
+    alternates: { canonical: `/services/${slug}` },
     openGraph: { images: [s.img] },
   };
 }

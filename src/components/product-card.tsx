@@ -15,6 +15,8 @@ export function cleanName(name: string) {
   return name
     .replace(/\s*[\(\-–|]\s*(kindly|please)?\s*contact us before order(ing)?\)?/i, "")
     .replace(/\s*\((pre order unit[^)]*|minimum order[^)]*)\)/i, "")
+    .replace(/RectangularSized/g, "Rectangular Sized")
+    .replace(/\bsingle[- ]seater\b/gi, "1 Seater")
     .trim();
 }
 

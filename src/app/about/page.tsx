@@ -5,6 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About Us",
+  alternates: { canonical: "/about" },
   description: "Supreme Office Furniture System has supplied Malaysian offices since 1985. ISO 9001 certified, with 5,000+ projects completed.",
 };
 

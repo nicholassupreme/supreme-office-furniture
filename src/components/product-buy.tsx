@@ -82,7 +82,7 @@ export function ProductBuy({
               className="absolute inset-0 cursor-zoom-in"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={gallery[active]} alt={name} className="absolute inset-0 m-auto h-[82%] w-[82%] object-contain" fetchPriority="high" />
+              <img src={gallery[active]} alt={cleanName(name)} className="absolute inset-0 m-auto h-[82%] w-[82%] object-contain" fetchPriority="high" />
             </button>
           )}
           {isMadeInMalaysia(slug) && <MadeInMalaysia className="absolute bottom-12 right-4 h-14 w-14" />}
@@ -120,7 +120,7 @@ export function ProductBuy({
                 aria-label={`Image ${i + 1}`}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={src} alt="" loading="lazy" className="h-full w-full object-contain p-1.5" />
+                <img src={src} alt={`${cleanName(name)} – photo ${i + 1}`} loading="lazy" className="h-full w-full object-contain p-1.5" />
               </button>
             ))}
           </div>

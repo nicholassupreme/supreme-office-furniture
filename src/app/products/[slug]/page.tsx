@@ -116,6 +116,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
             images={p.images}
             options={p.options}
             variants={p.variants}
+            swatches={p.swatches}
             basePrice={p.price}
             madeToOrder={p.made_to_order}
             noFreeDelivery={noFreeDeliveryDepts.includes(p.dept)}

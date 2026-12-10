@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { cacheLife } from "next/cache";
 import Link from "next/link";
 import { taxonomy } from "@/lib/taxonomy";
 import { site, waLink } from "@/lib/site";
@@ -6,6 +7,9 @@ import { Wordmark } from "./header";
 
 async function year() {
   "use cache";
+  // Without this, the default 15-minute lifetime applies to every page (the footer is on all of them),
+  // so each page was re-rendered on Vercel at most every 15 minutes. The year only changes once a year.
+  cacheLife("max");
   return new Date().getFullYear();
 }
 

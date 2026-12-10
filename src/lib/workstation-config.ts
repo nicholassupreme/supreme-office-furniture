@@ -41,21 +41,21 @@ export const FABRICS: Swatch[] = [
 ];
 
 export const IMG = {
-  none: "/media/site/configurator/none.svg",
-  hang: "/media/site/configurator/desk-mounted.svg",
-  stand: "/media/site/configurator/floor-standing.svg",
-  glass: "/media/site/configurator/screen-glass.webp",
-  acrylic: "/media/site/configurator/screen-acrylic.webp",
+  none: "https://supreme-media.nicholas-495.workers.dev/site/configurator/none.svg",
+  hang: "https://supreme-media.nicholas-495.workers.dev/site/configurator/desk-mounted.svg",
+  stand: "https://supreme-media.nicholas-495.workers.dev/site/configurator/floor-standing.svg",
+  glass: "https://supreme-media.nicholas-495.workers.dev/site/configurator/screen-glass.webp",
+  acrylic: "https://supreme-media.nicholas-495.workers.dev/site/configurator/screen-acrylic.webp",
 };
 
 export const LEGS = [
-  { id: "J", label: "J leg", sub: "Classic metal side leg", img: "/media/site/configurator/leg-j.svg", colours: ["White", "Silver", "Black"] },
-  { id: "JS", label: "JS leg", sub: "J leg in two-tone dark grey and silver", img: "/media/site/configurator/leg-js.svg", colours: ["Dark Grey / Silver"] },
-  { id: "IV", label: "Invert V leg", sub: "Angled legs, modern look", img: "/media/site/configurator/leg-iv.svg", colours: ["White", "Black"] },
-  { id: "Ultra", label: "Ultra leg", sub: "Four square legs with frame", img: "/media/site/configurator/leg-ultra.svg", colours: ["White", "Dark Grey"] },
-  { id: "SQ", label: "SQ leg", sub: "Square closed frame", img: "/media/site/configurator/leg-sq.svg", colours: ["Dark Grey"] },
-  { id: "SLIM", label: "SLIM leg", sub: "Slim legs with perforated modesty panel", img: "/media/site/configurator/leg-slim.svg", colours: ["White"] },
-  { id: "Panel", label: "Panel leg", sub: "Wood side panel, matches top", img: "/media/site/configurator/leg-panel.svg", colours: [] as string[] },
+  { id: "J", label: "J leg", sub: "Classic metal side leg", img: "https://supreme-media.nicholas-495.workers.dev/site/configurator/leg-j.svg", colours: ["White", "Silver", "Black"] },
+  { id: "JS", label: "JS leg", sub: "J leg in two-tone dark grey and silver", img: "https://supreme-media.nicholas-495.workers.dev/site/configurator/leg-js.svg", colours: ["Dark Grey / Silver"] },
+  { id: "IV", label: "Invert V leg", sub: "Angled legs, modern look", img: "https://supreme-media.nicholas-495.workers.dev/site/configurator/leg-iv.svg", colours: ["White", "Black"] },
+  { id: "Ultra", label: "Ultra leg", sub: "Four square legs with frame", img: "https://supreme-media.nicholas-495.workers.dev/site/configurator/leg-ultra.svg", colours: ["White", "Dark Grey"] },
+  { id: "SQ", label: "SQ leg", sub: "Square closed frame", img: "https://supreme-media.nicholas-495.workers.dev/site/configurator/leg-sq.svg", colours: ["Dark Grey"] },
+  { id: "SLIM", label: "SLIM leg", sub: "Slim legs with perforated modesty panel", img: "https://supreme-media.nicholas-495.workers.dev/site/configurator/leg-slim.svg", colours: ["White"] },
+  { id: "Panel", label: "Panel leg", sub: "Wood side panel, matches top", img: "https://supreme-media.nicholas-495.workers.dev/site/configurator/leg-panel.svg", colours: [] as string[] },
 ] as const;
 
 export type StyleId =

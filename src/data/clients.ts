@@ -7,7 +7,7 @@ export const clients: Client[] = [
   {
     "name": "RHB Bank",
     "logo": {
-      "src": "/media/site/clients/rhb.svg",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/rhb.svg",
       "w": 144,
       "h": 52
     }
@@ -15,7 +15,7 @@ export const clients: Client[] = [
   {
     "name": "Bank Negara Malaysia",
     "logo": {
-      "src": "/media/site/clients/bank-negara.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/bank-negara.png",
       "w": 88,
       "h": 108
     }
@@ -23,7 +23,7 @@ export const clients: Client[] = [
   {
     "name": "EcoWorld",
     "logo": {
-      "src": "/media/site/clients/ecoworld.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/ecoworld.png",
       "w": 588,
       "h": 154
     }
@@ -31,7 +31,7 @@ export const clients: Client[] = [
   {
     "name": "Universiti Malaya",
     "logo": {
-      "src": "/media/site/clients/universiti-malaya.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/universiti-malaya.png",
       "w": 157,
       "h": 46
     }
@@ -39,7 +39,7 @@ export const clients: Client[] = [
   {
     "name": "Concentrix",
     "logo": {
-      "src": "/media/site/clients/concentrix.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/concentrix.png",
       "w": 294,
       "h": 51
     }
@@ -47,7 +47,7 @@ export const clients: Client[] = [
   {
     "name": "Universiti Tunku Abdul Rahman (UTAR)",
     "logo": {
-      "src": "/media/site/clients/universiti_tunku_abdul_rahman_logo.jpg",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/universiti_tunku_abdul_rahman_logo.jpg",
       "w": 338,
       "h": 170
     }
@@ -55,7 +55,7 @@ export const clients: Client[] = [
   {
     "name": "Top Glove Corporation",
     "logo": {
-      "src": "/media/site/clients/top-glove.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/top-glove.png",
       "w": 106,
       "h": 115
     }
@@ -63,7 +63,7 @@ export const clients: Client[] = [
   {
     "name": "Sime Darby",
     "logo": {
-      "src": "/media/site/clients/sime-darby.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/sime-darby.png",
       "w": 101,
       "h": 98
     }
@@ -71,7 +71,7 @@ export const clients: Client[] = [
   {
     "name": "Samsung",
     "logo": {
-      "src": "/media/site/clients/samsung.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/samsung.png",
       "w": 384,
       "h": 64
     }
@@ -79,7 +79,7 @@ export const clients: Client[] = [
   {
     "name": "Parker Hannifin",
     "logo": {
-      "src": "/media/site/clients/parker.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/parker.png",
       "w": 478,
       "h": 185
     }
@@ -87,7 +87,7 @@ export const clients: Client[] = [
   {
     "name": "Northport (M) Berhad",
     "logo": {
-      "src": "/media/site/clients/northport.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/northport.png",
       "w": 93,
       "h": 108
     }
@@ -103,7 +103,7 @@ export const clients: Client[] = [
   {
     "name": "Kumpulan Wang Simpanan Pekerja (KWSP)",
     "logo": {
-      "src": "/media/site/clients/kwsp.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/kwsp.png",
       "w": 118,
       "h": 115
     }
@@ -111,7 +111,7 @@ export const clients: Client[] = [
   {
     "name": "Sime Industrial",
     "logo": {
-      "src": "/media/site/clients/sime-industrial.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/sime-industrial.png",
       "w": 573,
       "h": 240
     }
@@ -119,7 +119,7 @@ export const clients: Client[] = [
   {
     "name": "Alam Flora",
     "logo": {
-      "src": "/media/site/clients/alamflora.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/alamflora.png",
       "w": 302,
       "h": 98
     }
@@ -127,7 +127,7 @@ export const clients: Client[] = [
   {
     "name": "SME Bank",
     "logo": {
-      "src": "/media/site/clients/sme-bank.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/sme-bank.png",
       "w": 600,
       "h": 218
     }
@@ -135,7 +135,7 @@ export const clients: Client[] = [
   {
     "name": "FELDA / FGV",
     "logo": {
-      "src": "/media/site/clients/felda.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/felda.png",
       "w": 104,
       "h": 104
     }
@@ -143,7 +143,7 @@ export const clients: Client[] = [
   {
     "name": "EcoWorld Foundation",
     "logo": {
-      "src": "/media/site/clients/ecoworld-foundation.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/ecoworld-foundation.png",
       "w": 488,
       "h": 160
     }
@@ -151,7 +151,7 @@ export const clients: Client[] = [
   {
     "name": "Nord-Lock Group",
     "logo": {
-      "src": "/media/site/clients/nord-lock.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/nord-lock.png",
       "w": 600,
       "h": 149
     }
@@ -159,7 +159,7 @@ export const clients: Client[] = [
   {
     "name": "Tenaga Nasional Berhad",
     "logo": {
-      "src": "/media/site/clients/tnb.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/tnb.png",
       "w": 156,
       "h": 66
     }
@@ -167,7 +167,7 @@ export const clients: Client[] = [
   {
     "name": "Hong Leong Yamaha Motor",
     "logo": {
-      "src": "/media/site/clients/hly-motor.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/hly-motor.png",
       "w": 560,
       "h": 92
     }
@@ -175,7 +175,7 @@ export const clients: Client[] = [
   {
     "name": "Malaysia Airlines",
     "logo": {
-      "src": "/media/site/clients/malaysia-airlines.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/malaysia-airlines.png",
       "w": 146,
       "h": 33
     }
@@ -183,7 +183,7 @@ export const clients: Client[] = [
   {
     "name": "MISC Berhad",
     "logo": {
-      "src": "/media/site/clients/misc.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/misc.png",
       "w": 143,
       "h": 53
     }
@@ -191,7 +191,7 @@ export const clients: Client[] = [
   {
     "name": "Taylor's University",
     "logo": {
-      "src": "/media/site/clients/taylors.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/taylors.png",
       "w": 537,
       "h": 200
     }
@@ -199,7 +199,7 @@ export const clients: Client[] = [
   {
     "name": "DRB-HICOM",
     "logo": {
-      "src": "/media/site/clients/drb-hicom.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/drb-hicom.png",
       "w": 159,
       "h": 39
     }
@@ -207,7 +207,7 @@ export const clients: Client[] = [
   {
     "name": "UEM Land",
     "logo": {
-      "src": "/media/site/clients/uem-land.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/uem-land.png",
       "w": 158,
       "h": 87
     }
@@ -215,7 +215,7 @@ export const clients: Client[] = [
   {
     "name": "UEM Sunrise",
     "logo": {
-      "src": "/media/site/clients/uem-sunrise.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/uem-sunrise.png",
       "w": 157,
       "h": 86
     }
@@ -223,7 +223,7 @@ export const clients: Client[] = [
   {
     "name": "Sunway University",
     "logo": {
-      "src": "/media/site/clients/sunway-university.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/sunway-university.png",
       "w": 595,
       "h": 240
     }
@@ -231,7 +231,7 @@ export const clients: Client[] = [
   {
     "name": "Shell Malaysia",
     "logo": {
-      "src": "/media/site/clients/shell_logo.svg",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/shell_logo.svg",
       "w": 150,
       "h": 139
     }
@@ -239,7 +239,7 @@ export const clients: Client[] = [
   {
     "name": "Bank Pembangunan Malaysia",
     "logo": {
-      "src": "/media/site/clients/bpmb.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/bpmb.png",
       "w": 153,
       "h": 57
     }
@@ -247,7 +247,7 @@ export const clients: Client[] = [
   {
     "name": "Agrobank",
     "logo": {
-      "src": "/media/site/clients/agrobank.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/agrobank.png",
       "w": 155,
       "h": 55
     }
@@ -255,7 +255,7 @@ export const clients: Client[] = [
   {
     "name": "Sunway Group",
     "logo": {
-      "src": "/media/site/clients/sunway.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/sunway.png",
       "w": 600,
       "h": 94
     }
@@ -263,7 +263,7 @@ export const clients: Client[] = [
   {
     "name": "The New Straits Times Press",
     "logo": {
-      "src": "/media/site/clients/nst.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/nst.png",
       "w": 159,
       "h": 42
     }
@@ -271,7 +271,7 @@ export const clients: Client[] = [
   {
     "name": "Econsave Cash & Carry",
     "logo": {
-      "src": "/media/site/clients/econsave.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/econsave.png",
       "w": 600,
       "h": 125
     }
@@ -279,7 +279,7 @@ export const clients: Client[] = [
   {
     "name": "TGV Cinemas",
     "logo": {
-      "src": "/media/site/clients/tgv.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/tgv.png",
       "w": 157,
       "h": 61
     }
@@ -287,7 +287,7 @@ export const clients: Client[] = [
   {
     "name": "HeiTech Padu",
     "logo": {
-      "src": "/media/site/clients/heitech.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/heitech.png",
       "w": 97,
       "h": 115
     }
@@ -295,7 +295,7 @@ export const clients: Client[] = [
   {
     "name": "TH Plantations",
     "logo": {
-      "src": "/media/site/clients/th-plantations.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/th-plantations.png",
       "w": 144,
       "h": 87
     }
@@ -303,7 +303,7 @@ export const clients: Client[] = [
   {
     "name": "Mycron Steel",
     "logo": {
-      "src": "/media/site/clients/mycron-logo-1.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/mycron-logo-1.png",
       "w": 850,
       "h": 234
     }
@@ -311,7 +311,7 @@ export const clients: Client[] = [
   {
     "name": "Universiti Putra Malaysia",
     "logo": {
-      "src": "/media/site/clients/upm.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/upm.png",
       "w": 159,
       "h": 75
     }
@@ -319,7 +319,7 @@ export const clients: Client[] = [
   {
     "name": "Multimedia University",
     "logo": {
-      "src": "/media/site/clients/mmu.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/mmu.png",
       "w": 158,
       "h": 42
     }
@@ -327,7 +327,7 @@ export const clients: Client[] = [
   {
     "name": "SIRIM Berhad",
     "logo": {
-      "src": "/media/site/clients/sirim.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/sirim.png",
       "w": 86,
       "h": 106
     }
@@ -335,7 +335,7 @@ export const clients: Client[] = [
   {
     "name": "Harvey Norman",
     "logo": {
-      "src": "/media/site/clients/harvey-norman-brand.svg",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/harvey-norman-brand.svg",
       "w": 440,
       "h": 74
     }
@@ -343,7 +343,7 @@ export const clients: Client[] = [
   {
     "name": "SYABAS",
     "logo": {
-      "src": "/media/site/clients/syabas.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/syabas.png",
       "w": 100,
       "h": 117
     }
@@ -351,7 +351,7 @@ export const clients: Client[] = [
   {
     "name": "Tourism Selangor",
     "logo": {
-      "src": "/media/site/clients/tourism-selangor.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/tourism-selangor.png",
       "w": 136,
       "h": 38
     }
@@ -359,7 +359,7 @@ export const clients: Client[] = [
   {
     "name": "Kementerian Kewangan Malaysia",
     "logo": {
-      "src": "/media/site/clients/mof.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/mof.png",
       "w": 159,
       "h": 88
     }
@@ -367,7 +367,7 @@ export const clients: Client[] = [
   {
     "name": "SP Setia Berhad",
     "logo": {
-      "src": "/media/site/clients/spsetialogo.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/spsetialogo.png",
       "w": 584,
       "h": 203
     }
@@ -375,7 +375,7 @@ export const clients: Client[] = [
   {
     "name": "Perbadanan Putrajaya",
     "logo": {
-      "src": "/media/site/clients/putrajaya.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/putrajaya.png",
       "w": 92,
       "h": 118
     }
@@ -383,7 +383,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Perdana Menteri",
     "logo": {
-      "src": "/media/site/clients/jpm.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/jpm.png",
       "w": 124,
       "h": 92
     }
@@ -391,7 +391,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Perkhidmatan Awam",
     "logo": {
-      "src": "/media/site/clients/jpa.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/jpa.png",
       "w": 96,
       "h": 115
     }
@@ -399,7 +399,7 @@ export const clients: Client[] = [
   {
     "name": "POSCO Malaysia",
     "logo": {
-      "src": "/media/site/clients/posco_logo.svg",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/posco_logo.svg",
       "w": 1024,
       "h": 277
     }
@@ -407,7 +407,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Akauntan Negara",
     "logo": {
-      "src": "/media/site/clients/anm.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/anm.png",
       "w": 118,
       "h": 110
     }
@@ -415,7 +415,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Kerja Raya",
     "logo": {
-      "src": "/media/site/clients/jkr.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/jkr.png",
       "w": 154,
       "h": 113
     }
@@ -423,7 +423,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Kastam Diraja Malaysia",
     "logo": {
-      "src": "/media/site/clients/kastam.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/kastam.png",
       "w": 143,
       "h": 116
     }
@@ -431,7 +431,7 @@ export const clients: Client[] = [
   {
     "name": "NTT MSC",
     "logo": {
-      "src": "/media/site/clients/ntt_data_2025.svg",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/ntt_data_2025.svg",
       "w": 160,
       "h": 33
     }
@@ -439,7 +439,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Imigresen",
     "logo": {
-      "src": "/media/site/clients/imigresen.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/imigresen.png",
       "w": 102,
       "h": 111
     }
@@ -447,7 +447,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Pendaftaran Negara",
     "logo": {
-      "src": "/media/site/clients/jpn.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/jpn.png",
       "w": 125,
       "h": 116
     }
@@ -455,7 +455,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Pengangkutan Jalan",
     "logo": {
-      "src": "/media/site/clients/jpj.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/jpj.png",
       "w": 111,
       "h": 112
     }
@@ -463,7 +463,7 @@ export const clients: Client[] = [
   {
     "name": "Berjaya Roasters (Kenny Rogers Roasters)",
     "logo": {
-      "src": "/media/site/clients/logo_for_kenny_rogers_roasters.jpg",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/logo_for_kenny_rogers_roasters.jpg",
       "w": 230,
       "h": 121
     }
@@ -471,7 +471,7 @@ export const clients: Client[] = [
   {
     "name": "Polis Diraja Malaysia",
     "logo": {
-      "src": "/media/site/clients/pdrm.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/pdrm.png",
       "w": 105,
       "h": 114
     }
@@ -479,7 +479,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Bomba dan Penyelamat",
     "logo": {
-      "src": "/media/site/clients/bomba.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/bomba.png",
       "w": 91,
       "h": 113
     }
@@ -487,7 +487,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Ketenteraan Awam",
     "logo": {
-      "src": "/media/site/clients/atm.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/atm.png",
       "w": 109,
       "h": 113
     }
@@ -495,7 +495,7 @@ export const clients: Client[] = [
   {
     "name": "Ahmad Zaki Resources (AZRB)",
     "logo": {
-      "src": "/media/site/clients/azrb.jpg",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/azrb.jpg",
       "w": 3509,
       "h": 1287
     }
@@ -503,7 +503,7 @@ export const clients: Client[] = [
   {
     "name": "Suruhanjaya Pilihan Raya",
     "logo": {
-      "src": "/media/site/clients/spr.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/spr.png",
       "w": 96,
       "h": 115
     }
@@ -511,7 +511,7 @@ export const clients: Client[] = [
   {
     "name": "Radio Televisyen Malaysia",
     "logo": {
-      "src": "/media/site/clients/rtm.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/rtm.png",
       "w": 159,
       "h": 65
     }
@@ -519,7 +519,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Peguam Negara",
     "logo": {
-      "src": "/media/site/clients/peguam-negara.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/peguam-negara.png",
       "w": 70,
       "h": 115
     }
@@ -527,7 +527,7 @@ export const clients: Client[] = [
   {
     "name": "Delloyd Industries",
     "logo": {
-      "src": "/media/site/clients/delloyd.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/delloyd.png",
       "w": 600,
       "h": 170
     }
@@ -535,7 +535,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Perangkaan Malaysia (DOSM)",
     "logo": {
-      "src": "/media/site/clients/dosm.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/dosm.png",
       "w": 438,
       "h": 116
     }
@@ -543,7 +543,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Meteorologi Malaysia",
     "logo": {
-      "src": "/media/site/clients/metmalaysia.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/metmalaysia.png",
       "w": 153,
       "h": 73
     }
@@ -551,7 +551,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Alam Sekitar",
     "logo": {
-      "src": "/media/site/clients/jas.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/jas.png",
       "w": 107,
       "h": 117
     }
@@ -567,7 +567,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Pengairan dan Saliran",
     "logo": {
-      "src": "/media/site/clients/jps.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/jps.png",
       "w": 155,
       "h": 82
     }
@@ -575,7 +575,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Kimia Malaysia",
     "logo": {
-      "src": "/media/site/clients/kimia.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/kimia.png",
       "w": 144,
       "h": 78
     }
@@ -583,7 +583,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Ukur dan Pemetaan",
     "logo": {
-      "src": "/media/site/clients/jupem.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/jupem.png",
       "w": 122,
       "h": 114
     }
@@ -591,7 +591,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Perancangan Bandar dan Desa",
     "logo": {
-      "src": "/media/site/clients/planmalaysia.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/planmalaysia.png",
       "w": 118,
       "h": 118
     }
@@ -599,7 +599,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Tenaga Manusia",
     "logo": {
-      "src": "/media/site/clients/jtm.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/jtm.png",
       "w": 142,
       "h": 101
     }
@@ -607,7 +607,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Pembangunan Wanita",
     "logo": {
-      "src": "/media/site/clients/jpw.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/jpw.png",
       "w": 136,
       "h": 124
     }
@@ -623,7 +623,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Latihan Khidmat Negara",
     "logo": {
-      "src": "/media/site/clients/khidmat-negara.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/khidmat-negara.png",
       "w": 83,
       "h": 113
     }
@@ -631,7 +631,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Perikanan Malaysia",
     "logo": {
-      "src": "/media/site/clients/perikanan.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/perikanan.png",
       "w": 160,
       "h": 71
     }
@@ -639,7 +639,7 @@ export const clients: Client[] = [
   {
     "name": "FAMA",
     "logo": {
-      "src": "/media/site/clients/fama.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/fama.png",
       "w": 68,
       "h": 102
     }
@@ -647,7 +647,7 @@ export const clients: Client[] = [
   {
     "name": "Lembaga Pertubuhan Peladang",
     "logo": {
-      "src": "/media/site/clients/peladang.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/peladang.png",
       "w": 139,
       "h": 120
     }
@@ -655,7 +655,7 @@ export const clients: Client[] = [
   {
     "name": "Institut Kraf Negara",
     "logo": {
-      "src": "/media/site/clients/kraftangan.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/kraftangan.png",
       "w": 66,
       "h": 97
     }
@@ -663,7 +663,7 @@ export const clients: Client[] = [
   {
     "name": "Dewan Bahasa dan Pustaka",
     "logo": {
-      "src": "/media/site/clients/dbp.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/dbp.png",
       "w": 159,
       "h": 82
     }
@@ -671,7 +671,7 @@ export const clients: Client[] = [
   {
     "name": "Perpustakaan Negara Malaysia",
     "logo": {
-      "src": "/media/site/clients/pnm.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/pnm.png",
       "w": 112,
       "h": 117
     }
@@ -679,7 +679,7 @@ export const clients: Client[] = [
   {
     "name": "Yayasan Kebajikan Negara",
     "logo": {
-      "src": "/media/site/clients/ykn.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/ykn.png",
       "w": 112,
       "h": 113
     }
@@ -687,7 +687,7 @@ export const clients: Client[] = [
   {
     "name": "Dewan Bandaraya Kuala Lumpur",
     "logo": {
-      "src": "/media/site/clients/dbkl.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/dbkl.png",
       "w": 93,
       "h": 115
     }
@@ -695,7 +695,7 @@ export const clients: Client[] = [
   {
     "name": "Malaysia Bible Seminary",
     "logo": {
-      "src": "/media/site/clients/mbs.logo_.web2_.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/mbs.logo_.web2_.png",
       "w": 265,
       "h": 201
     }
@@ -703,7 +703,7 @@ export const clients: Client[] = [
   {
     "name": "Majlis Bandaraya Petaling Jaya",
     "logo": {
-      "src": "/media/site/clients/mbpj.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/mbpj.png",
       "w": 102,
       "h": 115
     }
@@ -711,7 +711,7 @@ export const clients: Client[] = [
   {
     "name": "Majlis Perbandaran Klang",
     "logo": {
-      "src": "/media/site/clients/mp-klang.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/mp-klang.png",
       "w": 102,
       "h": 110
     }
@@ -719,7 +719,7 @@ export const clients: Client[] = [
   {
     "name": "Majlis Agama Islam Selangor",
     "logo": {
-      "src": "/media/site/clients/mais.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/mais.png",
       "w": 75,
       "h": 116
     }
@@ -727,7 +727,7 @@ export const clients: Client[] = [
   {
     "name": "Methodist Church in Malaysia",
     "logo": {
-      "src": "/media/site/clients/methodist_malaysia.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/methodist_malaysia.png",
       "w": 98,
       "h": 95
     }
@@ -735,7 +735,7 @@ export const clients: Client[] = [
   {
     "name": "Jabatan Mufti Negeri Selangor",
     "logo": {
-      "src": "/media/site/clients/mufti-selangor.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/mufti-selangor.png",
       "w": 99,
       "h": 106
     }
@@ -743,7 +743,7 @@ export const clients: Client[] = [
   {
     "name": "Mahkamah Rendah Syariah",
     "logo": {
-      "src": "/media/site/clients/mahkamah-syariah.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/mahkamah-syariah.png",
       "w": 129,
       "h": 103
     }
@@ -751,7 +751,7 @@ export const clients: Client[] = [
   {
     "name": "Pejabat Pendidikan Daerah Klang",
     "logo": {
-      "src": "/media/site/clients/ppd-klang.png",
+      "src": "https://supreme-media.nicholas-495.workers.dev/site/clients/ppd-klang.png",
       "w": 114,
       "h": 116
     }

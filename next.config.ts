@@ -58,16 +58,15 @@ const moved: [string, string][] = [
   ["/cart", "/quote"],
 ];
 
-// Product, site and client images live in a Cloudflare R2 bucket. The r2.dev
-// address is rate-limited and not meant for production, so the site serves them
-// from its own domain at /media/*. The bucket already sends a one-year immutable
-// cache header, which Vercel's CDN honours.
-const R2_ORIGIN = "https://pub-0394e669f99a47be83c5487b3c89e601.r2.dev/s/1022051";
+// Product, site and client images live in a Cloudflare R2 bucket and are served
+// by the supreme-media Worker (see cloudflare/media-worker), so they never pass
+// through Vercel and don't count against its CDN request limits.
+const MEDIA_HOST = "supreme-media.nicholas-495.workers.dev";
 
 const nextConfig: NextConfig = {
   cacheComponents: true,
-  async rewrites() {
-    return [{ source: "/media/:path*", destination: `${R2_ORIGIN}/:path*` }];
+  images: {
+    remotePatterns: [{ protocol: "https", hostname: MEDIA_HOST }],
   },
   partialPrefetching: true,
   turbopack: {

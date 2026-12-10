@@ -63,7 +63,7 @@ const WORKSTATION_GROUPS = [
 export default function Home() {
   const products = allProducts();
 
-  const TEAM_IMG = "/media/f/17545491.png";
+  const TEAM_IMG = "https://supreme-media.nicholas-495.workers.dev/f/17545491.png";
 
   return (
     <>
@@ -143,7 +143,7 @@ export default function Home() {
               {/* White in the picture blends into the card, so it reads as cut out */}
               <div className="flex h-24 w-full items-end justify-center md:h-32">
                 <Image
-                  src={`/media/f/${img}.png`}
+                  src={`https://supreme-media.nicholas-495.workers.dev/f/${img}.png`}
                   alt=""
                   width={360}
                   height={360}
@@ -437,7 +437,7 @@ const services: Service[] = [
     title: "Layout planning",
     desc: "Site visit, floor plan and 2D layout for your project.",
     anchor: "planning",
-    img: "/media/site/services/planning.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/planning.webp",
     points: [
       "Site visit and measurement",
       "2D floor plan with furniture placement",
@@ -449,7 +449,7 @@ const services: Service[] = [
     desc: "Free in Klang Valley above RM1,500 (T&C apply). Chairs arrive assembled.",
     anchor: "delivery",
     href: "/pages/delivery-terms",
-    img: "/media/site/services/installation.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/installation.webp",
     points: [
       "Free delivery in Klang Valley above RM1,500 (T&C apply; safes, pods and bulky items excluded)",
       "Chairs arrive fully assembled",
@@ -460,7 +460,7 @@ const services: Service[] = [
     title: "One-stop renovation",
     desc: "Partitions, ceilings, flooring, electrical and furniture in one package.",
     anchor: "renovation",
-    img: "/media/site/services/renovation.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/renovation.webp",
     points: [
       "Design and space planning",
       "Partitions, ceilings and flooring",
@@ -471,7 +471,7 @@ const services: Service[] = [
     title: "Relocation & disposal",
     desc: "Dismantle, move and reinstall, or clear out old furniture responsibly.",
     anchor: "relocation",
-    img: "/media/site/services/relocation.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/relocation.webp",
     points: [
       "Dismantling and reinstallation",
       "Transport by our own team",
@@ -482,7 +482,7 @@ const services: Service[] = [
     title: "Safe box relocation",
     desc: "Heavy safes moved and installed with the right equipment.",
     anchor: "safes",
-    img: "/media/site/services/safe-relocation.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/safe-relocation.webp",
     points: [
       "Floor and access assessment",
       "Specialised moving equipment",
@@ -493,7 +493,7 @@ const services: Service[] = [
     title: "Rental & repair",
     desc: "Short-term furniture rental, and repairs for chairs and desks.",
     anchor: "rental",
-    img: "/media/site/services/repair.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/repair.webp",
     points: [
       "Daily or monthly furniture rental",
       "Chair mechanisms and gas lifts",

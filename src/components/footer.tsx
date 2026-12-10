@@ -39,8 +39,8 @@ export async function Footer() {
             </a>
           </div>
           <div className="mt-8 inline-flex items-center gap-5 rounded-xl bg-white px-4 py-3">
-            <Image src="/media/site/badges/mof.png" alt="Malaysia Ministry of Finance (MOF) registered company" width={256} height={98} className="h-11 w-auto" />
-            <Image src="/media/site/badges/eperolehan.png" alt="ePerolehan" width={400} height={275} className="h-11 w-auto" />
+            <Image src="https://supreme-media.nicholas-495.workers.dev/site/badges/mof.png" alt="Malaysia Ministry of Finance (MOF) registered company" width={256} height={98} className="h-11 w-auto" />
+            <Image src="https://supreme-media.nicholas-495.workers.dev/site/badges/eperolehan.png" alt="ePerolehan" width={400} height={275} className="h-11 w-auto" />
           </div>
         </div>
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">

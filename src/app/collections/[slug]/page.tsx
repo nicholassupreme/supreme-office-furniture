@@ -142,7 +142,7 @@ export default async function CollectionPage({ params }: PageProps<"/collections
           <span aria-hidden className="flex h-[150px] w-[260px] max-w-full shrink-0 items-center justify-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/media/site/configurator/banner.svg"
+              src="https://supreme-media.nicholas-495.workers.dev/site/configurator/banner.svg"
               alt=""
               width={260}
               height={150}

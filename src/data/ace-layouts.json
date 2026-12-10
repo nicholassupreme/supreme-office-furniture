@@ -5,19 +5,19 @@
   "label": "Standard",
   "price": 9900,
   "gallery": [
-   "/media/site/ace/uno-warm-sand.webp",
-   "/media/site/ace/uno-pine-green.webp",
-   "/media/site/ace/uno-shadow-grey.webp",
-   "/media/site/ace/uno-dusty-turquoise.webp",
-   "/media/site/ace/uno-warm-sand-front.webp",
-   "/media/site/ace/uno-interior.webp",
-   "/media/site/ace/uno-controls.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/uno-warm-sand.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/uno-pine-green.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/uno-shadow-grey.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/uno-dusty-turquoise.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/uno-warm-sand-front.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/uno-interior.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/uno-controls.webp"
   ],
   "colourImages": {
-   "Warm Sand": "/media/site/ace/uno-warm-sand.webp",
-   "Pine Green": "/media/site/ace/uno-pine-green.webp",
-   "Shadow Grey": "/media/site/ace/uno-shadow-grey.webp",
-   "Dusty Turquoise": "/media/site/ace/uno-dusty-turquoise.webp"
+   "Warm Sand": "https://supreme-media.nicholas-495.workers.dev/site/ace/uno-warm-sand.webp",
+   "Pine Green": "https://supreme-media.nicholas-495.workers.dev/site/ace/uno-pine-green.webp",
+   "Shadow Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/uno-shadow-grey.webp",
+   "Dusty Turquoise": "https://supreme-media.nicholas-495.workers.dev/site/ace/uno-dusty-turquoise.webp"
   },
   "colours": [
    "Warm Sand",
@@ -42,22 +42,22 @@
   "label": "Standard",
   "price": 15900,
   "gallery": [
-   "/media/site/ace/plus-orange-squash.webp",
-   "/media/site/ace/plus-grey-ash.webp",
-   "/media/site/ace/plus-mustard-yellow.webp",
-   "/media/site/ace/plus-ocean-blue.webp",
-   "/media/site/ace/plus-charcoal-grey.webp",
-   "/media/site/ace/plus-green-moss.webp",
-   "/media/site/ace/plus-front.webp",
-   "/media/i/108886015.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-orange-squash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-grey-ash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-mustard-yellow.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-ocean-blue.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-charcoal-grey.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-green-moss.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-front.webp",
+   "https://supreme-media.nicholas-495.workers.dev/i/108886015.webp"
   ],
   "colourImages": {
-   "Orange Squash": "/media/site/ace/plus-orange-squash.webp",
-   "Mustard Yellow": "/media/site/ace/plus-mustard-yellow.webp",
-   "Green Moss": "/media/site/ace/plus-green-moss.webp",
-   "Ocean Blue": "/media/site/ace/plus-ocean-blue.webp",
-   "Grey Ash": "/media/site/ace/plus-grey-ash.webp",
-   "Charcoal Grey": "/media/site/ace/plus-charcoal-grey.webp"
+   "Orange Squash": "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-orange-squash.webp",
+   "Mustard Yellow": "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-mustard-yellow.webp",
+   "Green Moss": "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-green-moss.webp",
+   "Ocean Blue": "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-ocean-blue.webp",
+   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-grey-ash.webp",
+   "Charcoal Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/plus-charcoal-grey.webp"
   },
   "colours": [
    "Orange Squash",
@@ -86,21 +86,21 @@
   "price": 21800,
   "blurb": "The larger one-person pod, supplied empty so you can fit it out your way.",
   "gallery": [
-   "/media/site/ace/flex-orange-squash.webp",
-   "/media/site/ace/flex-grey-ash.webp",
-   "/media/site/ace/flex-mustard-yellow.webp",
-   "/media/site/ace/flex-ocean-blue.webp",
-   "/media/site/ace/flex-charcoal-grey.webp",
-   "/media/site/ace/flex-green-moss.webp",
-   "/media/site/ace/flex-front.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-orange-squash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-grey-ash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-mustard-yellow.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-ocean-blue.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-charcoal-grey.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-green-moss.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-front.webp"
   ],
   "colourImages": {
-   "Orange Squash": "/media/site/ace/flex-orange-squash.webp",
-   "Mustard Yellow": "/media/site/ace/flex-mustard-yellow.webp",
-   "Green Moss": "/media/site/ace/flex-green-moss.webp",
-   "Ocean Blue": "/media/site/ace/flex-ocean-blue.webp",
-   "Grey Ash": "/media/site/ace/flex-grey-ash.webp",
-   "Charcoal Grey": "/media/site/ace/flex-charcoal-grey.webp"
+   "Orange Squash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-orange-squash.webp",
+   "Mustard Yellow": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-mustard-yellow.webp",
+   "Green Moss": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-green-moss.webp",
+   "Ocean Blue": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-ocean-blue.webp",
+   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-grey-ash.webp",
+   "Charcoal Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-charcoal-grey.webp"
   },
   "colours": [
    "Orange Squash",
@@ -126,21 +126,21 @@
   "price": 22800,
   "blurb": "The larger one-person pod with a fixed-height table.",
   "gallery": [
-   "/media/site/ace/flex-fixed-grey-ash.webp",
-   "/media/site/ace/flex-orange-squash.webp",
-   "/media/site/ace/flex-mustard-yellow.webp",
-   "/media/site/ace/flex-ocean-blue.webp",
-   "/media/site/ace/flex-charcoal-grey.webp",
-   "/media/site/ace/flex-green-moss.webp",
-   "/media/site/ace/flex-front.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-fixed-grey-ash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-orange-squash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-mustard-yellow.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-ocean-blue.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-charcoal-grey.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-green-moss.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-front.webp"
   ],
   "colourImages": {
-   "Orange Squash": "/media/site/ace/flex-orange-squash.webp",
-   "Mustard Yellow": "/media/site/ace/flex-mustard-yellow.webp",
-   "Green Moss": "/media/site/ace/flex-green-moss.webp",
-   "Ocean Blue": "/media/site/ace/flex-ocean-blue.webp",
-   "Grey Ash": "/media/site/ace/flex-fixed-grey-ash.webp",
-   "Charcoal Grey": "/media/site/ace/flex-charcoal-grey.webp"
+   "Orange Squash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-orange-squash.webp",
+   "Mustard Yellow": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-mustard-yellow.webp",
+   "Green Moss": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-green-moss.webp",
+   "Ocean Blue": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-ocean-blue.webp",
+   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-fixed-grey-ash.webp",
+   "Charcoal Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-charcoal-grey.webp"
   },
   "colours": [
    "Orange Squash",
@@ -167,22 +167,22 @@
   "price": 23800,
   "blurb": "The larger pod with a 2-seater sofa and a fixed-height table.",
   "gallery": [
-   "/media/site/ace/flex-sofa-table-angle.webp",
-   "/media/site/ace/flex-sofa-table-front.webp",
-   "/media/site/ace/flex-orange-squash.webp",
-   "/media/site/ace/flex-mustard-yellow.webp",
-   "/media/site/ace/flex-ocean-blue.webp",
-   "/media/site/ace/flex-charcoal-grey.webp",
-   "/media/site/ace/flex-green-moss.webp",
-   "/media/site/ace/flex-front.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-sofa-table-angle.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-sofa-table-front.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-orange-squash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-mustard-yellow.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-ocean-blue.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-charcoal-grey.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-green-moss.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-front.webp"
   ],
   "colourImages": {
-   "Orange Squash": "/media/site/ace/flex-orange-squash.webp",
-   "Mustard Yellow": "/media/site/ace/flex-mustard-yellow.webp",
-   "Green Moss": "/media/site/ace/flex-green-moss.webp",
-   "Ocean Blue": "/media/site/ace/flex-ocean-blue.webp",
-   "Grey Ash": "/media/site/ace/flex-sofa-table-angle.webp",
-   "Charcoal Grey": "/media/site/ace/flex-charcoal-grey.webp"
+   "Orange Squash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-orange-squash.webp",
+   "Mustard Yellow": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-mustard-yellow.webp",
+   "Green Moss": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-green-moss.webp",
+   "Ocean Blue": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-ocean-blue.webp",
+   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-sofa-table-angle.webp",
+   "Charcoal Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-charcoal-grey.webp"
   },
   "colours": [
    "Orange Squash",
@@ -209,16 +209,16 @@
   "price": 25500,
   "blurb": "The larger one-person pod with a height-adjustable table, so you can sit or stand.",
   "gallery": [
-   "/media/site/ace/flex-adjustable-table.webp",
-   "/media/site/ace/flex-front.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-front.webp"
   ],
   "colourImages": {
-   "Orange Squash": "/media/site/ace/flex-adjustable-table.webp",
-   "Mustard Yellow": "/media/site/ace/flex-adjustable-table.webp",
-   "Green Moss": "/media/site/ace/flex-adjustable-table.webp",
-   "Ocean Blue": "/media/site/ace/flex-adjustable-table.webp",
-   "Grey Ash": "/media/site/ace/flex-adjustable-table.webp",
-   "Charcoal Grey": "/media/site/ace/flex-adjustable-table.webp"
+   "Orange Squash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
+   "Mustard Yellow": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
+   "Green Moss": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
+   "Ocean Blue": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
+   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
+   "Charcoal Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp"
   },
   "swatchNote": "Photo shows Grey Ash. Pick your colour with the swatches.",
   "colours": [
@@ -244,22 +244,22 @@
   "label": "Standard",
   "price": 26500,
   "gallery": [
-   "/media/site/ace/duo-orange-squash.webp",
-   "/media/site/ace/duo-grey-ash.webp",
-   "/media/site/ace/duo-mustard-yellow.webp",
-   "/media/site/ace/duo-ocean-blue.webp",
-   "/media/site/ace/duo-charcoal-grey.webp",
-   "/media/site/ace/duo-green-moss.webp",
-   "/media/site/ace/duo-hero.webp",
-   "/media/site/ace/duo-front.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-orange-squash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-grey-ash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-mustard-yellow.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-ocean-blue.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-charcoal-grey.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-green-moss.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-hero.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-front.webp"
   ],
   "colourImages": {
-   "Orange Squash": "/media/site/ace/duo-orange-squash.webp",
-   "Mustard Yellow": "/media/site/ace/duo-mustard-yellow.webp",
-   "Green Moss": "/media/site/ace/duo-green-moss.webp",
-   "Ocean Blue": "/media/site/ace/duo-ocean-blue.webp",
-   "Grey Ash": "/media/site/ace/duo-grey-ash.webp",
-   "Charcoal Grey": "/media/site/ace/duo-charcoal-grey.webp"
+   "Orange Squash": "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-orange-squash.webp",
+   "Mustard Yellow": "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-mustard-yellow.webp",
+   "Green Moss": "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-green-moss.webp",
+   "Ocean Blue": "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-ocean-blue.webp",
+   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-grey-ash.webp",
+   "Charcoal Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/duo-charcoal-grey.webp"
   },
   "colours": [
    "Orange Squash",
@@ -288,8 +288,8 @@
   "price": 22800,
   "blurb": "The 2 to 4 person pod, supplied empty so you can furnish it yourself.",
   "gallery": [
-   "/media/site/ace/meet-bs1-front.webp",
-   "/media/site/ace/meet-bs1.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/meet-bs1-front.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/meet-bs1.webp"
   ],
   "colourImages": {},
   "swatchNote": "Photo shows the empty pod. Pick your exterior colour with the swatches.",
@@ -317,13 +317,13 @@
   "price": 28000,
   "blurb": "Two sofa settees facing a fixed centre table, for up to four people.",
   "gallery": [
-   "/media/site/ace/meet-dk1-grey-ash.webp",
-   "/media/site/ace/meet-dk1-ocean-blue.webp",
-   "/media/site/ace/meet-dk1-menu.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/meet-dk1-grey-ash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/meet-dk1-ocean-blue.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/meet-dk1-menu.webp"
   ],
   "colourImages": {
-   "Ocean Blue": "/media/site/ace/meet-dk1-ocean-blue.webp",
-   "Grey Ash": "/media/site/ace/meet-dk1-grey-ash.webp"
+   "Ocean Blue": "https://supreme-media.nicholas-495.workers.dev/site/ace/meet-dk1-ocean-blue.webp",
+   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/meet-dk1-grey-ash.webp"
   },
   "colours": [
    "Ocean Blue",
@@ -346,7 +346,7 @@
   "price": 26500,
   "blurb": "A height-adjustable table for sit-or-stand meetings.",
   "gallery": [
-   "/media/site/ace/meet-dk2.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/meet-dk2.webp"
   ],
   "colourImages": {},
   "swatchNote": "Photo shows Ocean Blue. Pick your colour with the swatches.",
@@ -374,7 +374,7 @@
   "price": 23900,
   "blurb": "A fixed-height table, ready for chairs of your choice.",
   "gallery": [
-   "/media/site/ace/meet-dk3.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/meet-dk3.webp"
   ],
   "colourImages": {},
   "swatchNote": "Photo shows Grey Ash. Pick your colour with the swatches.",
@@ -402,7 +402,7 @@
   "price": 31000,
   "blurb": "The sofa layout with a whiteboard added, for presentations and workshops.",
   "gallery": [
-   "/media/site/ace/meet-dk4.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/meet-dk4.webp"
   ],
   "colourImages": {},
   "swatchNote": "Photo shows Charcoal Grey. Pick your colour with the swatches.",
@@ -430,10 +430,10 @@
   "price": 36700,
   "blurb": "A fixed centre table with two sofas, for up to six people.",
   "gallery": [
-   "/media/site/ace/hub-dk1.webp",
-   "/media/site/ace/hub-dk1-grey-ash.webp",
-   "/media/site/ace/hub-dk1-grey-ash-2.webp",
-   "/media/site/ace/hub-dk1-front.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-dk1.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-dk1-grey-ash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-dk1-grey-ash-2.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-dk1-front.webp"
   ],
   "colourImages": {},
   "swatchNote": "Photos show Grey Ash. Pick your colour with the swatches.",
@@ -461,12 +461,12 @@
   "price": 40200,
   "blurb": "The two-sofa layout with a whiteboard added, for presentations and workshops.",
   "gallery": [
-   "/media/site/ace/hub-dk4-grey-ash.webp",
-   "/media/site/ace/hub-dk4-charcoal-grey.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-dk4-grey-ash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-dk4-charcoal-grey.webp"
   ],
   "colourImages": {
-   "Grey Ash": "/media/site/ace/hub-dk4-grey-ash.webp",
-   "Charcoal Grey": "/media/site/ace/hub-dk4-charcoal-grey.webp"
+   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-dk4-grey-ash.webp",
+   "Charcoal Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-dk4-charcoal-grey.webp"
   },
   "swatchNote": "Photos show Grey Ash and Charcoal Grey. Pick your colour with the swatches.",
   "colours": [
@@ -493,20 +493,20 @@
   "price": 38400,
   "blurb": "An L-shape sofa with a multimedia facility for presentations and video calls. TV not included.",
   "gallery": [
-   "/media/site/ace/hub-bs1-grey-ash.webp",
-   "/media/site/ace/hub-bs1-orange-squash.webp",
-   "/media/site/ace/hub-bs1-mustard-yellow.webp",
-   "/media/site/ace/hub-bs1-ocean-blue.webp",
-   "/media/site/ace/hub-bs1-charcoal-grey.webp",
-   "/media/site/ace/hub-bs1-green-moss.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-grey-ash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-orange-squash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-mustard-yellow.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-ocean-blue.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-charcoal-grey.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-green-moss.webp"
   ],
   "colourImages": {
-   "Orange Squash": "/media/site/ace/hub-bs1-orange-squash.webp",
-   "Mustard Yellow": "/media/site/ace/hub-bs1-mustard-yellow.webp",
-   "Green Moss": "/media/site/ace/hub-bs1-green-moss.webp",
-   "Ocean Blue": "/media/site/ace/hub-bs1-ocean-blue.webp",
-   "Grey Ash": "/media/site/ace/hub-bs1-grey-ash.webp",
-   "Charcoal Grey": "/media/site/ace/hub-bs1-charcoal-grey.webp"
+   "Orange Squash": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-orange-squash.webp",
+   "Mustard Yellow": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-mustard-yellow.webp",
+   "Green Moss": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-green-moss.webp",
+   "Ocean Blue": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-ocean-blue.webp",
+   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-grey-ash.webp",
+   "Charcoal Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-bs1-charcoal-grey.webp"
   },
   "colours": [
    "Orange Squash",
@@ -533,7 +533,7 @@
   "price": 31500,
   "blurb": "An empty Ace Hub shell with no furniture inside, for up to six people. Fit it out your own way.",
   "gallery": [
-   "/media/site/ace/hub-empty-pod.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-pod.webp"
   ],
   "colourImages": {},
   "swatchNote": "Photos show Grey Ash. Pick your colour with the swatches.",

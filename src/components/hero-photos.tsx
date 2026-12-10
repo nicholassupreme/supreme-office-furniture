@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const PHOTOS = Array.from({ length: 14 }, (_, i) => `/media/site/hero/office-${String(i + 1).padStart(2, "0")}.webp`);
+const PHOTOS = Array.from({ length: 14 }, (_, i) => `https://supreme-media.nicholas-495.workers.dev/site/hero/office-${String(i + 1).padStart(2, "0")}.webp`);
 const INTERVAL_MS = 3000;
 
 /**

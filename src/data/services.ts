@@ -18,7 +18,7 @@ export const services: ServiceDetail[] = [
   {
     slug: "layout-planning",
     anchor: "planning",
-    img: "/media/site/services/planning.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/planning.webp",
     title: "Layout planning & quotation",
     body: "We visit your office, measure up and draw a furniture layout that fits your headcount and workflow, then quote it.",
     points: [
@@ -79,7 +79,7 @@ export const services: ServiceDetail[] = [
   {
     slug: "office-renovation",
     anchor: "renovation",
-    img: "/media/site/services/renovation.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/renovation.webp",
     title: "One-stop office renovation",
     body: "Partitions, ceilings, flooring, electrical and furniture handled as one project, with one point of contact from design to handover.",
     points: [
@@ -136,7 +136,7 @@ export const services: ServiceDetail[] = [
   {
     slug: "furniture-relocation",
     anchor: "relocation",
-    img: "/media/site/services/relocation.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/relocation.webp",
     title: "Furniture relocation & disposal",
     body: "Moving office? We dismantle, transport and reinstall your furniture, or clear out old pieces you no longer need.",
     points: [
@@ -193,7 +193,7 @@ export const services: ServiceDetail[] = [
   {
     slug: "safe-relocation",
     anchor: "safes",
-    img: "/media/site/services/safe-relocation.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/safe-relocation.webp",
     title: "Safe box relocation",
     body: "Heavy safes moved and installed safely, with the equipment and crew the job needs.",
     points: [
@@ -246,7 +246,7 @@ export const services: ServiceDetail[] = [
   {
     slug: "furniture-rental",
     anchor: "rental",
-    img: "/media/site/services/installation.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/installation.webp",
     title: "Office furniture rental",
     body: "Short-term furniture for project offices, events and temporary setups, without the upfront cost of buying.",
     points: [
@@ -299,7 +299,7 @@ export const services: ServiceDetail[] = [
   {
     slug: "furniture-repair",
     anchor: "repair",
-    img: "/media/site/services/repair.webp",
+    img: "https://supreme-media.nicholas-495.workers.dev/site/services/repair.webp",
     title: "Office furniture repair",
     body: "Extend the life of chairs, desks and cabinets: replacement parts, mechanisms, gas lifts and reupholstery.",
     points: [

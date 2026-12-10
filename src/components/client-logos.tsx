@@ -68,7 +68,7 @@ function Tile({ c, copy, hideDesktop }: { c: Client; copy?: boolean; hideDesktop
         alt={copy ? "" : c.name}
         width={c.logo.w}
         height={c.logo.h}
-        unoptimized={remote || c.logo.src.endsWith(".svg") || c.logo.src.startsWith("/media/")}
+        unoptimized={remote || c.logo.src.endsWith(".svg") || c.logo.src.startsWith("https://supreme-media.nicholas-495.workers.dev/")}
         sizes="120px"
         draggable={false}
         style={{ width: `calc(${logoWidth(c.logo)}px * var(--logo-scale))` }}

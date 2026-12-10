@@ -1,9 +1,9 @@
-import { createHash } from "node:crypto";
 import { connection } from "next/server";
 import { allProducts, availabilityOf, defaultPrice } from "@/lib/catalog";
 import { cleanName } from "@/components/product-card";
 import { deptName, subName } from "@/lib/taxonomy";
 import { site } from "@/lib/site";
+import { skuOf } from "@/lib/seo";
 
 // Google Merchant Center product feed (RSS 2.0 + g: namespace). Built per request so the availability date rolls forward.
 /** Everything is made to order; Google needs a date for backorder items. */
@@ -17,11 +17,6 @@ const text = (html: string) =>
 
 const abs = (u: string) => (u.startsWith("http") ? u : site.url + u);
 
-/** Merchant Center ids are capped at 50 characters and must be plain ASCII (accents count extra). */
-const idOf = (slug: string) =>
-  slug.length <= 50 && /^[\x20-\x7E]+$/.test(slug)
-    ? slug
-    : `${slug.replace(/[^\x20-\x7E]/g, "").slice(0, 40)}-${createHash("sha1").update(slug).digest("hex").slice(0, 9)}`;
 
 export async function GET() {
   await connection();
@@ -37,7 +32,7 @@ export async function GET() {
     return [
       [
         "<item>",
-        `<g:id>${esc(idOf(p.slug))}</g:id>`,
+        `<g:id>${esc(skuOf(p.slug))}</g:id>`,
         `<g:title>${esc(title)}</g:title>`,
         `<g:description>${esc(desc)}</g:description>`,
         `<g:link>${esc(link)}</g:link>`,

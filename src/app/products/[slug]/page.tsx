@@ -13,7 +13,7 @@ import { ACE_COLUMNS } from "@/data/ace-compare";
 import { noFreeDeliveryDepts, podDept } from "@/lib/site";
 import { ProductCard, cleanName } from "@/components/product-card";
 import { site } from "@/lib/site";
-import { brandOf, breadcrumbLd, jsonLdString, productDescription } from "@/lib/seo";
+import { brandOf, breadcrumbLd, jsonLdString, productDescription, returnPolicyLd, shippingLd, skuOf } from "@/lib/seo";
 
 
 /**
@@ -65,7 +65,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
     description: productDescription(p),
     brand: { "@type": "Brand", name: brandOf(p) },
     url: `${site.url}/products/${p.slug}`,
-    sku: p.slug,
+    sku: skuOf(p.slug),
     ...(defaultPrice(p) != null && {
       offers: {
         "@type": "Offer",
@@ -75,6 +75,8 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
         itemCondition: "https://schema.org/NewCondition",
         availability: availabilityOf(p) === "backorder" ? "https://schema.org/BackOrder" : "https://schema.org/InStock",
         seller: { "@type": "Organization", name: site.legal },
+        shippingDetails: shippingLd({ price: defaultPrice(p) ?? 0, pod: !!pod, heavy: !!pod || /safe/i.test(`${p.dept} ${p.name}`) }),
+        hasMerchantReturnPolicy: returnPolicyLd,
       },
     }),
   };

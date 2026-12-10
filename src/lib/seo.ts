@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import "server-only";
 import type { Product } from "@/lib/catalog";
 import { defaultPrice } from "@/lib/catalog";
@@ -64,3 +65,37 @@ export const breadcrumbLd = (items: { name: string; path: string }[]) => ({
 export const jsonLdString = (o: unknown) => JSON.stringify(o).replace(/</g, "\\u003c");
 
 export const isPodProduct = (p: Pick<Product, "dept">) => p.dept === podDept;
+
+/** Merchant Center / Google ids are capped at 50 characters and must be plain ASCII. */
+export const skuOf = (slug: string) =>
+  slug.length <= 50 && /^[\x20-\x7E]+$/.test(slug)
+    ? slug
+    : `${slug.replace(/[^\x20-\x7E]/g, "").slice(0, 40)}-${createHash("sha1").update(slug).digest("hex").slice(0, 9)}`;
+
+/** Delivery terms from the shipping policy: Peninsular Malaysia only, made to order (~14 working days). */
+export const shippingLd = (opts: { price: number; heavy: boolean; pod: boolean }) => ({
+  "@type": "OfferShippingDetails",
+  shippingDestination: { "@type": "DefinedRegion", addressCountry: "MY" },
+  // Rate only where it is fixed: pods RM400 flat (Klang Valley), free over RM1,500 for standard items. Otherwise quoted.
+  ...(opts.pod
+    ? { shippingRate: { "@type": "MonetaryAmount", value: 400, currency: "MYR" } }
+    : !opts.heavy && opts.price >= 1500
+      ? { shippingRate: { "@type": "MonetaryAmount", value: 0, currency: "MYR" } }
+      : {}),
+  deliveryTime: {
+    "@type": "ShippingDeliveryTime",
+    handlingTime: { "@type": "QuantitativeValue", minValue: 0, maxValue: 3, unitCode: "DAY" },
+    transitTime: { "@type": "QuantitativeValue", minValue: 7, maxValue: 14, unitCode: "DAY" },
+  },
+});
+
+/** From the Refund & Return Policy page: 7 days to report, exchange/credit note, customer pays return shipping. */
+export const returnPolicyLd = {
+  "@type": "MerchantReturnPolicy",
+  applicableCountry: "MY",
+  returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
+  merchantReturnDays: 7,
+  returnMethod: "https://schema.org/ReturnByMail",
+  returnFees: "https://schema.org/ReturnShippingFees",
+  refundType: "https://schema.org/StoreCreditRefund",
+};

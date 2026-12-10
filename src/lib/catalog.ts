@@ -14,6 +14,8 @@ export type Product = {
   images: string[];
   options: string[];
   variants: Variant[];
+  /** Optional colour dots for option values (value -> hex) */
+  swatches?: Record<string, string>;
   html: string;
   summary: string;
   made_to_order: boolean;

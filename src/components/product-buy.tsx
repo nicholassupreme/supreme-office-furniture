@@ -17,6 +17,7 @@ export function ProductBuy({
   images,
   options,
   variants,
+  swatches,
   basePrice,
   madeToOrder,
   noFreeDelivery = false,
@@ -27,6 +28,7 @@ export function ProductBuy({
   images: string[];
   options: string[];
   variants: Variant[];
+  swatches?: Record<string, string>;
   basePrice: number | null;
   madeToOrder: boolean;
   noFreeDelivery?: boolean;
@@ -163,6 +165,13 @@ export function ProductBuy({
                           : "border-dashed border-line bg-transparent text-muted"
                     }`}
                   >
+                    {swatches?.[val] && (
+                      <span
+                        aria-hidden
+                        className="mr-2 inline-block h-3.5 w-3.5 rounded-full align-[-2px] ring-1 ring-black/20"
+                        style={{ background: swatches[val] }}
+                      />
+                    )}
                     {val}
                   </button>
                 );

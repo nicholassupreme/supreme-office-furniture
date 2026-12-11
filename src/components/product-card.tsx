@@ -27,7 +27,7 @@ export function ProductCard({ p, priority = false, rich = false }: { p: CardData
   if (rich) {
     const href = `/products/${p.slug}`;
     return (
-      <article className="group relative">
+      <article className="group relative flex h-full flex-col">
         <div className="relative aspect-[10/9] overflow-hidden rounded-xl bg-white ring-1 ring-line/70 transition group-hover:ring-ink/15">
           <Link href={href} aria-label={cleanName(p.name)} className="absolute inset-0 block">
             {p.image ? (
@@ -55,20 +55,12 @@ export function ProductCard({ p, priority = false, rich = false }: { p: CardData
           </Link>
           {isMadeInMalaysia(p.slug) && <MadeInMalaysia className="pointer-events-none absolute right-2 top-2 h-10 w-10" />}
         </div>
-        <div className="mt-2.5 px-0.5">
+        <div className="mt-2.5 flex flex-1 flex-col px-0.5">
           <Link href={href} className="line-clamp-2 min-h-[2.7em] text-[13.5px] font-medium leading-[1.35] text-ink hover:text-brand">
             {cleanName(p.name)}
           </Link>
-          <div className="mt-0.5 flex h-4 items-center justify-between gap-2">
-            <p className="truncate text-xs text-muted">{p.dims ?? ""}</p>
-            <div className="flex shrink-0 items-center gap-1" aria-hidden>
-              {(p.dots ?? []).map((bg) => (
-                <span key={bg} className="h-3 w-3 rounded-full ring-1 ring-black/15" style={{ background: bg }} />
-              ))}
-            </div>
-          </div>
-          <p className="tabular mt-1.5 text-[15px] font-semibold text-ink">
-            {from && <span className="font-normal text-muted">From </span>}
+          <p className="tabular mt-auto pt-2 text-base font-bold text-ink">
+            {from && <span className="text-[13px] font-semibold">From </span>}
             {rm(p.price)}
           </p>
         </div>

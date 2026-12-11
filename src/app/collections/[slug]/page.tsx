@@ -9,6 +9,7 @@ import { IconArrow, IconWhatsApp } from "@/components/icons";
 import { collectionSeo } from "@/data/collection-seo";
 import { breadcrumbLd, jsonLdString } from "@/lib/seo";
 import { cleanName } from "@/components/product-card";
+import { FacetIcon, facetPillClass, facetRowClass } from "@/components/facet-icons";
 
 
 function seoFor(slug: string, c: NonNullable<ReturnType<typeof getCollection>>) {
@@ -119,17 +120,16 @@ export default async function CollectionPage({ params }: PageProps<"/collections
       </div>
 
       {c.kind === "sub" && c.dept.subs.length > 1 && (
-        <div className="no-scrollbar -mx-4 mt-5 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 lg:grid-cols-6">
+        <div className={`${facetRowClass} mt-5`}>
           {c.dept.subs.map(([s, n]) => (
             <Link
               key={s}
               href={`/collections/${s}`}
               aria-current={s === slug ? "page" : undefined}
-              className={`tabular flex h-10 shrink-0 items-center justify-between gap-2 whitespace-nowrap rounded-lg px-3.5 text-[13.5px] font-semibold transition ${
-                s === slug ? "bg-brand text-white" : "bg-surface text-ink hover:bg-ink/5"
-              }`}
+              className={facetPillClass(s === slug)}
             >
-              <span className="truncate">{n}</span>
+              <FacetIcon slug={s} />
+              <span>{n}</span>
               <span className={`text-xs font-medium ${s === slug ? "text-white/70" : "text-muted"}`}>{subCount(s)}</span>
             </Link>
           ))}

@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { rm } from "@/lib/site";
 import { MadeInMalaysia, isMadeInMalaysia } from "./made-in-malaysia";
-import { CardQuoteButton } from "./card-quote-button";
 import type { CardExtras } from "@/lib/card-extras";
 
 export type CardData = {
@@ -55,9 +54,6 @@ export function ProductCard({ p, priority = false, rich = false }: { p: CardData
             )}
           </Link>
           {isMadeInMalaysia(p.slug) && <MadeInMalaysia className="pointer-events-none absolute right-2 top-2 h-10 w-10" />}
-          <div className="absolute inset-x-2.5 bottom-2.5 hidden translate-y-[calc(100%+12px)] transition-transform duration-200 group-focus-within:translate-y-0 group-hover:translate-y-0 [@media(hover:hover)]:block">
-            <CardQuoteButton slug={p.slug} name={p.name} price={p.price} image={p.image} dept={p.dept} needsOptions={p.needsOptions} />
-          </div>
         </div>
         <div className="mt-2.5 px-0.5">
           <Link href={href} className="line-clamp-2 min-h-[2.7em] text-[13.5px] font-medium leading-[1.35] text-ink hover:text-brand">
@@ -66,8 +62,8 @@ export function ProductCard({ p, priority = false, rich = false }: { p: CardData
           <div className="mt-0.5 flex h-4 items-center justify-between gap-2">
             <p className="truncate text-xs text-muted">{p.dims ?? ""}</p>
             <div className="flex shrink-0 items-center gap-1" aria-hidden>
-              {(p.dots ?? []).map((hex) => (
-                <span key={hex} className="h-3 w-3 rounded-full ring-1 ring-black/15" style={{ background: hex }} />
+              {(p.dots ?? []).map((bg) => (
+                <span key={bg} className="h-3 w-3 rounded-full ring-1 ring-black/15" style={{ background: bg }} />
               ))}
             </div>
           </div>

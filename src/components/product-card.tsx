@@ -56,10 +56,10 @@ export function ProductCard({ p, priority = false, rich = false }: { p: CardData
           {isMadeInMalaysia(p.slug) && <MadeInMalaysia className="pointer-events-none absolute right-2 top-2 h-10 w-10" />}
         </div>
         <div className="mt-2.5 flex flex-1 flex-col px-0.5">
-          <Link href={href} className="line-clamp-2 min-h-[2.7em] text-[13.5px] font-medium leading-[1.35] text-ink hover:text-brand">
+          <Link href={href} className="line-clamp-2 text-[13.5px] font-medium leading-[1.35] text-ink hover:text-brand">
             {cleanName(p.name)}
           </Link>
-          <p className="tabular mt-auto pt-2 text-base font-bold text-ink">
+          <p className="tabular mt-auto pt-1 text-base font-bold text-ink">
             {from && <span className="text-[13px] font-semibold">From </span>}
             {rm(p.price)}
           </p>

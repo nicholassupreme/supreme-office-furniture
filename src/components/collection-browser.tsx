@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { ProductCard, type CardData } from "./product-card";
 import { podSeats, SEAT_GROUPS } from "@/lib/ace-order";
 import { COLOUR_FAMILIES } from "@/lib/card-extras";
+import { allIcon, FacetIcon, facetPillClass, facetRowClass } from "./facet-icons";
 
 type Item = CardData & { subs: string[]; dept: string };
 type Facet = { slug: string; name: string };
@@ -162,12 +163,12 @@ export function CollectionBrowser({
       )}
 
       {visibleFacets.length > 1 && (
-        <div className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 lg:grid-cols-6">
-          <Tile active={facet === "all"} onClick={() => reset(() => setFacet("all"))} count={items.length}>
+        <div className={facetRowClass}>
+          <Tile active={facet === "all"} onClick={() => reset(() => setFacet("all"))} count={items.length} icon={allIcon}>
             All
           </Tile>
           {visibleFacets.map((f) => (
-            <Tile key={f.slug} active={facet === f.slug} onClick={() => reset(() => setFacet(f.slug))} count={facetCounts[f.slug]}>
+            <Tile key={f.slug} active={facet === f.slug} onClick={() => reset(() => setFacet(f.slug))} count={facetCounts[f.slug]} icon={<FacetIcon slug={f.slug} />}>
               {f.name}
             </Tile>
           ))}
@@ -283,16 +284,11 @@ function Chip({ active, onClick, children }: { active: boolean; onClick: () => v
   );
 }
 
-function Tile({ active, onClick, count, children }: { active: boolean; onClick: () => void; count: number; children: React.ReactNode }) {
+function Tile({ active, onClick, count, icon, children }: { active: boolean; onClick: () => void; count: number; icon: React.ReactNode; children: React.ReactNode }) {
   return (
-    <button
-      onClick={onClick}
-      aria-pressed={active}
-      className={`tabular flex h-10 shrink-0 items-center justify-between gap-2 whitespace-nowrap rounded-lg px-3.5 text-[13.5px] font-semibold transition ${
-        active ? "bg-brand text-white" : "bg-surface text-ink hover:bg-ink/5"
-      }`}
-    >
-      <span className="truncate">{children}</span>
+    <button onClick={onClick} aria-pressed={active} className={facetPillClass(active)}>
+      {icon}
+      <span>{children}</span>
       <span className={`text-xs font-medium ${active ? "text-white/70" : "text-muted"}`}>{count}</span>
     </button>
   );

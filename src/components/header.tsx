@@ -13,6 +13,14 @@ import { IconBag, IconClose, IconMenu, IconSearch, IconUser, IconWhatsApp } from
 type StarCard = { slug: string; name: string; price: number | null; priceMax: number | null; image: string | null };
 
 type Booth = { slug: string; name: string; tag: string; price: number | null; image: string | null };
+
+/** Brand logos shown beside the Safes sub-links in the desktop mega-menu. */
+const BRAND_LOGOS: Record<string, string> = {
+  "richman-safes-series": "/brands/richman.png",
+  "moem-safe-series": "/brands/moem.png",
+  "chubbsafes-series": "/brands/chubbsafes.png",
+};
+
 const BOOTHS = "office-phone-booth-open-pods";
 
 export function Header({ stars, booths, boothCount }: { stars: Record<string, StarCard>; booths: Booth[]; boothCount: number }) {
@@ -250,7 +258,28 @@ export function Header({ stars, booths, boothCount }: { stars: Record<string, St
                 Shop all {dept.name.toLowerCase()} →
               </Link>
             </div>
-            {dept.subs.length > 0 ? (
+            {dept.subs.length > 0 && dept.subs.every(([s]) => BRAND_LOGOS[s]) ? (
+              <ul className="flex content-start flex-col gap-2.5 border-r border-line pr-8" onMouseLeave={() => setHoverSub(null)}>
+                {dept.subs.map(([s, n]) => (
+                  <li key={s}>
+                    <Link
+                      href={`/collections/${s}`}
+                      onMouseEnter={() => setHoverSub(s)}
+                      onFocus={() => setHoverSub(s)}
+                      className={`flex h-14 w-full max-w-[460px] items-center gap-4 rounded-full border bg-white pl-6 pr-5 transition ${
+                        hoverSub === s ? "border-brand/40 shadow-[0_8px_20px_-12px_rgba(49,39,131,0.45)]" : "border-line hover:border-ink/25"
+                      }`}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={BRAND_LOGOS[s]} alt="" width={120} height={30} className="h-[30px] w-[120px] shrink-0 object-contain object-left" />
+                      <span aria-hidden className="h-6 w-px shrink-0 bg-line" />
+                      <span className={`flex-1 text-[15px] font-medium transition-colors ${hoverSub === s ? "text-brand" : "text-ink-2"}`}>{n}</span>
+                      <span className={`text-sm transition-opacity ${hoverSub === s ? "text-brand opacity-100" : "opacity-0"}`}>→</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            ) : dept.subs.length > 0 ? (
               <ul className="grid content-start gap-x-8 gap-y-0.5 border-r border-line pr-8 sm:grid-cols-2" onMouseLeave={() => setHoverSub(null)}>
                 {dept.subs.map(([s, n]) => (
                   <li key={s}>

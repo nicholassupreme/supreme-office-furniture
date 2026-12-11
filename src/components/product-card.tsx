@@ -59,6 +59,7 @@ export function ProductCard({ p, priority = false, rich = false }: { p: CardData
           <Link href={href} className="line-clamp-2 text-[13.5px] font-medium leading-[1.35] text-ink hover:text-brand">
             {cleanName(p.name)}
           </Link>
+          {p.colourNote && <p className="mt-0.5 text-xs leading-snug text-muted">{p.colourNote}</p>}
           <p className="tabular mt-auto pt-1 text-base font-bold text-ink">
             {from && <span className="text-[13px] font-semibold">From </span>}
             {rm(p.price)}

@@ -31,12 +31,55 @@ function familiesOf(p: Product): string[] {
   return out;
 }
 
+/**
+ * Which colour option a product offers, in the order we describe it on the card.
+ * `label` finishes the sentence "Other ___ colours available".
+ */
+const COLOUR_KINDS: { re: RegExp; label: string }[] = [
+  { re: /exterior/i, label: "pod exterior" },
+  { re: /top colou?r|tabletop colou?r|table theme|theme colou?r/i, label: "tabletop" },
+  { re: /mesh/i, label: "mesh" },
+  { re: /body colou?r/i, label: "body" },
+  { re: /frame colou?r|steel colou?r|metal leg/i, label: "frame" },
+];
+const FABRIC = /fabric|cushion/i;
+const PU = /^pu\b|pu leather/i;
+
+/** One-line note for cards: "Other sofa colours available", only when there is a real choice. */
+function colourNote(p: Product): string | null {
+  const cols = p.options.filter((o) => /colou?r/i.test(o) || /^pu( leather)?$/i.test(o));
+  // keep only options that really offer 2+ distinct, non-filler values
+  const real = cols.filter((o) => {
+    const seen = new Set<string>();
+    for (const v of p.variants) {
+      const val = (v.opts[o] ?? "").trim().toLowerCase();
+      if (val && !FILLER.test(val)) seen.add(val);
+    }
+    return seen.size > 1;
+  });
+  if (!real.length) return null;
+
+  for (const k of COLOUR_KINDS) if (real.some((o) => k.re.test(o))) return `Other ${k.label} colours available`;
+
+  const fabric = real.some((o) => FABRIC.test(o));
+  const pu = real.some((o) => PU.test(o));
+  const sofa = /sofa/i.test(p.dept ?? "");
+  if (fabric && pu) return "Other fabric & PU leather colours available";
+  if (pu) return "Other PU leather colours available";
+  if (fabric) return "Other fabric colours available";
+  if (sofa) return "Other sofa colours available";
+  if (/desk|meeting/i.test(p.dept ?? "")) return "Other tabletop colours available";
+  return "Other colours available";
+}
+
 export type CardExtras = {
   image2: string | null;
   /** colour family ids, for the Colour filter */
   colours: string[];
+  /** "Other tabletop colours available" etc., or null when there is no real colour choice */
+  colourNote: string | null;
 };
 
 export function cardExtras(p: Product): CardExtras {
-  return { image2: p.images[1] ?? null, colours: familiesOf(p) };
+  return { image2: p.images[1] ?? null, colours: familiesOf(p), colourNote: colourNote(p) };
 }

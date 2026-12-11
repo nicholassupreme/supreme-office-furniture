@@ -106,7 +106,8 @@ def desc_images(h):
 # Duplicate listings on the old store; their URLs redirect to the kept copy (see next.config.ts)
 REMOVED = {"steel-mobile-book-trolley-for-library-school", "mobile-book-trolley-for-library-school-1",
            "rn-mobile-foldable-training-office-table",  # RN foldable table: no longer sold (Nov 2026)
-           "executive-table-set-with-cabinets-ex-"}  # RM4,100 duplicate of the Director Boss set (Dec 2026); the RM3,900 "-ex--1" stays
+           "executive-table-set-with-cabinets-ex-",  # RM4,100 duplicate of the Director Boss set (Dec 2026); the RM3,900 "-ex--1" stays
+           "tensor-director-desk-1"}  # second TENSOR Director Desk listing; the 4-option one (with L-shape side table position) stays
 
 # Old store slugs that misdescribe the product; the site uses the new slug (no redirect kept)
 RENAMED = {"4-seater-workstation-with-acrylic-partition-g-": "2-seater-workstation-with-acrylic-partition-g",

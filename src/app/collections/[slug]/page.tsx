@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { collectionProducts, getCollection, toCard } from "@/lib/catalog";
+import { collectionProducts, getCollection, subCount, toCard } from "@/lib/catalog";
 import { taxonomy } from "@/lib/taxonomy";
 import { CollectionBrowser } from "@/components/collection-browser";
 import { site, waLink } from "@/lib/site";
@@ -87,7 +87,7 @@ export default async function CollectionPage({ params }: PageProps<"/collections
   const isWorkstation = c.kind !== "all" && c.dept.slug === "office-workstations";
 
   return (
-    <div className="mx-auto max-w-[1320px] px-4 pt-6 md:px-6 md:pt-10">
+    <div className="mx-auto max-w-[1440px] px-4 pt-5 md:px-6 md:pt-7">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
       <nav aria-label="Breadcrumb" className="text-sm text-muted">
         <ol className="flex flex-wrap items-center gap-1.5">
@@ -103,12 +103,12 @@ export default async function CollectionPage({ params }: PageProps<"/collections
         </ol>
       </nav>
 
-      <div className="mt-5 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+      <div className="mt-3 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
         <div>
-          <h1 className="text-[34px] font-semibold leading-tight tracking-[-0.03em] md:text-5xl">{c.name}</h1>
+          <h1 className="text-[28px] font-semibold leading-tight tracking-[-0.03em] md:text-4xl">{c.name}</h1>
           {seo ? (
-            <div className="mt-3 max-w-3xl space-y-3 text-ink-2">
-              {seo.intro.map((t) => (
+            <div className="mt-2 max-w-3xl space-y-3 text-ink-2">
+              {seo.intro.slice(0, 1).map((t) => (
                 <p key={t}>{t}</p>
               ))}
             </div>
@@ -119,16 +119,18 @@ export default async function CollectionPage({ params }: PageProps<"/collections
       </div>
 
       {c.kind === "sub" && c.dept.subs.length > 1 && (
-        <div className="no-scrollbar -mx-4 mt-6 flex gap-2 overflow-x-auto px-4 md:mx-0 md:flex-wrap md:px-0">
+        <div className="no-scrollbar -mx-4 mt-5 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 lg:grid-cols-6">
           {c.dept.subs.map(([s, n]) => (
             <Link
               key={s}
               href={`/collections/${s}`}
-              className={`shrink-0 whitespace-nowrap rounded-full border px-4 py-2 text-[13.5px] font-medium transition ${
-                s === slug ? "border-brand bg-brand text-white" : "border-line bg-surface text-ink-2 hover:border-ink/30"
+              aria-current={s === slug ? "page" : undefined}
+              className={`tabular flex h-10 shrink-0 items-center justify-between gap-2 whitespace-nowrap rounded-lg px-3.5 text-[13.5px] font-semibold transition ${
+                s === slug ? "bg-brand text-white" : "bg-surface text-ink hover:bg-ink/5"
               }`}
             >
-              {n}
+              <span className="truncate">{n}</span>
+              <span className={`text-xs font-medium ${s === slug ? "text-white/70" : "text-muted"}`}>{subCount(s)}</span>
             </Link>
           ))}
         </div>
@@ -182,12 +184,19 @@ export default async function CollectionPage({ params }: PageProps<"/collections
         </div>
       )}
 
-      <div className="mt-8">
+      <div className="mt-5">
         <CollectionBrowser items={items} facets={facets} facetKey={facetKey} aceFirst={c.kind !== "all" && items.some((i) => i.slug.startsWith("ace-"))} sizeGroups={c.kind !== "all" && c.dept.slug === "meeting-conference-table"} seatChips={c.kind === "dept" && c.dept.slug === "office-phone-booth-open-pods"} />
       </div>
 
       {seo && (
         <section className="mt-16 border-t border-line pt-12">
+          {seo.intro.length > 1 && (
+            <div className="mb-10 max-w-3xl space-y-3 text-ink-2">
+              {seo.intro.slice(1).map((t) => (
+                <p key={t}>{t}</p>
+              ))}
+            </div>
+          )}
           <h2 className="text-2xl font-semibold tracking-tight">{seo.guideTitle}</h2>
           <div className="mt-6 grid gap-x-10 gap-y-6 md:grid-cols-2">
             {seo.guide.map((g) => (

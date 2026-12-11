@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ProductCard, type CardData } from "./product-card";
 import { podSeats, SEAT_GROUPS } from "@/lib/ace-order";
+import { COLOUR_FAMILIES } from "@/lib/card-extras";
 
 type Item = CardData & { subs: string[]; dept: string };
 type Facet = { slug: string; name: string };
@@ -50,6 +51,7 @@ export function CollectionBrowser({
   const [facet, setFacet] = useState<string>("all");
   const [seatKey, setSeatKey] = useState<string>("all");
   const [price, setPrice] = useState("all");
+  const [colour, setColour] = useState("all");
   const [sort, setSort] = useState(sizeGroups ? "size" : aceFirst ? "featured" : "price-asc");
   const sorts = sizeGroups ? [{ id: "size", label: "Size: small to large" }, ...SORTS.filter((s) => s.id !== "featured")] : SORTS;
   // Small collections (safes, pods) render every product in the HTML so search engines see all of them;
@@ -72,6 +74,7 @@ export function CollectionBrowser({
       (it) =>
         (facet === "all" || (facetKey === "subs" ? it.subs.includes(facet) : it.dept === facet)) &&
         (!seatChips || seatKey === "all" || String(podSeats(it.slug)) === seatKey) &&
+        (colour === "all" || (it.colours ?? []).includes(colour)) &&
         (price === "all" || (it.price != null && pt(it.price))),
     );
     if (sort === "featured" && aceFirst) {
@@ -87,7 +90,14 @@ export function CollectionBrowser({
     if (sort === "price-desc") out.sort((a, b) => (b.price ?? -1) - (a.price ?? -1));
     if (sort === "name") out.sort((a, b) => a.name.localeCompare(b.name));
     return out;
-  }, [items, facet, facetKey, price, sort, aceFirst, seatChips, seatKey]);
+  }, [items, facet, facetKey, price, colour, sort, aceFirst, seatChips, seatKey]);
+
+  const colourCounts = useMemo(() => {
+    const c: Record<string, number> = {};
+    for (const it of items) for (const k of it.colours ?? []) c[k] = (c[k] ?? 0) + 1;
+    return c;
+  }, [items]);
+  const colourOptions = COLOUR_FAMILIES.filter((f) => colourCounts[f.id]);
 
   const seatCounts = useMemo(() => {
     const c: Record<string, number> = {};
@@ -152,24 +162,39 @@ export function CollectionBrowser({
       )}
 
       {visibleFacets.length > 1 && (
-        <div className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 pb-1 md:mx-0 md:flex-wrap md:px-0">
-          <Chip active={facet === "all"} onClick={() => reset(() => setFacet("all"))}>
-            All <span className="opacity-60">{items.length}</span>
-          </Chip>
+        <div className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 lg:grid-cols-6">
+          <Tile active={facet === "all"} onClick={() => reset(() => setFacet("all"))} count={items.length}>
+            All
+          </Tile>
           {visibleFacets.map((f) => (
-            <Chip key={f.slug} active={facet === f.slug} onClick={() => reset(() => setFacet(f.slug))}>
-              {f.name} <span className="opacity-60">{facetCounts[f.slug]}</span>
-            </Chip>
+            <Tile key={f.slug} active={facet === f.slug} onClick={() => reset(() => setFacet(f.slug))} count={facetCounts[f.slug]}>
+              {f.name}
+            </Tile>
           ))}
         </div>
       )}
 
-      <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-y border-line py-3">
-        <p className="tabular text-sm text-muted">
-          {list.length} {list.length === 1 ? "product" : "products"}
-        </p>
-        <div className="flex gap-2">
+      <div className="sticky top-[57px] z-30 -mx-4 mt-4 flex flex-wrap items-center justify-between gap-3 border-b border-line bg-paper/95 px-4 py-2.5 backdrop-blur md:top-[65px] md:-mx-6 md:px-6 xl:top-[114px]">
+        <div className="flex flex-wrap gap-2">
+          {colourOptions.length > 1 && (
+            <Select
+              label="Colour"
+              value={colour}
+              onChange={(v) => reset(() => setColour(v))}
+              options={[["all", "Any colour"], ...colourOptions.map((f): [string, string] => [f.id, `${f.label} (${colourCounts[f.id]})`])]}
+            />
+          )}
           <Select label="Price" value={price} onChange={(v) => reset(() => setPrice(v))} options={PRICE.map((p) => [p.id, p.label])} />
+          {(colour !== "all" || price !== "all") && (
+            <button className="h-10 px-2 text-sm font-medium text-brand underline" onClick={() => reset(() => { setColour("all"); setPrice("all"); })}>
+              Clear
+            </button>
+          )}
+        </div>
+        <div className="flex items-center gap-4">
+          <p className="tabular text-sm text-muted">
+            <b className="font-semibold text-ink">{list.length}</b> {list.length === 1 ? "product" : "products"}
+          </p>
           <Select label="Sort" value={sort} onChange={(v) => reset(() => setSort(v))} options={sorts.map((s) => [s.id, s.label])} />
         </div>
       </div>
@@ -177,7 +202,7 @@ export function CollectionBrowser({
       {list.length === 0 ? (
         <div className="py-20 text-center">
           <p className="font-medium">No products match these filters.</p>
-          <button className="mt-3 text-sm font-medium text-brand underline" onClick={() => reset(() => { setFacet("all"); setPrice("all"); setSeatKey("all"); })}>
+          <button className="mt-3 text-sm font-medium text-brand underline" onClick={() => reset(() => { setFacet("all"); setPrice("all"); setColour("all"); setSeatKey("all"); })}>
             Clear filters
           </button>
         </div>
@@ -185,8 +210,8 @@ export function CollectionBrowser({
         <div className="mt-8 flex flex-col gap-12">
           {bySize.map(([mm, rows], gi) => (
             <section key={mm ?? "other"} aria-labelledby={`size-${mm ?? "other"}`}>
-              <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <h2 id={`size-${mm ?? "other"}`} className="tabular text-2xl font-semibold tracking-[-0.02em]">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                <h2 id={`size-${mm ?? "other"}`} className="tabular rounded-lg bg-brand px-4 py-2 text-lg font-semibold text-white">
                   {mm ? `${mm}mm` : "Other sizes"}
                 </h2>
                 <p className="tabular text-sm text-muted">
@@ -194,9 +219,9 @@ export function CollectionBrowser({
                   {rows.length} {rows.length === 1 ? "table" : "tables"}
                 </p>
               </div>
-              <div className="mt-5 grid grid-cols-2 gap-x-4 gap-y-9 sm:grid-cols-3 lg:grid-cols-4 lg:gap-x-6">
+              <div className="mt-5 grid grid-cols-2 gap-x-3.5 gap-y-6 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
                 {rows.map((p, i) => (
-                  <ProductCard key={p.slug} p={p} priority={gi === 0 && i < 4} />
+                  <ProductCard key={p.slug} p={p} rich priority={gi === 0 && i < 5} />
                 ))}
               </div>
             </section>
@@ -209,13 +234,13 @@ export function CollectionBrowser({
             if (!rows.length) return null;
             return (
               <section key={g.key} aria-labelledby={`seat-${g.key}`}>
-                <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-                  <h2 id={`seat-${g.key}`} className="text-2xl font-semibold tracking-[-0.02em]">{g.label}</h2>
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+                  <h2 id={`seat-${g.key}`} className="rounded-lg bg-brand px-4 py-2 text-lg font-semibold text-white">{g.label}</h2>
                   <p className="text-sm text-muted">{g.blurb}</p>
                 </div>
-                <div className="mt-5 grid grid-cols-2 gap-x-4 gap-y-9 sm:grid-cols-3 lg:grid-cols-4 lg:gap-x-6">
+                <div className="mt-5 grid grid-cols-2 gap-x-3.5 gap-y-6 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
                   {rows.map((p, i) => (
-                    <ProductCard key={p.slug} p={p} priority={g.seats === 1 && i < 4} />
+                    <ProductCard key={p.slug} p={p} rich priority={g.seats === 1 && i < 5} />
                   ))}
                 </div>
               </section>
@@ -223,9 +248,9 @@ export function CollectionBrowser({
           })}
         </div>
       ) : (
-        <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-9 sm:grid-cols-3 lg:grid-cols-4 lg:gap-x-6">
+        <div className="mt-6 grid grid-cols-2 gap-x-3.5 gap-y-6 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
           {list.slice(0, shown).map((p, i) => (
-            <ProductCard key={p.slug} p={p} priority={i < 4} />
+            <ProductCard key={p.slug} p={p} rich priority={i < 5} />
           ))}
         </div>
       )}
@@ -254,6 +279,21 @@ function Chip({ active, onClick, children }: { active: boolean; onClick: () => v
       }`}
     >
       {children}
+    </button>
+  );
+}
+
+function Tile({ active, onClick, count, children }: { active: boolean; onClick: () => void; count: number; children: React.ReactNode }) {
+  return (
+    <button
+      onClick={onClick}
+      aria-pressed={active}
+      className={`tabular flex h-10 shrink-0 items-center justify-between gap-2 whitespace-nowrap rounded-lg px-3.5 text-[13.5px] font-semibold transition ${
+        active ? "bg-brand text-white" : "bg-surface text-ink hover:bg-ink/5"
+      }`}
+    >
+      <span className="truncate">{children}</span>
+      <span className={`text-xs font-medium ${active ? "text-white/70" : "text-muted"}`}>{count}</span>
     </button>
   );
 }

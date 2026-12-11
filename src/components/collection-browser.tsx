@@ -210,8 +210,8 @@ export function CollectionBrowser({
         <div className="mt-8 flex flex-col gap-12">
           {bySize.map(([mm, rows], gi) => (
             <section key={mm ?? "other"} aria-labelledby={`size-${mm ?? "other"}`}>
-              <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <h2 id={`size-${mm ?? "other"}`} className="tabular text-2xl font-semibold tracking-[-0.02em]">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                <h2 id={`size-${mm ?? "other"}`} className="tabular rounded-lg bg-brand px-4 py-2 text-lg font-semibold text-white">
                   {mm ? `${mm}mm` : "Other sizes"}
                 </h2>
                 <p className="tabular text-sm text-muted">
@@ -234,8 +234,8 @@ export function CollectionBrowser({
             if (!rows.length) return null;
             return (
               <section key={g.key} aria-labelledby={`seat-${g.key}`}>
-                <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-                  <h2 id={`seat-${g.key}`} className="text-2xl font-semibold tracking-[-0.02em]">{g.label}</h2>
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+                  <h2 id={`seat-${g.key}`} className="rounded-lg bg-brand px-4 py-2 text-lg font-semibold text-white">{g.label}</h2>
                   <p className="text-sm text-muted">{g.blurb}</p>
                 </div>
                 <div className="mt-5 grid grid-cols-2 gap-x-3.5 gap-y-6 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">

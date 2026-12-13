@@ -34,7 +34,13 @@ export function Header({ stars, booths, boothCount }: { stars: Record<string, St
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const on = () => setScrolled(window.scrollY > 8);
+    // Hysteresis: collapsing/expanding the header changes its height (~56px) which shifts the page
+    // and can push scrollY back over a single threshold, making the menu flicker ("vibrate").
+    // Collapse only past 120px, expand only back under 20px, so the layout shift can never re-trigger it.
+    const on = () => {
+      const y = window.scrollY;
+      setScrolled((prev) => (prev ? y > 20 : y > 120));
+    };
     on();
     window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);

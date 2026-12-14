@@ -64,11 +64,9 @@ const moved: [string, string][] = [
 const MEDIA_HOST = "supreme-media.nicholas-495.workers.dev";
 
 const nextConfig: NextConfig = {
-  cacheComponents: true,
   images: {
     remotePatterns: [{ protocol: "https", hostname: MEDIA_HOST }],
   },
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {

@@ -1,15 +1,38 @@
 import "server-only";
-import { Pool } from "pg";
+import { Client, Pool } from "pg";
 
-// One pool per server instance. Neon/Supabase free tiers are happy with a small pool.
-const g = globalThis as unknown as { __supremePool?: Pool };
-
-export const pool: Pool =
-  g.__supremePool ??
-  new Pool({
+// Cloudflare Workers can't share a TCP connection between requests, so instead of a
+// long-lived pool we open a short connection per query and close it straight after.
+// The object quacks like a pg Pool, which is all better-auth (via kysely) and our routes need.
+async function open(): Promise<Client> {
+  const client = new Client({
     connectionString: process.env.DATABASE_URL,
-    max: 3,
-    idleTimeoutMillis: 10_000,
+    connectionTimeoutMillis: 10_000,
   });
+  await client.connect();
+  return client;
+}
 
-if (process.env.NODE_ENV !== "production") g.__supremePool = pool;
+const shim = {
+  async query(...args: Parameters<Client["query"]>) {
+    const client = await open();
+    try {
+      return await client.query(...args);
+    } finally {
+      client.end().catch(() => {});
+    }
+  },
+  async connect() {
+    const client = await open();
+    (client as Client & { release: () => void }).release = () => {
+      client.end().catch(() => {});
+    };
+    return client;
+  },
+  async end() {},
+  on() {
+    return shim;
+  },
+};
+
+export const pool = shim as unknown as Pool;

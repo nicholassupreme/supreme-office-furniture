@@ -9,7 +9,7 @@ import { IconArrow, IconWhatsApp } from "@/components/icons";
 import { collectionSeo } from "@/data/collection-seo";
 import { breadcrumbLd, jsonLdString } from "@/lib/seo";
 import { cleanName } from "@/components/product-card";
-import { FacetIcon, facetPillClass, facetRowClass } from "@/components/facet-icons";
+import { BRAND_LOGOS, FacetIcon, facetPillClass, facetRowClass } from "@/components/facet-icons";
 
 
 function seoFor(slug: string, c: NonNullable<ReturnType<typeof getCollection>>) {
@@ -126,11 +126,11 @@ export default async function CollectionPage({ params }: PageProps<"/collections
               key={s}
               href={`/collections/${s}`}
               aria-current={s === slug ? "page" : undefined}
-              className={facetPillClass(s === slug)}
+              className={facetPillClass(s === slug, s)}
             >
               <FacetIcon slug={s} />
               <span>{n}</span>
-              <span className={`text-xs font-medium ${s === slug ? "text-white/70" : "text-muted"}`}>{subCount(s)}</span>
+              <span className={`text-xs font-medium ${s === slug ? (BRAND_LOGOS[s] ? "text-brand/70" : "text-white/70") : "text-muted"}`}>{subCount(s)}</span>
             </Link>
           ))}
         </div>

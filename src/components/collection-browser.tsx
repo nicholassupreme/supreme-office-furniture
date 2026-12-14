@@ -168,7 +168,7 @@ export function CollectionBrowser({
             All
           </Tile>
           {visibleFacets.map((f) => (
-            <Tile key={f.slug} active={facet === f.slug} onClick={() => reset(() => setFacet(f.slug))} count={facetCounts[f.slug]} icon={<FacetIcon slug={f.slug} />}>
+            <Tile key={f.slug} active={facet === f.slug} onClick={() => reset(() => setFacet(f.slug))} count={facetCounts[f.slug]} slug={f.slug} icon={<FacetIcon slug={f.slug} />}>
               {f.name}
             </Tile>
           ))}
@@ -284,9 +284,9 @@ function Chip({ active, onClick, children }: { active: boolean; onClick: () => v
   );
 }
 
-function Tile({ active, onClick, count, icon, children }: { active: boolean; onClick: () => void; count: number; icon: React.ReactNode; children: React.ReactNode }) {
+function Tile({ active, onClick, count, icon, slug, children }: { active: boolean; onClick: () => void; count: number; icon: React.ReactNode; slug?: string; children: React.ReactNode }) {
   return (
-    <button onClick={onClick} aria-pressed={active} className={facetPillClass(active)}>
+    <button onClick={onClick} aria-pressed={active} className={facetPillClass(active, slug)}>
       {icon}
       <span>{children}</span>
       <span className={`text-xs font-medium ${active ? "text-white/70" : "text-muted"}`}>{count}</span>

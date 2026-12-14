@@ -293,7 +293,20 @@ const icons: Record<string, ReactNode> = {
 /** Fallback: a simple box, so a new sub-category never ends up without an icon. */
 const fallback = <Paths d={["M4 8 12 4l8 4v8l-8 4-8-4Z", "M4 8l8 4 8-4", "M12 12v8"]} />;
 
+/** Safes brands show their logo instead of a line icon. */
+export const BRAND_LOGOS: Record<string, string> = {
+  "richman-safes-series": "/brands/richman.png",
+  "moem-safe-series": "/brands/moem.png",
+  "chubbsafes-series": "/brands/chubbsafes.png",
+};
+
 export function FacetIcon({ slug, className = "h-5 w-5" }: { slug: string; className?: string }) {
+  if (BRAND_LOGOS[slug]) {
+    return (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img src={BRAND_LOGOS[slug]} alt="" width={72} height={24} className="h-6 w-[72px] shrink-0 object-contain object-left" />
+    );
+  }
   return (
     <svg
       viewBox="0 0 24 24"
@@ -311,10 +324,17 @@ export function FacetIcon({ slug, className = "h-5 w-5" }: { slug: string; class
 }
 
 /** Pill shared by the sub-category links and the in-page filter tiles. Never truncates its title. */
-export function facetPillClass(active: boolean) {
-  return `tabular flex h-11 shrink-0 items-center gap-2.5 whitespace-nowrap rounded-lg px-3.5 text-[13.5px] font-semibold transition ${
-    active ? "bg-brand text-white" : "bg-surface text-ink hover:bg-ink/5"
-  }`;
+export function facetPillClass(active: boolean, slug?: string) {
+  // Logo pills stay white (the logos are coloured, so a blue fill would hide them); active = brand outline.
+  const logo = slug ? !!BRAND_LOGOS[slug] : false;
+  const look = logo
+    ? active
+      ? "bg-white text-brand ring-2 ring-brand"
+      : "bg-white text-ink ring-1 ring-line hover:ring-ink/30"
+    : active
+      ? "bg-brand text-white"
+      : "bg-surface text-ink hover:bg-ink/5";
+  return `tabular flex h-11 shrink-0 items-center gap-2.5 whitespace-nowrap rounded-lg px-3.5 text-[13.5px] font-semibold transition ${look}`;
 }
 export const facetRowClass =
   "no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0";

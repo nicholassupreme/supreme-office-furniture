@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { BRAND_LOGOS } from "./facet-icons";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { navTabs, taxonomy } from "@/lib/taxonomy";
@@ -14,12 +15,6 @@ type StarCard = { slug: string; name: string; price: number | null; priceMax: nu
 
 type Booth = { slug: string; name: string; tag: string; price: number | null; image: string | null };
 
-/** Brand logos shown beside the Safes sub-links in the desktop mega-menu. */
-const BRAND_LOGOS: Record<string, string> = {
-  "richman-safes-series": "/brands/richman.png",
-  "moem-safe-series": "/brands/moem.png",
-  "chubbsafes-series": "/brands/chubbsafes.png",
-};
 
 const BOOTHS = "office-phone-booth-open-pods";
 

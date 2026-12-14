@@ -17,8 +17,6 @@ export const site = {
   maps: "https://www.google.com/maps/search/?api=1&query=Supreme+Office+Furniture+System+Jalan+Gopeng+Klang",
   contacts: [
     { name: "Nicholas", phone: "601154209676", display: "+60 11-5420 9676", email: "nicholas@supremebusiness.com.my" },
-    { name: "Sarimah", phone: "60102805635", display: "+60 10-280 5635", email: "sarimah@supremebusiness.com.my" },
-    { name: "Wati", phone: "60102845635", display: "+60 10-284 5635", email: "wati@supremebusiness.com.my" },
   ],
 };
 

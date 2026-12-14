@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ProductCard, type CardData } from "./product-card";
 import { podSeats, SEAT_GROUPS } from "@/lib/ace-order";
-import { COLOUR_FAMILIES } from "@/lib/card-extras";
+import { COLOUR_FAMILIES, MATERIALS } from "@/lib/card-extras";
 import { allIcon, FacetIcon, facetPillClass, facetRowClass } from "./facet-icons";
 
 type Item = CardData & { subs: string[]; dept: string };
@@ -41,6 +41,7 @@ export function CollectionBrowser({
   aceFirst = false,
   seatChips = false,
   sizeGroups = false,
+  materialFilter = false,
 }: {
   items: Item[];
   facets: Facet[]; // sub-categories (or departments on /collections/all)
@@ -48,11 +49,13 @@ export function CollectionBrowser({
   aceFirst?: boolean; // Ace pods first, by seater count
   seatChips?: boolean; // Office Pods: filter chips + sections by seat count
   sizeGroups?: boolean; // Meeting tables: sections by length in mm (default view)
+  materialFilter?: boolean; // Chairs: PU Leather / Fabric buttons
 }) {
   const [facet, setFacet] = useState<string>("all");
   const [seatKey, setSeatKey] = useState<string>("all");
   const [price, setPrice] = useState("all");
   const [colour, setColour] = useState("all");
+  const [material, setMaterial] = useState("all");
   const [sort, setSort] = useState(sizeGroups ? "size" : aceFirst ? "featured" : "price-asc");
   const sorts = sizeGroups ? [{ id: "size", label: "Size: small to large" }, ...SORTS.filter((s) => s.id !== "featured")] : SORTS;
   // Small collections (safes, pods) render every product in the HTML so search engines see all of them;
@@ -76,6 +79,7 @@ export function CollectionBrowser({
         (facet === "all" || (facetKey === "subs" ? it.subs.includes(facet) : it.dept === facet)) &&
         (!seatChips || seatKey === "all" || String(podSeats(it.slug)) === seatKey) &&
         (colour === "all" || (it.colours ?? []).includes(colour)) &&
+        (material === "all" || (it.materials ?? []).includes(material)) &&
         (price === "all" || (it.price != null && pt(it.price))),
     );
     if (sort === "featured" && aceFirst) {
@@ -91,11 +95,16 @@ export function CollectionBrowser({
     if (sort === "price-desc") out.sort((a, b) => (b.price ?? -1) - (a.price ?? -1));
     if (sort === "name") out.sort((a, b) => a.name.localeCompare(b.name));
     return out;
-  }, [items, facet, facetKey, price, colour, sort, aceFirst, seatChips, seatKey]);
+  }, [items, facet, facetKey, price, colour, material, sort, aceFirst, seatChips, seatKey]);
 
   const colourCounts = useMemo(() => {
     const c: Record<string, number> = {};
     for (const it of items) for (const k of it.colours ?? []) c[k] = (c[k] ?? 0) + 1;
+    return c;
+  }, [items]);
+  const materialCounts = useMemo(() => {
+    const c: Record<string, number> = {};
+    for (const it of items) for (const k of it.materials ?? []) c[k] = (c[k] ?? 0) + 1;
     return c;
   }, [items]);
   const colourOptions = COLOUR_FAMILIES.filter((f) => colourCounts[f.id]);
@@ -176,7 +185,17 @@ export function CollectionBrowser({
       )}
 
       <div className="sticky top-[57px] z-30 -mx-4 mt-4 flex flex-wrap items-center justify-between gap-3 border-b border-line bg-paper/95 px-4 py-2.5 backdrop-blur md:top-[65px] md:-mx-6 md:px-6 xl:top-[114px]">
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          {materialFilter && MATERIALS.some((m) => materialCounts[m.id]) && (
+            <div className="flex items-center gap-2" role="group" aria-label="Material">
+              <span className="text-sm font-medium text-muted">Material:</span>
+              {MATERIALS.filter((m) => materialCounts[m.id]).map((m) => (
+                <Chip key={m.id} active={material === m.id} onClick={() => reset(() => setMaterial(material === m.id ? "all" : m.id))}>
+                  {m.label} <span className="opacity-60">{materialCounts[m.id]}</span>
+                </Chip>
+              ))}
+            </div>
+          )}
           {colourOptions.length > 1 && (
             <Select
               label="Colour"
@@ -186,8 +205,8 @@ export function CollectionBrowser({
             />
           )}
           <Select label="Price" value={price} onChange={(v) => reset(() => setPrice(v))} options={PRICE.map((p) => [p.id, p.label])} />
-          {(colour !== "all" || price !== "all") && (
-            <button className="h-10 px-2 text-sm font-medium text-brand underline" onClick={() => reset(() => { setColour("all"); setPrice("all"); })}>
+          {(colour !== "all" || price !== "all" || material !== "all") && (
+            <button className="h-10 px-2 text-sm font-medium text-brand underline" onClick={() => reset(() => { setColour("all"); setPrice("all"); setMaterial("all"); })}>
               Clear
             </button>
           )}
@@ -203,7 +222,7 @@ export function CollectionBrowser({
       {list.length === 0 ? (
         <div className="py-20 text-center">
           <p className="font-medium">No products match these filters.</p>
-          <button className="mt-3 text-sm font-medium text-brand underline" onClick={() => reset(() => { setFacet("all"); setPrice("all"); setColour("all"); setSeatKey("all"); })}>
+          <button className="mt-3 text-sm font-medium text-brand underline" onClick={() => reset(() => { setFacet("all"); setPrice("all"); setColour("all"); setMaterial("all"); setSeatKey("all"); })}>
             Clear filters
           </button>
         </div>

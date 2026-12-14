@@ -72,7 +72,39 @@ function colourNote(p: Product): string | null {
   return "Other colours available";
 }
 
+/** Chair upholstery for the Material filter. Mesh-back chairs with a PU seat count as both. */
+export const MATERIALS = [
+  { id: "pu", label: "PU Leather" },
+  { id: "fabric", label: "Fabric" },
+] as const;
+const PU_RE = /\bpu\b|leather/i;
+const FABRIC_RE = /fabric|mesh|cushion/i;
+const stripTags = (h: string) => h.replace(/<[^>]+>/g, " ");
+
+function materialsOf(p: Product): string[] {
+  if (!/chair/i.test(p.dept ?? "")) return [];
+  let pu = false, fabric = false;
+  for (const o of p.options) {
+    if (PU_RE.test(o)) pu = true;
+    if (FABRIC_RE.test(o)) fabric = true;
+    for (const v of p.variants) {
+      const val = v.opts[o] ?? "";
+      if (!val || FILLER.test(val)) continue;
+      if (PU_RE.test(val)) pu = true;
+      if (FABRIC_RE.test(val)) fabric = true;
+    }
+  }
+  if (!pu && !fabric) {
+    const t = stripTags(`${p.summary ?? ""} ${p.html ?? ""}`);
+    pu = PU_RE.test(t);
+    fabric = FABRIC_RE.test(t);
+  }
+  return [...(pu ? ["pu"] : []), ...(fabric ? ["fabric"] : [])];
+}
+
 export type CardExtras = {
+  /** upholstery ids ("pu", "fabric"), for the chair Material filter */
+  materials: string[];
   image2: string | null;
   /** colour family ids, for the Colour filter */
   colours: string[];
@@ -81,5 +113,5 @@ export type CardExtras = {
 };
 
 export function cardExtras(p: Product): CardExtras {
-  return { image2: p.images[1] ?? null, colours: familiesOf(p), colourNote: colourNote(p) };
+  return { image2: p.images[1] ?? null, colours: familiesOf(p), materials: materialsOf(p), colourNote: colourNote(p) };
 }

@@ -25,6 +25,10 @@ const safesCommon = (c: Ctx): Faq[] => [
     a: `Our ${c.count} safes range from ${money(c.min)} to ${money(c.max)}. Small digital and hotel safes are at the lower end, and large fire-resistant and burglar-resistant safes are at the upper end. Every price is shown on the product page.`,
   },
   {
+    q: "Are the safes ready stock?",
+    a: "No. All our safes are backorder items and we do not keep ready stock. Send a quote request and we confirm the lead time and delivery date with your quotation.",
+  },
+  {
     q: "Do you deliver and install safes?",
     a: "Yes, we deliver and install safes in the Klang Valley. Safes are heavy, so they never qualify for free delivery and a transport charge applies. We also move existing safes with our safe relocation service.",
   },
@@ -73,7 +77,7 @@ export const collectionSeo: Record<string, (c: Ctx) => CollectionSeo> = {
     meta: `Richman safes in Malaysia, from ${money(c.min)} to ${money(c.max)}. Prices shown, delivery and installation in Klang Valley from Supreme Office Furniture.`,
     intro: [`Richman safes in Malaysia: fire-resistant safes, digital and fingerprint safes, dial-lock safes and hotel safes, from ${money(c.min)} to ${money(c.max)}.`],
     guideTitle: "About Richman safes",
-    guide: [{ h: "What we stock", p: "Small sized to super large fire-resistant safes, X-series fingerprint and digital lock safes, drawer safes and compact hotel and home safes. Several models are listed with up to 2 hours of fire resistance." }],
+    guide: [{ h: "The range", p: "Small sized to super large fire-resistant safes, X-series fingerprint and digital lock safes, drawer safes and compact hotel and home safes. Several models are listed with up to 2 hours of fire resistance. All Richman safes are backorder items, with the lead time confirmed on your quote." }],
     faqs: safesCommon(c),
   }),
 
@@ -81,7 +85,7 @@ export const collectionSeo: Record<string, (c: Ctx) => CollectionSeo> = {
     meta: `MOEM safes in Malaysia, from ${money(c.min)} to ${money(c.max)}. Prices shown, delivery and installation in Klang Valley from Supreme Office Furniture.`,
     intro: [`MOEM safes in Malaysia: ACURA home and office safes, ARMADILLO fire-resistant safes and Titan fire and burglar resistant safes, from ${money(c.min)} to ${money(c.max)}.`],
     guideTitle: "About MOEM safes",
-    guide: [{ h: "What we stock", p: "The ACURA and Avanguard safes for home and office, ARMADILLO fire-resistant safes, Titan fire and burglar resistant safes, and a hotel electronic safe." }],
+    guide: [{ h: "The range", p: "The ACURA and Avanguard safes for home and office, ARMADILLO fire-resistant safes, Titan fire and burglar resistant safes, and a hotel electronic safe. All MOEM safes are backorder items, with the lead time confirmed on your quote." }],
     faqs: safesCommon(c),
   }),
 
@@ -89,7 +93,7 @@ export const collectionSeo: Record<string, (c: Ctx) => CollectionSeo> = {
     meta: `Chubbsafes in Malaysia, from ${money(c.min)} to ${money(c.max)}. Prices shown, delivery and installation in Klang Valley from Supreme Office Furniture.`,
     intro: [`Chubbsafes in Malaysia: Mini Banker series and Guardian, Custodian, Fortress and RPF 5000 drawer safes, from ${money(c.min)} to ${money(c.max)}.`],
     guideTitle: "About Chubbsafes",
-    guide: [{ h: "What we stock", p: "The Mini Banker range in several sizes, plus Guardian, Custodian and Fortress safes and the RPF 5000 series 4 drawer safe." }],
+    guide: [{ h: "The range", p: "The Mini Banker range in several sizes, plus Guardian, Custodian and Fortress safes and the RPF 5000 series 4 drawer safe. All Chubbsafes are backorder items, with the lead time confirmed on your quote." }],
     faqs: safesCommon(c),
   }),
 };

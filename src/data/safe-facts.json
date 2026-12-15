@@ -1,0 +1,1435 @@
+{
+ "chubbsafes-guardian-safe": {
+  "fire": "90 minutes (JIS)",
+  "lock": "3-wheel keyless combination lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "90 minutes (JIS)"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides, 32 mm bolts"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "3-wheel keyless combination lock"
+   }
+  ]
+ },
+ "chubbsafes-rpf-5000-series-4-drawer-safe": {
+  "fire": "2 hours (UL 72)",
+  "lock": "3-wheel keyless combination lock",
+  "filing": 4,
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (UL 72)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "3-wheel keyless combination lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "4 filing drawers"
+   }
+  ]
+ },
+ "chubbsafes-custodian-safe": {
+  "fire": "120 minutes (JIS)",
+  "lock": "3-wheel keyless combination lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "120 minutes (JIS)"
+   },
+   {
+    "k": "door",
+    "t": "60 mm door",
+    "d": "Thick door to resist forced entry"
+   },
+   {
+    "k": "body",
+    "t": "90 mm body",
+    "d": "Protective body thickness"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides, 32 mm bolts"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "3-wheel keyless combination lock"
+   }
+  ]
+ },
+ "chubbsafes-fortress-safe": {
+  "fire": "60 minutes (JIS)",
+  "lock": "3-wheel keyless combination lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "60 minutes (JIS)"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides, 32 mm bolts"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "3-wheel keyless combination lock"
+   }
+  ]
+ },
+ "mini-banker-series-size-5": {
+  "fire": "40 minutes (JIS)",
+  "lock": "Key Lock, Electronic lock, Combination Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "40 minutes (JIS)"
+   },
+   {
+    "k": "bolts",
+    "t": "25 mm bolts",
+    "d": "Front bolts plus docking bolt at the back edge"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Key Lock, Electronic lock, Combination Lock"
+   }
+  ]
+ },
+ "mini-banker-series-size-6": {
+  "fire": "40 minutes (JIS)",
+  "lock": "Key Lock, Electronic lock, Combination Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "40 minutes (JIS)"
+   },
+   {
+    "k": "bolts",
+    "t": "25 mm bolts",
+    "d": "Front bolts plus docking bolt at the back edge"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Key Lock, Electronic lock, Combination Lock"
+   }
+  ]
+ },
+ "mini-banker-series-size-3": {
+  "fire": "40 minutes (JIS)",
+  "lock": "Key Lock, Electronic lock, Combination Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "40 minutes (JIS)"
+   },
+   {
+    "k": "bolts",
+    "t": "25 mm bolts",
+    "d": "Front bolts plus docking bolt at the back edge"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Key Lock, Electronic lock, Combination Lock"
+   }
+  ]
+ },
+ "acura-ac310-security-home-office-safe-box": {
+  "ext": [
+   310,
+   415,
+   440
+  ],
+  "kg": 37.0,
+  "fire": "60 minutes",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "60 minutes"
+   },
+   {
+    "k": "door",
+    "t": "30 mm door",
+    "d": "Thick door to resist forced entry"
+   },
+   {
+    "k": "body",
+    "t": "43 mm body",
+    "d": "Protective body thickness"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides, 25 mm bolts"
+   },
+   {
+    "k": "floor",
+    "t": "Floor mounting ready",
+    "d": "Bolt it down to resist removal"
+   }
+  ]
+ },
+ "electronic-hotel-safe-10g": {
+  "ext": [
+   200,
+   430,
+   350
+  ],
+  "fire": "none",
+  "lock": "Digital keypad lock",
+  "features": [
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Digital keypad lock"
+   }
+  ]
+ },
+ "chubbsafes-mini-banker-series": {
+  "fire": "40 minutes (JIS)",
+  "lock": "Key Lock, Electronic lock, Combination Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "40 minutes (JIS)"
+   },
+   {
+    "k": "bolts",
+    "t": "25 mm bolts",
+    "d": "Front bolts plus docking bolt at the back edge"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Key Lock, Electronic lock, Combination Lock"
+   }
+  ]
+ },
+ "mini-banker-series-size-": {
+  "fire": "40 minutes (JIS)",
+  "lock": "Key Lock, Electronic lock, Combination Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "40 minutes (JIS)"
+   },
+   {
+    "k": "bolts",
+    "t": "25 mm bolts",
+    "d": "Front bolts plus docking bolt at the back edge"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Key Lock, Electronic lock, Combination Lock"
+   }
+  ]
+ },
+ "acura-ac520-security-home-office-safe-box": {
+  "ext": [
+   520,
+   415,
+   475
+  ],
+  "kg": 65.0,
+  "fire": "60 minutes",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "60 minutes"
+   },
+   {
+    "k": "door",
+    "t": "30 mm door",
+    "d": "Thick door to resist forced entry"
+   },
+   {
+    "k": "body",
+    "t": "43 mm body",
+    "d": "Protective body thickness"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides, 25 mm bolts"
+   },
+   {
+    "k": "floor",
+    "t": "Floor mounting ready",
+    "d": "Bolt it down to resist removal"
+   }
+  ]
+ },
+ "armadillo-ar-600-security-fire-resistant-safe": {
+  "ext": [
+   600,
+   500,
+   460
+  ],
+  "int": [
+   500,
+   400,
+   339
+  ],
+  "kg": 138.0,
+  "fire": "yes",
+  "lock": "3-wheel keyless combination lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire and burglar resistant",
+    "d": "Built to protect documents and valuables"
+   },
+   {
+    "k": "door",
+    "t": "10 mm door",
+    "d": "Thick door to resist forced entry"
+   },
+   {
+    "k": "body",
+    "t": "50 mm body",
+    "d": "Protective body thickness"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides, 25 mm bolts"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "3-wheel keyless combination lock"
+   }
+  ]
+ },
+ "armadillo-ar-750-security-fire-resistant-safe": {
+  "ext": [
+   750,
+   500,
+   460
+  ],
+  "int": [
+   650,
+   400,
+   339
+  ],
+  "kg": 154.0,
+  "fire": "yes",
+  "lock": "3-wheel keyless combination lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire and burglar resistant",
+    "d": "Built to protect documents and valuables"
+   },
+   {
+    "k": "door",
+    "t": "10 mm door",
+    "d": "Thick door to resist forced entry"
+   },
+   {
+    "k": "body",
+    "t": "50 mm body",
+    "d": "Protective body thickness"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides, 25 mm bolts"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "3-wheel keyless combination lock"
+   }
+  ]
+ },
+ "titan-safe-ts-400-fire-burglar-resistant-safe": {
+  "ext": [
+   1050,
+   710,
+   737
+  ],
+  "int": [
+   912,
+   572,
+   551
+  ],
+  "kg": 635.0,
+  "fire": "yes",
+  "lock": "3-wheel keyless combination lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire and burglar resistant",
+    "d": "Built to protect documents and valuables"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "3-wheel keyless combination lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "2 shelves and 1 lockable drawer"
+   }
+  ]
+ },
+ "armadillo-ar-900-security-fire-resistant-safe": {
+  "ext": [
+   900,
+   500,
+   460
+  ],
+  "int": [
+   800,
+   400,
+   339
+  ],
+  "kg": 184.0,
+  "fire": "yes",
+  "lock": "3-wheel keyless combination lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire and burglar resistant",
+    "d": "Built to protect documents and valuables"
+   },
+   {
+    "k": "door",
+    "t": "10 mm door",
+    "d": "Thick door to resist forced entry"
+   },
+   {
+    "k": "body",
+    "t": "50 mm body",
+    "d": "Protective body thickness"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides, 25 mm bolts"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "3-wheel keyless combination lock"
+   }
+  ]
+ },
+ "moem-avanguard-av1-size-1-security-home-office-safe-box": {
+  "ext": [
+   710,
+   648,
+   680
+  ],
+  "kg": 563.0,
+  "fire": "60 minutes (P-mark)",
+  "lock": "Key lock + combination lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "60 minutes (P-mark)"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Key lock + combination lock"
+   }
+  ]
+ },
+ "titan-safe-ts-350-fire-burglar-resistant-safe": {
+  "ext": [
+   915,
+   558,
+   583
+  ],
+  "int": [
+   778,
+   421,
+   399
+  ],
+  "kg": 395.0,
+  "fire": "yes",
+  "lock": "3-wheel keyless combination lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire and burglar resistant",
+    "d": "Built to protect documents and valuables"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "3-wheel keyless combination lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "1 shelf and 1 lockable drawer"
+   }
+  ]
+ },
+ "titan-safe-ts-600": {
+  "ext": [
+   1800,
+   710,
+   737
+  ],
+  "int": [
+   1662,
+   572,
+   551
+  ],
+  "kg": 980.0,
+  "fire": "yes",
+  "lock": "3-wheel keyless combination lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire and burglar resistant",
+    "d": "Built to protect documents and valuables"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "3-wheel keyless combination lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "4 shelves and 1 lockable drawer"
+   }
+  ]
+ },
+ "small-electronic-safe-box-fit-for-home-hotel-office-use": {
+  "ext": [
+   300,
+   380,
+   300
+  ],
+  "int": [
+   225,
+   320,
+   250
+  ],
+  "kg": 15.0,
+  "fire": "none",
+  "lock": "Keylock + Programmable Digital Lock",
+  "features": [
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Programmable Digital Lock"
+   }
+  ]
+ },
+ "titan-safe-ts-600-1": {
+  "ext": [
+   1500,
+   710,
+   737
+  ],
+  "int": [
+   1241,
+   572,
+   551
+  ],
+  "kg": 850.0,
+  "fire": "yes",
+  "lock": "3-wheel keyless combination lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire and burglar resistant",
+    "d": "Built to protect documents and valuables"
+   },
+   {
+    "k": "bolts",
+    "t": "3-way bolts",
+    "d": "Door held on three sides"
+   },
+   {
+    "k": "relock",
+    "t": "Relocking device",
+    "d": "Locks the door again if the lock is attacked"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "3-wheel keyless combination lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "3 shelves and 1 lockable drawer"
+   }
+  ]
+ },
+ "richman-home-hotel-safe": {
+  "kg": 15.0,
+  "fire": "none",
+  "lock": "Digital keypad lock",
+  "features": [
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Digital keypad lock"
+   },
+   {
+    "k": "warranty",
+    "t": "2-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-37kg-small-sized-fire-resistant-safe-box-digital-lock-": {
+  "ext": [
+   308,
+   420,
+   355
+  ],
+  "int": [
+   204,
+   314,
+   236
+  ],
+  "kg": 37.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Digital Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Digital Lock"
+   },
+   {
+    "k": "floor",
+    "t": "Floor mounting ready",
+    "d": "Bolt it down to resist removal"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "50n-medium-sized-safe-box-": {
+  "ext": [
+   500,
+   350,
+   330
+  ],
+  "kg": 24.0,
+  "fire": "none",
+  "lock": "Programmable digital keyless lock",
+  "features": [
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Programmable digital keyless lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "2 shelves"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-37kg-small-sized-fire-resistant-safe-box-dial-lock": {
+  "ext": [
+   308,
+   420,
+   355
+  ],
+  "int": [
+   204,
+   314,
+   236
+  ],
+  "kg": 37.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Keyless Combination Lock (dial lock)",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Keyless Combination Lock"
+   },
+   {
+    "k": "floor",
+    "t": "Floor mounting ready",
+    "d": "Bolt it down to resist removal"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-s20-hotel-home-office-safes-rectangular-": {
+  "ext": [
+   200,
+   420,
+   350
+  ],
+  "kg": 11.0,
+  "fire": "none",
+  "lock": "Fingerprint & Programmable digital lock (KEYLESS)",
+  "features": [
+   {
+    "k": "door",
+    "t": "5 mm door",
+    "d": "Thick door to resist forced entry"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Fingerprint & Programmable digital lock"
+   }
+  ]
+ },
+ "richman-57kg-medium-sized-fire-resistant-safe-electronic-lock": {
+  "ext": [
+   360,
+   490,
+   425
+  ],
+  "int": [
+   236,
+   381,
+   306
+  ],
+  "kg": 57.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Keyless Combination Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Keyless Combination Lock"
+   },
+   {
+    "k": "floor",
+    "t": "Floor mounting ready",
+    "d": "Bolt it down to resist removal"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-x30-fingerprint-digital-lock-safe-box": {
+  "ext": [
+   300,
+   400,
+   300
+  ],
+  "kg": 15.0,
+  "fire": "none",
+  "lock": "Fingerprint & Programmable digital lock (KEYLESS)",
+  "features": [
+   {
+    "k": "door",
+    "t": "5 mm door",
+    "d": "Thick door to resist forced entry"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Fingerprint & Programmable digital lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "1 shelf"
+   }
+  ]
+ },
+ "richman-105kg-medium-sized-fire-resistant-safe-dial-clock-lock-": {
+  "ext": [
+   670,
+   500,
+   470
+  ],
+  "int": [
+   470,
+   360,
+   310
+  ],
+  "kg": 105.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Keyless Combination Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Keyless Combination Lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "1 shelf and 1 lockable drawer"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-65kg-medium-sized-fire-proof-safe-electronic-lock": {
+  "ext": [
+   530,
+   435,
+   440
+  ],
+  "int": [
+   412,
+   320,
+   310
+  ],
+  "kg": 65.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Programmable Digital Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Programmable Digital Lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "1 shelf"
+   },
+   {
+    "k": "floor",
+    "t": "Floor mounting ready",
+    "d": "Bolt it down to resist removal"
+   },
+   {
+    "k": "warranty",
+    "t": "2-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "fire-resistant-2-drawer-safe-rp2": {
+  "ext": [
+   823,
+   515,
+   755
+  ],
+  "int": [
+   300,
+   388,
+   644
+  ],
+  "kg": 175.0,
+  "fire": "60 minutes",
+  "lock": "Key & Combination",
+  "filing": 2,
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "60 minutes"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Key & Combination"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "2 filing drawers"
+   }
+  ]
+ },
+ "richman-105kg-medium-sized-fire-resistant-safe-digital-lock-": {
+  "ext": [
+   670,
+   500,
+   470
+  ],
+  "int": [
+   470,
+   360,
+   310
+  ],
+  "kg": 105.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Programmable Digital Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Programmable Digital Lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "1 shelf and 1 lockable drawer"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "fire-resistant-3-drawer-safe-rp3": {
+  "ext": [
+   1186,
+   515,
+   755
+  ],
+  "kg": 260.0,
+  "fire": "60 minutes",
+  "lock": "Key & Combination",
+  "filing": 3,
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "60 minutes"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Key & Combination"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "3 filing drawers"
+   }
+  ]
+ },
+ "richman-57kg-medium-sized-fire-proof-safe-electronic-lock": {
+  "ext": [
+   500,
+   350,
+   425
+  ],
+  "int": [
+   381,
+   236,
+   306
+  ],
+  "kg": 57.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Programmable Digital Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Programmable Digital Lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "1 shelf"
+   },
+   {
+    "k": "floor",
+    "t": "Floor mounting ready",
+    "d": "Bolt it down to resist removal"
+   },
+   {
+    "k": "warranty",
+    "t": "2-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "fire-resistant-4-drawer-safe-rp4": {
+  "ext": [
+   1549,
+   515,
+   755
+  ],
+  "kg": 340.0,
+  "fire": "60 minutes",
+  "lock": "Key & Combination",
+  "filing": 4,
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "60 minutes"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Key & Combination"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "4 filing drawers"
+   }
+  ]
+ },
+ "richman-x60-fingerprint-digital-lock-safe-box": {
+  "ext": [
+   600,
+   420,
+   380
+  ],
+  "kg": 33.0,
+  "fire": "none",
+  "lock": "Fingerprint & Programmable digital lock (KEYLESS)",
+  "features": [
+   {
+    "k": "door",
+    "t": "5 mm door",
+    "d": "Thick door to resist forced entry"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Fingerprint & Programmable digital lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "1 shelf and 1 lockable drawer"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-140kg-medium-sized-fire-resistant-safe-digital-lock-": {
+  "ext": [
+   750,
+   530,
+   510
+  ],
+  "int": [
+   540,
+   390,
+   345
+  ],
+  "kg": 140.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Programmable Digital Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Programmable Digital Lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "1 shelf and 1 lockable drawer"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-140kg-medium-sized-fire-resistant-safe-clock-dial-lock-": {
+  "ext": [
+   750,
+   530,
+   510
+  ],
+  "int": [
+   540,
+   390,
+   345
+  ],
+  "kg": 140.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Keyless Combination Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Keyless Combination Lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "1 shelf and 1 lockable drawer"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-270kg-large-sized-fire-resistant-safe-electronic-lock-kindly-contact-us-before-ordering-": {
+  "ext": [
+   1200,
+   700,
+   635
+  ],
+  "int": [
+   945,
+   530,
+   460
+  ],
+  "kg": 270.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Keyless Combination Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Keyless Combination Lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "2 shelves and 1 lockable drawer"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-210kg-large-sized-fire-resistant-safe-clock-dial-lock-": {
+  "ext": [
+   1000,
+   600,
+   535
+  ],
+  "int": [
+   776,
+   446,
+   360
+  ],
+  "kg": 210.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Keyless Combination Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Keyless Combination Lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "2 shelves and 1 lockable drawer"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-210kg-large-sized-fire-resistant-safe": {
+  "ext": [
+   1000,
+   600,
+   535
+  ],
+  "int": [
+   776,
+   446,
+   360
+  ],
+  "kg": 210.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Programmable Digital Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Programmable Digital Lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "2 shelves and 1 lockable drawer"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-super-large-sized-fire-resistant-safe-clock-dial-lock-electronic-lock-kindly-contact-us-before-ordering-": {
+  "ext": [
+   1700,
+   800,
+   635
+  ],
+  "int": [
+   1445,
+   630,
+   460
+  ],
+  "kg": 485.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Keyless Combination Lock or electronic lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Keyless Combination Lock or electronic lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "2 shelves and 1 lockable drawer"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ },
+ "richman-270kg-large-sized-fire-resistant-safe-clock-dial-lock-": {
+  "ext": [
+   1200,
+   700,
+   635
+  ],
+  "int": [
+   945,
+   530,
+   460
+  ],
+  "kg": 270.0,
+  "fire": "2 hours (JIS)",
+  "lock": "Keylock + Keyless Combination Lock",
+  "features": [
+   {
+    "k": "fire",
+    "t": "Fire resistant",
+    "d": "2 hours (JIS)"
+   },
+   {
+    "k": "lock",
+    "t": "Locking system",
+    "d": "Keylock + Keyless Combination Lock"
+   },
+   {
+    "k": "storage",
+    "t": "Inside storage",
+    "d": "2 shelves and 1 lockable drawer"
+   },
+   {
+    "k": "warranty",
+    "t": "1-year warranty",
+    "d": "On the locking system"
+   }
+  ]
+ }
+}

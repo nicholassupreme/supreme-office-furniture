@@ -8,6 +8,7 @@ import { PodPage } from "@/components/pod-page";
 import { getPodContent, layoutsOf, defaultLayout, type ModelId } from "@/data/pods";
 import { AceCompare } from "@/components/ace-compare";
 import { PodSupplyGallery } from "@/components/pod-supply-gallery";
+import { SafeVisuals } from "@/components/safe-visuals";
 import { podSupply } from "@/data/pod-supply";
 import { ACE_COLUMNS } from "@/data/ace-compare";
 import { noFreeDeliveryDepts, podDept } from "@/lib/site";
@@ -127,6 +128,8 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
 
 
       {podSupply[p.slug] && <PodSupplyGallery photos={podSupply[p.slug].photos} portrait={podSupply[p.slug].portrait} />}
+
+      {p.dept === "security-safe-box" && <SafeVisuals slug={p.slug} name={cleanName(p.name)} />}
 
       {!pod && p.html && (
         <section className="mt-16 grid gap-6 border-t border-line pt-12 lg:grid-cols-[1fr_2fr] lg:gap-14">

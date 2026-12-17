@@ -22,6 +22,7 @@ import { ClientLogos } from "@/components/client-logos";
 import { HeroHeadline } from "@/components/hero-headline";
 import { HeroPhotos } from "@/components/hero-photos";
 import { HomePods } from "@/components/home-pods";
+import { HomeCategoryBrowser } from "@/components/home-category-browser";
 import { jsonLdString } from "@/lib/seo";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -168,74 +169,21 @@ export default function Home() {
           title="Shop by category"
           sub="From a single chair to a full office fit-out."
         />
-        <div className="mt-8 grid grid-cols-2 gap-2.5 md:gap-3 lg:grid-cols-4 lg:gap-4">
-          {homeCategories.map((g) => {
-            const img = coverImage(g.imageSlug);
-            const total = g.countSlugs.reduce(
-              (n, s) => n + (deptCount(s) || subCount(s)),
-              0,
-            );
-            return (
-              <div
-                key={g.slug}
-                className="group flex flex-col overflow-hidden rounded-2xl bg-surface ring-1 ring-line/70 transition duration-300 hover:shadow-[0_16px_40px_-16px_rgba(0,0,0,0.2)]"
-              >
-                <Link
-                  href={`/collections/${g.slug}`}
-                  className="flex aspect-[5/4] items-center justify-center border-b sm:aspect-[4/3] border-line/70 bg-white"
-                  aria-label={`Shop all ${g.title}`}
-                >
-                  {img && (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      src={img}
-                      alt=""
-                      loading="lazy"
-                      className="h-[86%] w-[78%] object-contain transition duration-500 group-hover:scale-105"
-                    />
-                  )}
-                </Link>
-                <div className="flex flex-1 flex-col px-3 pb-3.5 pt-3 sm:px-4 sm:pb-4 sm:pt-3.5">
-                  <div className="flex items-baseline justify-between gap-2">
-                    <Link
-                      href={`/collections/${g.slug}`}
-                      className="text-base font-semibold tracking-tight hover:text-brand sm:text-lg"
-                    >
-                      {g.title}
-                    </Link>
-                    <span className="hidden text-xs text-muted sm:inline">{total} items</span>
-                  </div>
-                  <ul className="mt-3 divide-y divide-line/60 text-sm">
-                    {g.items.map((it) => (
-                      <li key={it.slug}>
-                        <Link
-                          href={`/collections/${it.slug}`}
-                          className="flex items-center justify-between gap-2 py-1.5 text-[13px] text-ink-2 transition-colors hover:text-brand sm:text-sm"
-                        >
-                          <span className="truncate">{it.label}</span>
-                          <span className="hidden text-xs text-muted sm:inline">
-                            {deptCount(it.slug) || subCount(it.slug)}
-                          </span>
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                  <div className="mt-auto flex flex-wrap gap-x-4 gap-y-1 pt-3.5">
-                    {(g.shopAll ?? [{ slug: g.slug, label: `All ${g.title.toLowerCase()}` }]).map((l) => (
-                      <Link
-                        key={l.slug}
-                        href={`/collections/${l.slug}`}
-                        className="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:underline"
-                      >
-                        {l.label} <IconArrow />
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            );
-          })}
-        </div>
+        <HomeCategoryBrowser
+          groups={homeCategories.map((g) => ({
+            title: g.title,
+            slug: g.slug,
+            count: g.countSlugs.reduce((n, s) => n + (deptCount(s) || subCount(s)), 0),
+            img: coverImage(g.imageSlug),
+            shopAll: g.shopAll ?? [{ slug: g.slug, label: `All ${g.title.toLowerCase()}` }],
+            items: g.items.map((it) => ({
+              slug: it.slug,
+              label: it.label,
+              count: deptCount(it.slug) || subCount(it.slug),
+              img: coverImage(it.slug),
+            })),
+          }))}
+        />
       </section>
 
       {/* Workstations band */}

@@ -148,9 +148,10 @@ export const homeCategories: HomeCategoryGroup[] = [
     title: "Office Essentials",
     slug: "office-school-equipments",
     imageSlug: "paper-shredder-machines",
-    countSlugs: ["office-school-equipments", "projector-screens-presentation-tools"],
+    countSlugs: ["office-school-equipments"],
     items: [
-      { slug: "projector-screens-presentation-tools", label: "Projector Screens" },
+      { slug: "projector-screens", label: "Projector Screens" },
+      { slug: "lectern-rostrum", label: "Lectern & Rostrum" },
       { slug: "paper-shredder-machines", label: "Paper Shredders" },
       { slug: "signage-display-equipments", label: "Signage & Queue Stands" },
       { slug: "storage-equipments-trolleys", label: "Trolleys & Storage" },

@@ -95,7 +95,7 @@ export default function Home() {
             </p>
             <HeroHeadline />
             <p className="mt-6 max-w-md text-[16.5px] leading-relaxed text-ink-2">
-              Chairs, desks, workstations, storage and safes for public listed
+              Chairs, desks, workstations, office pods, storage, safes and office essentials for public listed
               companies, SMEs, government, schools, healthcare and
               institutions across Malaysia.
             </p>

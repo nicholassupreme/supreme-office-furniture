@@ -50,7 +50,9 @@ const moved: [string, string][] = [
   ["/products/galla-high-back-office-chair-k-", "/products/galla2-high-back-office-chair-k-"],
   ["/products/4-seater-workstation-with-acrylic-partition-g-", "/products/4-seater-workstation-with-fabric-partition-g-"],
   ["/collections/cafe-banquet-chairs-malaysia", "/collections/cafe-banquet-chairs"],
-  ["/collections/office-projectors", "/collections/projector-screens-presentation-tools"],
+  ["/collections/office-projectors", "/collections/projector-screens"],
+  // Projector screens and lecterns/rostrums were one collection; now two, both under Office Essentials.
+  ["/collections/projector-screens-presentation-tools", "/collections/projector-screens"],
   ["/collections/feature-on-homepage", "/"],
   ["/pages/refund-policy", "/pages/refund-return-policy"],
   ["/pages/smes-corporates", "/portfolio"],

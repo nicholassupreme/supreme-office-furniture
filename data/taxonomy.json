@@ -270,7 +270,7 @@
   "slug": "whiteboards-presentation",
   "name": "Whiteboards & Presentation",
   "short": "Whiteboards",
-  "blurb": "Whiteboards, glass boards, notice boards, flip charts and projector screens for offices and classrooms.",
+  "blurb": "Whiteboards, glass boards, notice boards and flip charts for offices and classrooms.",
   "subs": [
    [
     "writing-boards",
@@ -283,10 +283,6 @@
    [
     "flip-chart-furniture",
     "Flip Charts"
-   ],
-   [
-    "projector-screens-presentation-tools",
-    "Projector Screens"
    ]
   ]
  },
@@ -294,8 +290,16 @@
   "slug": "office-school-equipments",
   "name": "Office Essentials",
   "short": "Office Essentials",
-  "blurb": "Paper shredders, trolleys, shoe racks, signage, queue stands and drafting tools.",
+  "blurb": "Projector screens, lecterns and rostrums, paper shredders, trolleys, shoe racks, signage, queue stands and drafting tools.",
   "subs": [
+   [
+    "projector-screens",
+    "Projector Screens"
+   ],
+   [
+    "lectern-rostrum",
+    "Lectern & Rostrum"
+   ],
    [
     "paper-shredder-machines",
     "Paper Shredders"

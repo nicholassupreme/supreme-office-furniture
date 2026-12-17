@@ -233,7 +233,7 @@ const icons: Record<string, ReactNode> = {
     <Paths d={["M3 4h18v15H3Z", "M6 7h5v5H6Z M13 8h5v4h-5Z", "M8.5 7h.01 M15.5 8h.01", "M7 15.5h10"]} />
   ),
   "flip-chart-furniture": <Paths d={["M6 3h12v11H6Z", "M9 6.5h6 M9 9.5h4", "M9 14l-3 7 M15 14l3 7 M12 14v7"]} />,
-  "projector-screens-presentation-tools": (
+  "projector-screens": (
     <>
       <rect x="3" y="3" width="18" height="2.4" rx="1.2" />
       <Paths d={["M5 5.4V16h14V5.4", "M12 16v3.3", "M10.7 19.8h2.6"]} />
@@ -241,6 +241,7 @@ const icons: Record<string, ReactNode> = {
   ),
 
   /* ---------- Office essentials ---------- */
+  "lectern-rostrum": <Paths d={["M5 4h14l-2 5H7Z", "M7 9h10v8H7Z", "M9 17v3.5 M15 17v3.5", "M7.5 20.5h9"]} />,
   "paper-shredder-machines": <Paths d={["M4 4h16v6H4Z", "M8 7h8", "M6 10v10h12V10", "M9 13v4 M12 13v5 M15 13v4"]} />,
   "signage-display-equipments": (
     <>

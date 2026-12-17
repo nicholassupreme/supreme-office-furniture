@@ -1,5 +1,5 @@
 /**
- * Homepage "Shop by category": one entry per group (9: Pods and Boards are separate).
+ * Homepage "Shop by category": one entry per group (10: Office Pods, Boards and Office Essentials are separate).
  * - `slug`      where the card title and "Shop all" link go (a department slug from taxonomy.json)
  * - `imageSlug` any department or sub-category slug whose first product photo is used as the card photo
  * - `countSlugs` departments added together for the "N items" total
@@ -117,7 +117,7 @@ export const homeCategories: HomeCategoryGroup[] = [
     ],
   },
   {
-    title: "Pods",
+    title: "Office Pods",
     slug: "office-phone-booth-open-pods",
     imageSlug: "office-phone-booth-open-pods",
     countSlugs: ["office-phone-booth-open-pods"],
@@ -137,12 +137,24 @@ export const homeCategories: HomeCategoryGroup[] = [
     title: "Boards",
     slug: "whiteboards-presentation",
     imageSlug: "flip-chart-furniture",
-    countSlugs: ["whiteboards-presentation"],
+    countSlugs: ["writing-boards", "notice-boards", "flip-chart-furniture"],
     items: [
       { slug: "writing-boards", label: "Whiteboards" },
       { slug: "notice-boards", label: "Notice Boards" },
       { slug: "flip-chart-furniture", label: "Flip Charts" },
+    ],
+  },
+  {
+    title: "Office Essentials",
+    slug: "office-school-equipments",
+    imageSlug: "paper-shredder-machines",
+    countSlugs: ["office-school-equipments", "projector-screens-presentation-tools"],
+    items: [
       { slug: "projector-screens-presentation-tools", label: "Projector Screens" },
+      { slug: "paper-shredder-machines", label: "Paper Shredders" },
+      { slug: "signage-display-equipments", label: "Signage & Queue Stands" },
+      { slug: "storage-equipments-trolleys", label: "Trolleys & Storage" },
+      { slug: "architecture-tools-furniture", label: "Architecture Tools" },
     ],
   },
 ];

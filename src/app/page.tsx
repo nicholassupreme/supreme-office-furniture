@@ -6,6 +6,7 @@ import {
   allProducts,
   coverImage,
   deptCount,
+  getProduct,
   subCount,
 } from "@/lib/catalog";
 import { homeCategories } from "@/data/home-categories";
@@ -182,6 +183,13 @@ export default function Home() {
               count: deptCount(it.slug) || subCount(it.slug),
               img: coverImage(it.slug),
             })),
+            featured: g.featured?.flatMap((f) => {
+              const prod = getProduct(f.slug);
+              return prod
+                ? [{ slug: f.slug, label: f.label, seats: f.seats, price: prod.price ? rm(prod.price) : null, img: prod.images[0] ?? null }]
+                : [];
+            }),
+            viewMore: g.viewMore,
           }))}
         />
       </section>

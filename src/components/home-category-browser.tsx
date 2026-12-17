@@ -11,6 +11,14 @@ export type CategoryItem = {
   img: string | null;
 };
 
+export type FeaturedPod = {
+  slug: string;
+  label: string;
+  seats: string;
+  price: string | null;
+  img: string | null;
+};
+
 export type CategoryGroup = {
   title: string;
   slug: string;
@@ -18,6 +26,9 @@ export type CategoryGroup = {
   img: string | null;
   shopAll: { slug: string; label: string }[];
   items: CategoryItem[];
+  /** Pods: product cards shown instead of sub-category tiles. */
+  featured?: FeaturedPod[];
+  viewMore?: { slug: string; label: string };
 };
 
 /** One photo box used everywhere in this block, so every picture is the same size (4:3). */
@@ -55,7 +66,7 @@ export function HomeCategoryBrowser({ groups }: { groups: CategoryGroup[] }) {
   return (
     <>
       {/* Phone and tablet */}
-      <div className="mt-8 grid grid-cols-2 gap-2.5 md:grid-cols-4 md:gap-3 lg:hidden">
+      <div className="mt-8 grid grid-cols-2 gap-2.5 md:grid-cols-3 md:gap-3 lg:hidden">
         {groups.map((c) => (
           <Link
             key={c.slug}
@@ -105,7 +116,7 @@ export function HomeCategoryBrowser({ groups }: { groups: CategoryGroup[] }) {
           id="cat-panel"
           role="tabpanel"
           aria-labelledby={`cat-tab-${active}`}
-          className="min-w-0 flex-1 rounded-2xl bg-surface p-6 ring-1 ring-line/70"
+          className="flex min-w-0 flex-1 flex-col rounded-2xl bg-surface p-6 ring-1 ring-line/70"
         >
           <div className="flex items-baseline justify-between gap-4">
             <h3 className="text-2xl font-bold tracking-tight">{g.title}</h3>
@@ -121,21 +132,50 @@ export function HomeCategoryBrowser({ groups }: { groups: CategoryGroup[] }) {
               ))}
             </div>
           </div>
-          <div className="mt-5 grid grid-cols-3 gap-4">
-            {g.items.map((it) => (
-              <Link key={it.slug} href={`/collections/${it.slug}`} className="group flex flex-col gap-2">
-                <Photo
-                  src={it.img}
-                  eager={touched}
-                  className="aspect-[4/3] overflow-hidden rounded-xl border border-line/70 [&_img]:transition [&_img]:duration-500 group-hover:[&_img]:scale-105"
-                />
-                <div className="flex items-baseline justify-between gap-2 text-[15px]">
-                  <span className="font-semibold group-hover:text-brand">{it.label}</span>
-                  <span className="text-[13px] text-muted">{it.count}</span>
-                </div>
-              </Link>
-            ))}
-          </div>
+          {g.featured?.length ? (
+            <>
+              <div className="mt-5 grid grid-cols-3 gap-4">
+                {g.featured.map((f) => (
+                  <Link key={f.slug} href={`/products/${f.slug}`} className="group flex flex-col gap-2">
+                    <Photo
+                      src={f.img}
+                      eager={touched}
+                      className="aspect-[4/3] overflow-hidden rounded-xl border border-line/70 [&_img]:transition [&_img]:duration-500 group-hover:[&_img]:scale-105"
+                    />
+                    <div className="flex items-baseline justify-between gap-2 text-[15px]">
+                      <span className="font-semibold group-hover:text-brand">{f.label}</span>
+                      <span className="text-[13px] text-muted">{f.seats}</span>
+                    </div>
+                    {f.price && <span className="text-[15px] font-bold">{f.price}</span>}
+                  </Link>
+                ))}
+              </div>
+              {g.viewMore && (
+                <Link
+                  href={`/collections/${g.viewMore.slug}`}
+                  className="mx-auto mt-6 inline-flex h-12 items-center gap-2 rounded-full bg-brand px-7 text-[15px] font-semibold text-white transition hover:opacity-90"
+                >
+                  {g.viewMore.label} <IconArrow />
+                </Link>
+              )}
+            </>
+          ) : (
+            <div className="mt-5 grid grid-cols-3 gap-4">
+              {g.items.map((it) => (
+                <Link key={it.slug} href={`/collections/${it.slug}`} className="group flex flex-col gap-2">
+                  <Photo
+                    src={it.img}
+                    eager={touched}
+                    className="aspect-[4/3] overflow-hidden rounded-xl border border-line/70 [&_img]:transition [&_img]:duration-500 group-hover:[&_img]:scale-105"
+                  />
+                  <div className="flex items-baseline justify-between gap-2 text-[15px]">
+                    <span className="font-semibold group-hover:text-brand">{it.label}</span>
+                    <span className="text-[13px] text-muted">{it.count}</span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </>

@@ -1,5 +1,5 @@
 /**
- * Homepage "Shop by category": one card per group (8 on desktop, 2 rows of 4).
+ * Homepage "Shop by category": one entry per group (9: Pods and Boards are separate).
  * - `slug`      where the card title and "Shop all" link go (a department slug from taxonomy.json)
  * - `imageSlug` any department or sub-category slug whose first product photo is used as the card photo
  * - `countSlugs` departments added together for the "N items" total
@@ -14,6 +14,10 @@ export type HomeCategoryGroup = {
   /** Footer links under the list. Defaults to one "Shop all" link to `slug`; use two where the card spans two departments. */
   shopAll?: { slug: string; label: string }[];
   items: { slug: string; label: string }[];
+  /** Pods: hand-picked products shown as cards in the panel (photo, name, seats, price) instead of sub-category tiles. */
+  featured?: { slug: string; label: string; seats: string }[];
+  /** Button under the featured cards. */
+  viewMore?: { slug: string; label: string };
 };
 
 export const homeCategories: HomeCategoryGroup[] = [
@@ -113,18 +117,32 @@ export const homeCategories: HomeCategoryGroup[] = [
     ],
   },
   {
-    title: "Pods & Boards",
+    title: "Pods",
     slug: "office-phone-booth-open-pods",
     imageSlug: "office-phone-booth-open-pods",
-    countSlugs: ["office-phone-booth-open-pods", "whiteboards-presentation"],
-    shopAll: [
-      { slug: "office-phone-booth-open-pods", label: "Office pods" },
-      { slug: "whiteboards-presentation", label: "Whiteboards" },
+    countSlugs: ["office-phone-booth-open-pods"],
+    shopAll: [{ slug: "office-phone-booth-open-pods", label: "All pods" }],
+    items: [],
+    // The main pod of each size, 1 to 6 seater. Each is its own layout product with its own price.
+    featured: [
+      { slug: "ace-uno-modern-spacious-1-seater-acoustic-phone-pod-booth", label: "Ace Uno", seats: "1 seater" },
+      { slug: "ace-plus-office-pod-phone-booth-silent-acoustic-pod-for-1-seater-kindly-contact-us-before-ordering-", label: "Ace Plus", seats: "1 seater" },
+      { slug: "ace-flex-duo-up-to-2-seaters-discussion-booth-", label: "Ace Flex Duo", seats: "Up to 2 seaters" },
+      { slug: "ace-meet-dk1-sofa-fixed-centre-table", label: "Ace Meet", seats: "Up to 4 seaters" },
+      { slug: "ace-hub-office-phone-booth-pods-silent-acoustic-phone-booth-for-up-to-6-seater-kindly-contact-us-before-order-", label: "Ace Hub", seats: "Up to 6 seaters" },
     ],
+    viewMore: { slug: "office-phone-booth-open-pods", label: "View more pods" },
+  },
+  {
+    title: "Boards",
+    slug: "whiteboards-presentation",
+    imageSlug: "flip-chart-furniture",
+    countSlugs: ["whiteboards-presentation"],
     items: [
-      { slug: "office-phone-booth-open-pods", label: "Office Pods" },
       { slug: "writing-boards", label: "Whiteboards" },
       { slug: "notice-boards", label: "Notice Boards" },
+      { slug: "flip-chart-furniture", label: "Flip Charts" },
+      { slug: "projector-screens-presentation-tools", label: "Projector Screens" },
     ],
   },
 ];

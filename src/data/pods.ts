@@ -164,7 +164,6 @@ const DRAWINGS: Partial<Record<ModelId, string>> = {
 /* Extra on-site photos appended to a model's gallery. */
 const EXTRA_GALLERY: Partial<Record<ModelId, string[]>> = {
   plus: [A("install-plus-1"), A("install-plus-2")],
-  duo: [A("install-duo-1"), A("install-duo-2"), A("install-duo-3")],
 };
 
 const LEAD = "3–4 working weeks after order and payment confirmation";

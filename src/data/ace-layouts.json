@@ -209,18 +209,21 @@
   "price": 25500,
   "blurb": "The larger one-person pod with a height-adjustable table, so you can sit or stand.",
   "gallery": [
-   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
-   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-front.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-orange-squash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-mustard-yellow.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-green-moss.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-ocean-blue.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-grey-ash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-charcoal-grey.webp"
   ],
   "colourImages": {
-   "Orange Squash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
-   "Mustard Yellow": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
-   "Green Moss": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
-   "Ocean Blue": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
-   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp",
-   "Charcoal Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-table.webp"
+   "Orange Squash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-orange-squash.webp",
+   "Mustard Yellow": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-mustard-yellow.webp",
+   "Green Moss": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-green-moss.webp",
+   "Ocean Blue": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-ocean-blue.webp",
+   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-grey-ash.webp",
+   "Charcoal Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/flex-adjustable-charcoal-grey.webp"
   },
-  "swatchNote": "Photo shows Grey Ash. Pick your colour with the swatches.",
   "colours": [
    "Orange Squash",
    "Mustard Yellow",

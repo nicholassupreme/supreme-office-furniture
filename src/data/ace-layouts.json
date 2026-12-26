@@ -533,10 +533,22 @@
   "price": 31500,
   "blurb": "An empty Ace Hub shell with no furniture inside, for up to six people. Fit it out your own way.",
   "gallery": [
-   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-pod.webp"
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-pod.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-orange-squash.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-mustard-yellow.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-green-moss.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-ocean-blue.webp",
+   "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-charcoal-grey.webp"
   ],
-  "colourImages": {},
-  "swatchNote": "Photos show Grey Ash. Pick your colour with the swatches.",
+  "colourImages": {
+   "Orange Squash": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-orange-squash.webp",
+   "Mustard Yellow": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-mustard-yellow.webp",
+   "Green Moss": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-green-moss.webp",
+   "Ocean Blue": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-ocean-blue.webp",
+   "Grey Ash": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-pod.webp",
+   "Charcoal Grey": "https://supreme-media.nicholas-495.workers.dev/site/ace/hub-empty-charcoal-grey.webp"
+  },
+  "swatchNote": "",
   "colours": [
    "Orange Squash",
    "Mustard Yellow",

@@ -1,6 +1,6 @@
 import "server-only";
 import catalogJson from "@/data/catalog.json";
-import countsJson from "@/data/counts.json";
+import hiddenSlugs from "@/data/hidden-products.json";
 import { taxonomy, type Dept } from "@/lib/taxonomy";
 import { cardExtras, type CardExtras } from "@/lib/card-extras";
 
@@ -25,9 +25,10 @@ export type Product = {
 /** What listing pages send to the browser */
 export type Card = Pick<Product, "slug" | "name" | "dept" | "subs" | "price" | "priceMax"> & { image: string | null } & CardExtras;
 
-const catalog = catalogJson as Product[];
+/** Products listed in hidden-products.json keep their data but are left off the site. Remove a slug to bring it back. */
+const hidden = new Set<string>(hiddenSlugs);
+const catalog = (catalogJson as Product[]).filter((p) => !hidden.has(p.slug));
 const bySlug = new Map(catalog.map((p) => [p.slug, p]));
-const counts = countsJson as { dept: Record<string, number>; sub: Record<string, number> };
 
 export const allProducts = () => catalog;
 
@@ -48,8 +49,8 @@ export const toCard = (p: Product): Card => ({
   slug: p.slug, name: p.name, dept: p.dept, subs: p.subs, price: p.price, priceMax: p.priceMax, image: p.images[0] ?? null,
   ...cardExtras(p),
 });
-export const deptCount = (slug: string) => counts.dept[slug] ?? 0;
-export const subCount = (slug: string) => counts.sub[slug] ?? 0;
+export const deptCount = (slug: string) => catalog.filter((p) => p.dept === slug).length;
+export const subCount = (slug: string) => catalog.filter((p) => p.subs.includes(slug)).length;
 
 export type Collection =
   | { kind: "all"; slug: "all"; name: string; blurb: string }

@@ -4,11 +4,12 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { ProductCard } from "./product-card";
 import { taxonomy } from "@/lib/taxonomy";
+import hiddenSlugs from "@/data/hidden-products.json";
 
 type Row = { s: string; n: string; d: string; c: string[]; p: number | null; m: number | null; i: string | null };
 
 let cache: Promise<Row[]> | null = null;
-const loadIndex = () => (cache ??= fetch("/search-index.json").then((r) => r.json()));
+const loadIndex = () => (cache ??= fetch("/search-index.json").then((r) => r.json()).then((rows: Row[]) => rows.filter((r) => !hiddenSlugs.includes(r.s))));
 
 const norm = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 

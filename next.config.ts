@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { renamedProjects } from "./src/data/portfolio";
+import hiddenProducts from "./src/data/hidden-products.json";
 
 // Old EasyStore URLs that changed. Product and collection URLs are unchanged.
 const moved: [string, string][] = [
@@ -80,11 +81,17 @@ const nextConfig: NextConfig = {
     },
   },
   async redirects() {
-    return moved.map(([source, destination]) => ({
-      source,
-      destination,
-      permanent: true,
-    }));
+    return [
+      ...moved.map(([source, destination]) => ({ source, destination, permanent: true })),
+      // Hidden products may come back, so their old links redirect temporarily.
+      ...hiddenProducts.flatMap((slug) =>
+        [`/products/${slug}`, `/collections/:c/products/${slug}`].map((source) => ({
+          source,
+          destination: "/collections/office-work-chairs-malaysia",
+          permanent: false,
+        })),
+      ),
+    ];
   },
 };
 
